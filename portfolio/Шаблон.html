@@ -1,5 +1,12 @@
+
 <!DOCTYPE html>
-<html lang="en">
+
+<!-- 🔴 НЕ ТРОГАТЬ
+     Украинский язык является основным.
+     Остальные языки подключаются автоматически.
+-->
+
+<html lang="uk">
 
 <head>
 
@@ -9,48 +16,52 @@
 
 
     <!-- 🟢 МЕНЯТЬ
-         Название проекта + категория.
+         SEO Title нового проекта на трёх языках.
+
+         Основной текст = украинский.
+         data-en = английский.
+         data-ru = русский.
 
          ВЛИЯЕТ:
          • название вкладки браузера
          • SEO
-         • название страницы в поиске Google
+         • заголовок страницы в поиске Google
     -->
 
-    <title>
-        PF 115 — Packaging Design | Bogaturev Design
+    <title
+        data-en="PF 115 — Packaging Design | Bogaturev Design"
+        data-ru="PF 115 — Дизайн упаковки | Bogaturev Design"
+    >
+        PF 115 — Дизайн упаковки | Bogaturev Design
     </title>
 
 
     <!-- 🟢 МЕНЯТЬ
-         Краткое описание именно ЭТОГО проекта.
+         Краткое SEO-описание конкретного проекта.
 
-         ВЛИЯЕТ:
-         • SEO
-         • описание страницы в поисковой выдаче Google
+         content = украинский.
+         data-content-en = английский.
+         data-content-ru = русский.
 
-         Желательно 120–160 символов.
+         Ориентир: 120–160 символов.
+         Это рекомендация, а не строгое ограничение.
     -->
 
     <meta
         name="description"
-        content="PF 115 industrial packaging design project by Bogaturev Design. Graphic design, packaging and prepress preparation."
+        content="Проєкт дизайну промислової упаковки PF 115 від Bogaturev Design. Графічний дизайн, дизайн упаковки та додрукарська підготовка."
+        data-content-en="PF 115 industrial packaging design project by Bogaturev Design. Graphic design, packaging and prepress preparation."
+        data-content-ru="Проект дизайна промышленной упаковки PF 115 от Bogaturev Design. Графический дизайн, дизайн упаковки и допечатная подготовка."
     >
 
 
     <!-- 🟢 МЕНЯТЬ
-         Здесь меняется только имя HTML-файла.
+         Имя HTML-файла нового проекта.
 
-         Например:
-         pf115.html
-         ↓
-         metal-label.html
+         Должно совпадать с url в projects.js.
 
-         ВЛИЯЕТ:
-         • URL страницы
-         • canonical для Google
-
-         ⚠️ Если страница уже была опубликована и проиндексирована,
+         ВАЖНО:
+         Если страница уже опубликована и проиндексирована,
          URL без необходимости НЕ менять.
     -->
 
@@ -61,7 +72,7 @@
 
 
     <!-- 🔴 НЕ ТРОГАТЬ
-         Подключение общих стилей портфолио.
+         Общие стили портфолио.
     -->
 
     <link rel="stylesheet" href="portfolio.css">
@@ -83,14 +94,16 @@
 
 
         <!-- 🔴 НЕ ТРОГАТЬ
-             Возврат обратно в портфолио.
+             Возврат в портфолио.
+             Перевод берётся из общего словаря.
         -->
 
         <a
             class="back-link"
             href="/portfolio/"
+            data-i18n="backToPortfolio"
         >
-            ← Back to Portfolio
+            ← До портфоліо
         </a>
 
 
@@ -98,16 +111,14 @@
              Счётчик автоматически заполняется project.js.
 
              Например:
-             01 / 05
-             02 / 05
-             05 / 05
+             01 / 10
+             05 / 10
+             10 / 10
 
-             НЕ МЕНЯТЬ ВРУЧНУЮ.
+             Оставлять пустым.
         -->
 
-        <div class="project-counter">
-            01 / 04
-        </div>
+        <div class="project-counter"></div>
 
     </div>
 
@@ -125,28 +136,47 @@
             <!-- 🟢 МЕНЯТЬ
                  Категория проекта.
 
-                 Должна соответствовать categoryName
-                 в projects.js.
+                 Использовать существующие ключи:
 
-                 ВЛИЯЕТ:
-                 • отображаемая категория на странице проекта
-                 • визуальная информация о проекте
+                 packaging = дизайн упаковки
+                 branding = брендинг
+                 graphic = графический дизайн
+                 prepress = допечатная подготовка
+                 logo = дизайн логотипов
+
+                 Украинский текст должен соответствовать
+                 значению ключа в portfolio-translations.js.
+
+                 Для комбинированной категории можно
+                 использовать data-en и data-ru.
             -->
 
-            <div class="project-eyebrow">
-                Packaging Design
+            <div
+                class="project-eyebrow"
+                data-i18n="packaging"
+            >
+                Дизайн упаковки
             </div>
 
 
             <!-- 🟢 МЕНЯТЬ
                  Название проекта.
 
-                 ВЛИЯЕТ:
-                 • главный H1 страницы
-                 • видимый заголовок проекта
+                 Для каждого нового проекта создать
+                 уникальный ключ в словаре.
+
+                 Например:
+                 pf115Title
+                 metalLabelTitle
+                 businessCardTitle
+
+                 Ключ должен совпадать с titleKey
+                 в projects.js.
+
+                 Добавить перевод ключа в uk, en и ru.
             -->
 
-            <h1>
+            <h1 data-i18n="pf115Title">
                 PF 115
             </h1>
 
@@ -162,17 +192,31 @@
 
             <div class="meta-item">
 
+
                 <!-- 🔴 НЕ ТРОГАТЬ -->
-                <span class="meta-label">
-                    Client
+
+                <span
+                    class="meta-label"
+                    data-i18n="client"
+                >
+                    Клієнт
                 </span>
 
 
                 <!-- 🟢 МЕНЯТЬ
-                     Имя клиента / компании / Personal Project.
+                     Имя клиента или компании.
 
-                     ВЛИЯЕТ:
-                     • информация о проекте
+                     Если это название бренда,
+                     перевод не требуется.
+
+                     Если клиент не указан,
+                     можно использовать:
+
+                     data-i18n="clientProject"
+
+                     Если это коммерческий проект:
+
+                     data-i18n="commercialProject"
                 -->
 
                 <div class="meta-value">
@@ -188,14 +232,20 @@
 
             <div class="meta-item">
 
+
                 <!-- 🔴 НЕ ТРОГАТЬ -->
-                <span class="meta-label">
-                    Year
+
+                <span
+                    class="meta-label"
+                    data-i18n="year"
+                >
+                    Рік
                 </span>
 
 
                 <!-- 🟢 МЕНЯТЬ
                      Год выполнения проекта.
+                     Перевод не требуется.
                 -->
 
                 <div class="meta-value">
@@ -211,23 +261,35 @@
 
             <div class="meta-item">
 
+
                 <!-- 🔴 НЕ ТРОГАТЬ -->
-                <span class="meta-label">
-                    Role
+
+                <span
+                    class="meta-label"
+                    data-i18n="role"
+                >
+                    Роль
                 </span>
 
 
                 <!-- 🟢 МЕНЯТЬ
                      Твоя роль в проекте.
 
-                     Например:
-                     Graphic Designer
-                     Prepress Designer
-                     Graphic Designer & Prepress
+                     Существующие ключи:
+
+                     graphicDesigner
+                     prepressDesigner
+                     graphicDesignerPrepress
+                     largeFormatPrepress
+
+                     Использовать подходящий ключ.
                 -->
 
-                <div class="meta-value">
-                    Graphic Designer
+                <div
+                    class="meta-value"
+                    data-i18n="graphicDesigner"
+                >
+                    Графічний дизайнер
                 </div>
 
             </div>
@@ -239,25 +301,36 @@
 
             <div class="meta-item">
 
+
                 <!-- 🔴 НЕ ТРОГАТЬ -->
-                <span class="meta-label">
-                    Type
+
+                <span
+                    class="meta-label"
+                    data-i18n="type"
+                >
+                    Тип
                 </span>
 
 
                 <!-- 🟢 МЕНЯТЬ
-                     Тип проекта.
+                     Тип конкретного проекта.
 
-                     Например:
-                     Packaging
-                     Label Design
-                     Branding
-                     Prepress
-                     Logo Design
+                     Если подходящий ключ уже есть
+                     в словаре — использовать data-i18n.
+
+                     Если тип уникальный — можно
+                     перевести непосредственно в HTML.
+
+                     Если тип будет использоваться
+                     повторно — добавить общий ключ.
                 -->
 
-                <div class="meta-value">
-                    Industrial Packaging
+                <div
+                    class="meta-value"
+                    data-en="Industrial Packaging"
+                    data-ru="Промышленная упаковка"
+                >
+                    Промислова упаковка
                 </div>
 
             </div>
@@ -275,19 +348,25 @@
     <!-- 🟢 МЕНЯТЬ
          Главное изображение проекта.
 
-         ВАЖНО:
-         Одна и та же ссылка должна быть:
-         1. в data-viewer-image
-         2. в src
+         data-viewer-image = изображение для увеличения.
+         src = изображение на странице.
 
-         data-viewer-image = большая версия для увеличения.
-         src = изображение, которое видно на странице.
+         Если используется один файл,
+         пути должны совпадать.
+
+         ALT необходимо заполнить на трёх языках:
+
+         alt = украинский.
+         data-alt-en = английский.
+         data-alt-ru = русский.
 
          ВЛИЯЕТ:
          • главное изображение проекта
          • Image Viewer
          • zoom
          • drag
+         • SEO изображений
+         • доступность
     -->
 
     <div
@@ -297,16 +376,9 @@
 
         <img
             src="ССЫЛКА_НА_HERO_ИЗОБРАЖЕНИЕ"
-
-            <!-- 🟢 МЕНЯТЬ
-                 Описание изображения.
-
-                 ВЛИЯЕТ:
-                 • SEO изображений
-                 • доступность
-            -->
-
-            alt="PF 115 packaging design"
+            alt="Дизайн упаковки PF 115"
+            data-alt-en="PF 115 packaging design"
+            data-alt-ru="Дизайн упаковки PF 115"
         >
 
     </div>
@@ -323,11 +395,11 @@
 
 
             <!-- 🔴 НЕ ТРОГАТЬ
-                 Заголовок блока.
+                 Заголовок переводится через словарь.
             -->
 
-            <h2>
-                About
+            <h2 data-i18n="about">
+                Про проєкт
             </h2>
 
 
@@ -335,23 +407,35 @@
                  Описание конкретного проекта.
 
                  Здесь рассказываешь:
+
                  • что это за проект
-                 • задача
+                 • задача клиента
                  • что было сделано
-                 • особенности
+                 • технические особенности
                  • результат
 
-                 ВЛИЯЕТ:
-                 • содержание страницы
-                 • SEO
-                 • понимание проекта потенциальным клиентом
+                 Основной текст = украинский.
+                 data-en = английский.
+                 data-ru = русский.
+
+                 Уникальные описания НЕ добавлять
+                 в portfolio-translations.js.
+
+                 Если нужно несколько абзацев,
+                 скопировать весь блок <p>.
             -->
 
-            <p>
-                PF 115 is an industrial packaging project focused on
-                creating a clear and production-ready visual solution
-                for a metal can. The design combines strong graphic
-                hierarchy with practical print-production requirements.
+            <p
+                data-en="PF 115 is an industrial packaging project focused on creating a clear and production-ready visual solution for a metal can. The design combines strong graphic hierarchy with practical print-production requirements."
+                data-ru="PF 115 — проект промышленной упаковки, направленный на создание понятного и готового к производству визуального решения для металлической банки. Дизайн сочетает выразительную графическую иерархию с практическими требованиями печатного производства."
+            >
+                PF 115 — проєкт промислової упаковки,
+                спрямований на створення зрозумілого
+                та готового до виробництва візуального
+                рішення для металевої банки.
+                Дизайн поєднує виразну графічну
+                ієрархію з практичними вимогами
+                друкарського виробництва.
             </p>
 
         </div>
@@ -365,35 +449,58 @@
 
 
             <!-- 🔴 НЕ ТРОГАТЬ -->
-            <h2>
-                My Role
+
+            <h2 data-i18n="myRole">
+                Моя роль
             </h2>
 
 
             <!-- 🟢 МЕНЯТЬ
-                 Добавляй / удаляй теги в зависимости
+                 Добавляй или удаляй теги в зависимости
                  от того, что реально делал в проекте.
 
+                 Используй существующие ключи словаря.
+
                  Например:
-                 Graphic Design
-                 Packaging
-                 Prepress
-                 Art Direction
-                 Vectorization
+
+                 graphic
+                 packaging
+                 prepress
+                 logo
+                 visualIdentity
+                 trapping
+                 inkCoverage
+                 artworkPreparation
+                 bleedSetup
+                 printReadyFile
+                 technicalIllustration
+                 vectorIllustration
+
+                 Если подходящего ключа нет,
+                 добавить новый в uk, en и ru.
             -->
 
             <div class="role-list">
 
-                <span class="role-tag">
-                    Graphic Design
+                <span
+                    class="role-tag"
+                    data-i18n="graphic"
+                >
+                    Графічний дизайн
                 </span>
 
-                <span class="role-tag">
-                    Packaging
+                <span
+                    class="role-tag"
+                    data-i18n="packaging"
+                >
+                    Дизайн упаковки
                 </span>
 
-                <span class="role-tag">
-                    Prepress
+                <span
+                    class="role-tag"
+                    data-i18n="prepress"
+                >
+                    Додрукарська підготовка
                 </span>
 
             </div>
@@ -407,7 +514,6 @@
          GALLERY
     ====================================================== -->
 
-
     <section class="project-gallery">
 
 
@@ -417,19 +523,14 @@
 
 
         <!-- 🟢 МЕНЯТЬ
-             Ссылка на изображение.
+             Первое изображение галереи.
 
-             data-viewer-image = большая версия
-             src = версия для страницы
+             full-width = изображение на всю ширину.
 
-             alt = описание изображения.
+             ALT заполнить на трёх языках.
+             Описание должно соответствовать изображению.
 
-             ВЛИЯЕТ:
-             • галерея
-             • Image Viewer
-             • zoom
-             • drag
-             • SEO изображений
+             loading="lazy" оставлять.
         -->
 
         <div
@@ -439,7 +540,9 @@
 
             <img
                 src="ССЫЛКА_НА_ИЗОБРАЖЕНИЕ_1"
-                alt="PF 115 packaging"
+                alt="Упаковка PF 115"
+                data-alt-en="PF 115 packaging"
+                data-alt-ru="Упаковка PF 115"
                 loading="lazy"
             >
 
@@ -452,10 +555,9 @@
 
 
         <!-- 🟢 МЕНЯТЬ
-             Если нужна вторая картинка.
+             Второе изображение.
 
-             Если картинка не нужна — весь этот блок
-             можно удалить.
+             Если не требуется — удалить весь блок.
         -->
 
         <div
@@ -465,7 +567,9 @@
 
             <img
                 src="ССЫЛКА_НА_ИЗОБРАЖЕНИЕ_2"
-                alt="PF 115 packaging detail"
+                alt="Деталі упаковки PF 115"
+                data-alt-en="PF 115 packaging detail"
+                data-alt-ru="Детали упаковки PF 115"
                 loading="lazy"
             >
 
@@ -481,9 +585,11 @@
              Третье изображение.
 
              Можно:
+
              • заменить
              • удалить
-             • скопировать блок и добавить 4-е, 5-е и т.д.
+             • скопировать блок
+             • добавить 4-е, 5-е и следующие изображения
         -->
 
         <div
@@ -493,12 +599,13 @@
 
             <img
                 src="ССЫЛКА_НА_ИЗОБРАЖЕНИЕ_3"
-                alt="PF 115 design detail"
+                alt="Деталі дизайну PF 115"
+                data-alt-en="PF 115 design detail"
+                data-alt-ru="Детали дизайна PF 115"
                 loading="lazy"
             >
 
         </div>
-
 
     </section>
 
@@ -509,16 +616,21 @@
 
 
     <!-- 🔴 НЕ ТРОГАТЬ
+
          Previous / Next заполняются автоматически
-         через projects.js + project.js.
+         через projects.js и project.js.
+
+         Названия проектов переводятся через titleKey.
 
          НЕ МЕНЯТЬ:
-         • href
-         • названия проектов
-         • счётчик
 
-         При добавлении нового проекта система
-         сама пересчитает навигацию.
+         • href
+         • классы
+         • ключи перевода
+         • автоматически генерируемые названия
+
+         После добавления проекта в projects.js
+         навигация должна пересчитаться автоматически.
     -->
 
     <nav class="project-navigation">
@@ -529,8 +641,11 @@
             href="#"
         >
 
-            <span class="project-nav-label">
-                Previous Project
+            <span
+                class="project-nav-label"
+                data-i18n="previousProject"
+            >
+                Попередній проєкт
             </span>
 
             <span class="project-nav-title">
@@ -545,8 +660,11 @@
             href="#"
         >
 
-            <span class="project-nav-label">
-                Next Project
+            <span
+                class="project-nav-label"
+                data-i18n="nextProject"
+            >
+                Наступний проєкт
             </span>
 
             <span class="project-nav-title">
@@ -567,9 +685,11 @@
 
 
 <!-- 🔴 НЕ ТРОГАТЬ
-     Это общая система просмотра изображений.
+
+     Общая система просмотра изображений.
 
      Отвечает за:
+
      • увеличение
      • уменьшение
      • колесо мыши
@@ -577,6 +697,9 @@
      • touch
      • double click
      • закрытие
+
+     Переводы интерфейса берутся
+     из portfolio-translations.js.
 -->
 
 <div
@@ -588,14 +711,18 @@
     <button
         class="viewer-close"
         id="viewerClose"
-        aria-label="Close image viewer"
+        aria-label="Закрити перегляд зображення"
+        data-i18n-aria="closeViewer"
     >
         ×
     </button>
 
 
-    <div class="viewer-hint">
-        Scroll to zoom · Drag to move
+    <div
+        class="viewer-hint"
+        data-i18n="viewerHint"
+    >
+        Прокручуйте для масштабування · Перетягуйте для переміщення
     </div>
 
 
@@ -620,7 +747,8 @@
         <button
             class="viewer-control"
             id="zoomOut"
-            aria-label="Zoom out"
+            aria-label="Зменшити"
+            data-i18n-aria="zoomOut"
         >
             −
         </button>
@@ -637,7 +765,8 @@
         <button
             class="viewer-control"
             id="zoomIn"
-            aria-label="Zoom in"
+            aria-label="Збільшити"
+            data-i18n-aria="zoomIn"
         >
             +
         </button>
@@ -646,11 +775,11 @@
         <button
             class="viewer-control"
             id="zoomReset"
-            aria-label="Reset zoom"
+            aria-label="Скинути масштаб"
+            data-i18n-aria="zoomReset"
         >
             ↺
         </button>
-
 
     </div>
 
@@ -664,15 +793,23 @@
 
 <!-- 🔴 НЕ ТРОГАТЬ
 
+     portfolio-translations.js
+     = общий словарь переводов.
+
+     portfolio-i18n.js
+     = определение языка и перевод страницы.
+
      projects.js
      = общая база всех проектов.
 
      project.js
      = Image Viewer + автоматическая навигация.
 
-     Порядок загрузки ВАЖЕН.
+     ПОРЯДОК ЗАГРУЗКИ ВАЖЕН.
 -->
 
+<script src="portfolio-translations.js"></script>
+<script src="portfolio-i18n.js"></script>
 <script src="projects.js"></script>
 <script src="project.js"></script>
 
