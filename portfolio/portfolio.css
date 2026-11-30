@@ -1075,6 +1075,11 @@ body {
         padding: 50px 15px;
         font-size: 18px;
     }
+   .portfolio-back {
+    font-size: 11px;
+    padding: 7px 12px;
+    gap: 6px;
+}
 
 }
    
