@@ -1230,4 +1230,79 @@ body {
     }
 
 }
+/* =========================================================
+   PORTFOLIO — 1024px
+========================================================= */
+
+@media (min-width: 769px) and (max-width: 1024px) {
+
+    .portfolio {
+        width: 100%;
+        max-width: 100%;
+        padding: 60px 40px;
+    }
+
+    .portfolio-header {
+        margin-bottom: 50px;
+    }
+
+    .portfolio .eyebrow {
+        font-size: 12px;
+        margin-bottom: 18px;
+        letter-spacing: 0.18em;
+    }
+
+    .portfolio-header h1 {
+        font-size: 72px;
+        margin-bottom: 20px;
+    }
+
+    .portfolio-description {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .portfolio-filters {
+        gap: 10px;
+        margin-bottom: 45px;
+    }
+
+    .portfolio .filter-button {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+
+    .portfolio .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        column-gap: 25px;
+        row-gap: 50px;
+    }
+
+    .portfolio .project-info {
+        grid-template-columns: minmax(0, 1fr) auto;
+        padding-top: 18px;
+        gap: 15px;
+    }
+
+    .portfolio .project-category {
+        font-size: 11px;
+        margin-bottom: 8px;
+    }
+
+    .portfolio .project-title {
+        font-size: 25px;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+    }
+
+    .portfolio .project-year {
+        font-size: 12px;
+    }
+
+    .portfolio .portfolio-empty {
+        padding: 70px 20px;
+        font-size: 21px;
+    }
+
+}
    
