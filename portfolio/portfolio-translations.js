@@ -47,6 +47,12 @@ const portfolioTranslations = {
         artworkAdaptation: "Адаптація макета",
         sizeAdjustment: "Коригування розмірів",
 
+        stickerPrepress: "Додрукарська підготовка наліпок",
+        a3Layout: "Компонування формату A3",
+        stickerNesting: "Оптимізація розміщення наліпок",
+        kissCut: "Надсікання (Kiss-Cut)",
+        dieCut: "Наскрізне різання (Die-Cut)",
+
         backToPortfolio: "← До портфоліо",
 
         client: "Клієнт",
@@ -118,6 +124,12 @@ const portfolioTranslations = {
         artworkAdaptation: "Artwork Adaptation",
         sizeAdjustment: "Size Adjustment",
 
+        stickerPrepress: "Sticker Prepress",
+        a3Layout: "A3 Layout",
+        stickerNesting: "Sticker Nesting",
+        kissCut: "Kiss-Cut",
+        dieCut: "Die-Cut",
+
         backToPortfolio: "← Back to Portfolio",
 
         client: "Client",
@@ -188,6 +200,12 @@ const portfolioTranslations = {
         tentGraphics: "Графическое оформление палатки",
         artworkAdaptation: "Адаптация макета",
         sizeAdjustment: "Корректировка размеров",
+
+        stickerPrepress: "Допечатная подготовка наклеек",
+        a3Layout: "Компоновка формата A3",
+        stickerNesting: "Оптимизация размещения наклеек",
+        kissCut: "Надсечка (Kiss-Cut)",
+        dieCut: "Сквозная резка (Die-Cut)",
 
         backToPortfolio: "← К портфолио",
 
