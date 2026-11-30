@@ -57,7 +57,7 @@ panelSplitting: "Поділ макета на панелі",
         zoomIn: "Збільшити",
         zoomOut: "Зменшити",
         zoomReset: "Скинути масштаб",
-
+visualIdentity: "Візуальна айдентика",
         videoUnsupported: "Ваш браузер не підтримує відтворення відео."
 
     },
@@ -119,7 +119,7 @@ panelSplitting: "Panel Splitting",
         zoomIn: "Zoom in",
         zoomOut: "Zoom out",
         zoomReset: "Reset zoom",
-
+visualIdentity: "Visual Identity",
         videoUnsupported: "Your browser does not support the video tag."
 
     },
@@ -181,7 +181,7 @@ panelSplitting: "Разделение макета на панели",
         zoomIn: "Увеличить",
         zoomOut: "Уменьшить",
         zoomReset: "Сбросить масштаб",
-
+visualIdentity: "Визуальная айдентика",
         videoUnsupported: "Ваш браузер не поддерживает воспроизведение видео."
 
     }
