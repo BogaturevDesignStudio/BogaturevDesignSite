@@ -62,6 +62,11 @@ const portfolioTranslations = {
         envelopeDesign: "Дизайн конверта",
         illustration: "Ілюстрація",
 
+        assemblyInstruction: "Інструкція зі складання",
+        technicalIllustration: "Технічна ілюстрація",
+        instructionDesign: "Розробка інструкцій",
+        vectorIllustration: "Векторна ілюстрація",
+
         backToPortfolio: "← До портфоліо",
 
         client: "Клієнт",
@@ -148,6 +153,11 @@ const portfolioTranslations = {
         envelopeDesign: "Envelope Design",
         illustration: "Illustration",
 
+        assemblyInstruction: "Assembly Instruction",
+        technicalIllustration: "Technical Illustration",
+        instructionDesign: "Instruction Design",
+        vectorIllustration: "Vector Illustration",
+
         backToPortfolio: "← Back to Portfolio",
 
         client: "Client",
@@ -233,6 +243,11 @@ const portfolioTranslations = {
 
         envelopeDesign: "Дизайн конверта",
         illustration: "Иллюстрация",
+
+        assemblyInstruction: "Инструкция по сборке",
+        technicalIllustration: "Техническая иллюстрация",
+        instructionDesign: "Разработка инструкций",
+        vectorIllustration: "Векторная иллюстрация",
 
         backToPortfolio: "← К портфолио",
 
