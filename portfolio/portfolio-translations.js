@@ -1,24 +1,29 @@
+
 const portfolioTranslations = {
 
     uk: {
 
         home: "Головна",
         openProject: "Відкрити проєкт",
+
         kraftTitle: "Крафтова упаковка",
         shawarmaTentTitle: "Додрукарська підготовка намету для шаурми",
-tentProductionLogoTitle: "Логотип виробника наметів",
-tentLetteringTitle: "Оформлення намету",
-stickerSheetTitle: "Аркуш наліпок — додрукарська підготовка",
-giftCardTitle: "Подарункова картка",
-oroProfessionalTitle: "ORO Professional",
-retroEnvelopeTitle: "Дизайн конверта в ретростилі",
-canopyAssemblyTitle: "Інструкція зі складання намету",
+        tentProductionLogoTitle: "Логотип виробника наметів",
+        tentLetteringTitle: "Оформлення намету",
+        stickerSheetTitle: "Аркуш наліпок — додрукарська підготовка",
+        giftCardTitle: "Подарункова картка",
+        oroProfessionalTitle: "ORO Professional",
+        retroEnvelopeTitle: "Дизайн конверта в ретростилі",
+        canopyAssemblyTitle: "Інструкція зі складання намету",
+
         clientProject: "Клієнтський проєкт",
         commercialProject: "Комерційний проєкт",
-prepressDesigner: "Фахівець із додрукарської підготовки",
-largeFormatPrepress: "Додрукарська підготовка широкоформатного друку",
+
+        prepressDesigner: "Фахівець із додрукарської підготовки",
+        largeFormatPrepress: "Додрукарська підготовка широкоформатного друку",
         graphicDesignerPrepress: "Графічний дизайнер та фахівець із додрукарської підготовки",
         graphicDesigner: "Графічний дизайнер",
+
         portfolio: "Портфоліо",
         selectedWorks: "Bogaturev Design / Вибрані роботи",
 
@@ -29,13 +34,18 @@ largeFormatPrepress: "Додрукарська підготовка широко
         branding: "Брендинг",
         graphic: "Графічний дизайн",
         blackWhiteArtwork: "Чорно-білий макет",
-kraftCardboardPreparation: "Підготовка макета для крафтового картону",
-productionFilePreparation: "Підготовка файлів до виробництва",
+        kraftCardboardPreparation: "Підготовка макета для крафтового картону",
+        productionFilePreparation: "Підготовка файлів до виробництва",
         prepress: "Додрукарська підготовка",
         inkCoverage: "Сумарне покриття фарбами",
-trapping: "Трепінг",
-panelSplitting: "Поділ макета на панелі",
+        trapping: "Трепінг",
+        panelSplitting: "Поділ макета на панелі",
         logo: "Дизайн логотипів",
+        visualIdentity: "Візуальна айдентика",
+
+        tentGraphics: "Графічне оформлення намету",
+        artworkAdaptation: "Адаптація макета",
+        sizeAdjustment: "Коригування розмірів",
 
         backToPortfolio: "← До портфоліо",
 
@@ -57,7 +67,7 @@ panelSplitting: "Поділ макета на панелі",
         zoomIn: "Збільшити",
         zoomOut: "Зменшити",
         zoomReset: "Скинути масштаб",
-visualIdentity: "Візуальна айдентика",
+
         videoUnsupported: "Ваш браузер не підтримує відтворення відео."
 
     },
@@ -66,21 +76,25 @@ visualIdentity: "Візуальна айдентика",
 
         home: "Home",
         openProject: "Open project",
+
         kraftTitle: "Kraft Packaging",
         shawarmaTentTitle: "Shawarma Tent Prepress",
-tentProductionLogoTitle: "Tent Production Logo",
-tentLetteringTitle: "Tent Lettering",
-stickerSheetTitle: "Sticker Sheet — Prepress",
-giftCardTitle: "Gift Card",
-oroProfessionalTitle: "ORO Professional",
-retroEnvelopeTitle: "Retro Envelope Design",
-canopyAssemblyTitle: "Canopy Assembly Instructions",
-clientProject: "Client Project",
+        tentProductionLogoTitle: "Tent Production Logo",
+        tentLetteringTitle: "Tent Lettering",
+        stickerSheetTitle: "Sticker Sheet — Prepress",
+        giftCardTitle: "Gift Card",
+        oroProfessionalTitle: "ORO Professional",
+        retroEnvelopeTitle: "Retro Envelope Design",
+        canopyAssemblyTitle: "Canopy Assembly Instructions",
+
+        clientProject: "Client Project",
         commercialProject: "Commercial Project",
-prepressDesigner: "Prepress Designer",
-largeFormatPrepress: "Large Format Prepress",
-graphicDesignerPrepress: "Graphic Designer & Prepress",
+
+        prepressDesigner: "Prepress Designer",
+        largeFormatPrepress: "Large Format Prepress",
+        graphicDesignerPrepress: "Graphic Designer & Prepress",
         graphicDesigner: "Graphic Designer",
+
         portfolio: "Portfolio",
         selectedWorks: "Bogaturev Design / Selected Works",
 
@@ -91,13 +105,18 @@ graphicDesignerPrepress: "Graphic Designer & Prepress",
         branding: "Branding",
         graphic: "Graphic Design",
         blackWhiteArtwork: "Black & White Artwork",
-kraftCardboardPreparation: "Kraft Cardboard Preparation",
-productionFilePreparation: "Production File Preparation",
+        kraftCardboardPreparation: "Kraft Cardboard Preparation",
+        productionFilePreparation: "Production File Preparation",
         prepress: "Prepress",
         inkCoverage: "Ink Coverage",
-trapping: "Trapping",
-panelSplitting: "Panel Splitting",
+        trapping: "Trapping",
+        panelSplitting: "Panel Splitting",
         logo: "Logo Design",
+        visualIdentity: "Visual Identity",
+
+        tentGraphics: "Tent Graphics",
+        artworkAdaptation: "Artwork Adaptation",
+        sizeAdjustment: "Size Adjustment",
 
         backToPortfolio: "← Back to Portfolio",
 
@@ -119,7 +138,7 @@ panelSplitting: "Panel Splitting",
         zoomIn: "Zoom in",
         zoomOut: "Zoom out",
         zoomReset: "Reset zoom",
-visualIdentity: "Visual Identity",
+
         videoUnsupported: "Your browser does not support the video tag."
 
     },
@@ -128,21 +147,25 @@ visualIdentity: "Visual Identity",
 
         home: "Главная",
         openProject: "Открыть проект",
+
         kraftTitle: "Крафтовая упаковка",
         shawarmaTentTitle: "Допечатная подготовка палатки для шаурмы",
-tentProductionLogoTitle: "Логотип производителя палаток",
-tentLetteringTitle: "Оформление палатки",
-stickerSheetTitle: "Лист наклеек — допечатная подготовка",
-giftCardTitle: "Подарочная карта",
-oroProfessionalTitle: "ORO Professional",
-retroEnvelopeTitle: "Дизайн конверта в ретростиле",
-canopyAssemblyTitle: "Инструкция по сборке шатра",
-clientProject: "Клиентский проект",
+        tentProductionLogoTitle: "Логотип производителя палаток",
+        tentLetteringTitle: "Оформление палатки",
+        stickerSheetTitle: "Лист наклеек — допечатная подготовка",
+        giftCardTitle: "Подарочная карта",
+        oroProfessionalTitle: "ORO Professional",
+        retroEnvelopeTitle: "Дизайн конверта в ретростиле",
+        canopyAssemblyTitle: "Инструкция по сборке шатра",
+
+        clientProject: "Клиентский проект",
         commercialProject: "Коммерческий проект",
-prepressDesigner: "Специалист по допечатной подготовке",
-largeFormatPrepress: "Допечатная подготовка широкоформатной печати",
-graphicDesignerPrepress: "Графический дизайнер и специалист по допечатной подготовке",
+
+        prepressDesigner: "Специалист по допечатной подготовке",
+        largeFormatPrepress: "Допечатная подготовка широкоформатной печати",
+        graphicDesignerPrepress: "Графический дизайнер и специалист по допечатной подготовке",
         graphicDesigner: "Графический дизайнер",
+
         portfolio: "Портфолио",
         selectedWorks: "Bogaturev Design / Избранные работы",
 
@@ -153,13 +176,18 @@ graphicDesignerPrepress: "Графический дизайнер и специ�
         branding: "Брендинг",
         graphic: "Графический дизайн",
         blackWhiteArtwork: "Чёрно-белый макет",
-kraftCardboardPreparation: "Подготовка макета для крафтового картона",
-productionFilePreparation: "Подготовка файлов к производству",
+        kraftCardboardPreparation: "Подготовка макета для крафтового картона",
+        productionFilePreparation: "Подготовка файлов к производству",
         prepress: "Допечатная подготовка",
         inkCoverage: "Суммарное покрытие красками",
-trapping: "Треппинг",
-panelSplitting: "Разделение макета на панели",
+        trapping: "Треппинг",
+        panelSplitting: "Разделение макета на панели",
         logo: "Дизайн логотипов",
+        visualIdentity: "Визуальная айдентика",
+
+        tentGraphics: "Графическое оформление палатки",
+        artworkAdaptation: "Адаптация макета",
+        sizeAdjustment: "Корректировка размеров",
 
         backToPortfolio: "← К портфолио",
 
@@ -181,7 +209,7 @@ panelSplitting: "Разделение макета на панели",
         zoomIn: "Увеличить",
         zoomOut: "Уменьшить",
         zoomReset: "Сбросить масштаб",
-visualIdentity: "Визуальная айдентика",
+
         videoUnsupported: "Ваш браузер не поддерживает воспроизведение видео."
 
     }
