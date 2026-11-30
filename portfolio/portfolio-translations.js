@@ -53,6 +53,12 @@ const portfolioTranslations = {
         kissCut: "Надсікання (Kiss-Cut)",
         dieCut: "Наскрізне різання (Die-Cut)",
 
+        giftCardPrepress: "Додрукарська підготовка подарункової картки",
+        artworkPreparation: "Підготовка макета",
+        bleedSetup: "Налаштування вильотів",
+        trimPreparation: "Підготовка до обрізання",
+        printReadyFile: "Файл, готовий до друку",
+
         backToPortfolio: "← До портфоліо",
 
         client: "Клієнт",
@@ -130,6 +136,12 @@ const portfolioTranslations = {
         kissCut: "Kiss-Cut",
         dieCut: "Die-Cut",
 
+        giftCardPrepress: "Gift Card Prepress",
+        artworkPreparation: "Artwork Preparation",
+        bleedSetup: "Bleed Setup",
+        trimPreparation: "Trim Preparation",
+        printReadyFile: "Print-Ready File",
+
         backToPortfolio: "← Back to Portfolio",
 
         client: "Client",
@@ -206,6 +218,12 @@ const portfolioTranslations = {
         stickerNesting: "Оптимизация размещения наклеек",
         kissCut: "Надсечка (Kiss-Cut)",
         dieCut: "Сквозная резка (Die-Cut)",
+
+        giftCardPrepress: "Допечатная подготовка подарочной карты",
+        artworkPreparation: "Подготовка макета",
+        bleedSetup: "Настройка вылетов",
+        trimPreparation: "Подготовка к обрезке",
+        printReadyFile: "Файл, готовый к печати",
 
         backToPortfolio: "← К портфолио",
 
