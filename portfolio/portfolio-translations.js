@@ -18,6 +18,7 @@ canopyAssemblyTitle: "Інструкція зі складання намету"
 prepressDesigner: "Фахівець із додрукарської підготовки",
 largeFormatPrepress: "Додрукарська підготовка широкоформатного друку",
         graphicDesignerPrepress: "Графічний дизайнер та фахівець із додрукарської підготовки",
+        graphicDesigner: "Графічний дизайнер",
         portfolio: "Портфоліо",
         selectedWorks: "Bogaturev Design / Вибрані роботи",
 
@@ -79,6 +80,7 @@ clientProject: "Client Project",
 prepressDesigner: "Prepress Designer",
 largeFormatPrepress: "Large Format Prepress",
 graphicDesignerPrepress: "Graphic Designer & Prepress",
+        graphicDesigner: "Graphic Designer",
         portfolio: "Portfolio",
         selectedWorks: "Bogaturev Design / Selected Works",
 
@@ -140,6 +142,7 @@ clientProject: "Клиентский проект",
 prepressDesigner: "Специалист по допечатной подготовке",
 largeFormatPrepress: "Допечатная подготовка широкоформатной печати",
 graphicDesignerPrepress: "Графический дизайнер и специалист по допечатной подготовке",
+        graphicDesigner: "Графический дизайнер",
         portfolio: "Портфолио",
         selectedWorks: "Bogaturev Design / Избранные работы",
 
