@@ -59,6 +59,9 @@ const portfolioTranslations = {
         trimPreparation: "Підготовка до обрізання",
         printReadyFile: "Файл, готовий до друку",
 
+        envelopeDesign: "Дизайн конверта",
+        illustration: "Ілюстрація",
+
         backToPortfolio: "← До портфоліо",
 
         client: "Клієнт",
@@ -142,6 +145,9 @@ const portfolioTranslations = {
         trimPreparation: "Trim Preparation",
         printReadyFile: "Print-Ready File",
 
+        envelopeDesign: "Envelope Design",
+        illustration: "Illustration",
+
         backToPortfolio: "← Back to Portfolio",
 
         client: "Client",
@@ -224,6 +230,9 @@ const portfolioTranslations = {
         bleedSetup: "Настройка вылетов",
         trimPreparation: "Подготовка к обрезке",
         printReadyFile: "Файл, готовый к печати",
+
+        envelopeDesign: "Дизайн конверта",
+        illustration: "Иллюстрация",
 
         backToPortfolio: "← К портфолио",
 
