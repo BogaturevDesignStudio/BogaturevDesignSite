@@ -1472,7 +1472,18 @@ body {
         padding: 80px 20px;
         font-size: 22px;
     }
+.portfolio-back {
+    left: 20px;
+    top: 20px;
+    font-size: 14px;
+    padding: 8px 14px;
+    gap: 8px;
+    border-width: 1px;
+}
 
+.portfolio-back-arrow {
+    font-size: 20px;
+}
 }
    /* =========================================================
    PORTFOLIO — 2560px
