@@ -1008,7 +1008,7 @@ body {
    PORTFOLIO — 425px
 ========================================================= */
 
-@media (min-width: 376px) and (max-width: 425px) {
+@media (min-width: 376px) and (max-width: 425.99px) {
 
     .portfolio {
         width: 100%;
