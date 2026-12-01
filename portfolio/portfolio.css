@@ -1229,12 +1229,11 @@ body {
         font-size: 20px;
     }
 .portfolio-back {
-    width: 32px;
-    height: 32px;
-    font-size: 18px;
-    padding: 0;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
+    width: auto;
+    height: auto;
+    font-size: 11px;
+    padding: 5px 10px;
+    gap: 5px;
 }
 }
 /* =========================================================
@@ -1311,12 +1310,11 @@ body {
         font-size: 21px;
     }
 .portfolio-back {
-    width: 36px;
-    height: 36px;
-    font-size: 20px;
-    padding: 0;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
+    width: auto;
+    height: auto;
+    font-size: 12px;
+    padding: 6px 12px;
+    gap: 6px;
 }
 }
 /* =========================================================
