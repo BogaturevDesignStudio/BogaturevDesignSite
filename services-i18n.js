@@ -1819,6 +1819,76 @@ premiumResultCustomDesign: "Індивідуальний дизайн премі
 premiumWhyMeText1: "Преміальне пакування потребує уваги не лише до візуального оформлення, а й до якості його відтворення під час виробництва. Я поєдную графічний дизайн із професійними знаннями додрукарської підготовки.",
 
 premiumContactText: "Я допоможу розробити виразний дизайн преміального пакування з урахуванням його подальшого виробництва.",
+        // COMMON — FOOD PACKAGING DESIGN
+
+commonPackagingMaterialInformationRequirements: "Під час розробки враховую особливості пакувального матеріалу, розміщення інформації про продукт і вимоги друкарського виробництва.",
+
+commonPackagingBoxesBagsPacksGraphics: "Розробка графічного оформлення коробок, пакетів і пачок",
+commonPackagingLogoNameInformation: "Розміщення логотипа, назви та інформації про продукт",
+commonPackagingDimensionsDielinesAdaptation: "Адаптація дизайну до розмірів і розгорток пакування",
+commonPackagingCmykPantoneArtworkPreparation: "Підготовка макетів з урахуванням CMYK і додаткових фарб Pantone",
+
+commonPackagingAttractiveProductGraphics: "Привабливе графічне оформлення продукції",
+commonPackagingThoughtfulInformationPlacement: "Продумане розміщення текстової та графічної інформації",
+commonPackagingFormatAdaptedDesign: "Дизайн, адаптований до формату пакування",
+commonPackagingPrintReadyArtwork: "Підготовлені до друку макети",
+
+commonPackagingChocolateCandyManufacturers: "Виробники шоколаду та цукерок",
+commonPackagingSnackBrands: "Бренди снеків і закусок",
+commonPackagingCerealPastaManufacturers: "Виробники круп і макаронних виробів",
+commonPackagingCoffeeTeaManufacturers: "Виробники кави та чаю",
+commonPackagingBakeries: "Пекарні та хлібопекарські підприємства",
+commonPackagingDairyManufacturers: "Виробники молочної продукції",
+commonPackagingFarms: "Фермерські господарства",
+commonPackagingRetailBrandsChains: "Торговельні марки та мережі магазинів",
+
+commonPackagingWhyMePrepressExperience: "Я поєдную графічний дизайн із досвідом професійної додрукарської підготовки. Враховую особливості кольоровідтворення, роботу з CMYK і Pantone, технічні вимоги друкарні, вильоти, безпечні зони та конструктивні особливості пакування.",
+
+commonPackagingWhyMeTechnicalRisk: "Це допомагає підготувати дизайн до реального виробництва та зменшити ризик технічних помилок.",
+
+commonPackagingClientProductInformation: "Розміщення наданої замовником інформації про продукт",
+
+commonPackagingContactProductBrief: "Розкажіть про ваш продукт, тип пакування та бажаний візуальний стиль. Якщо у вас є логотип, фотографії, розгортка пакування, інформація для маркування або технічні вимоги друкарні, надішліть їх разом із завданням.",
+
+
+// FOOD PACKAGING DESIGN — SEO
+
+foodPackagingSeoTitle: "Дизайн харчового пакування на замовлення | Bogaturev Design",
+
+foodPackagingSeoDescription: "Дизайн пакування для харчових продуктів, солодощів, снеків, кави та чаю. Розробка оформлення коробок і пакетів, підготовка макетів до друку.",
+
+
+// FOOD PACKAGING DESIGN — CONTENT
+
+foodPackagingHeroTitle: "Дизайн харчового пакування",
+
+foodPackagingSubtitle: "Розробка дизайну пакування для харчових продуктів, солодощів, снеків та іншої харчової продукції",
+
+foodPackagingProblemText1: "Ваш продукт якісний, але його пакування недостатньо привертає увагу покупців, не вирізняється серед конкурентів або не передає особливостей бренду?",
+
+foodPackagingProblemText2: "Я розроблю дизайн харчового пакування, який допоможе представити продукт, підкреслити його переваги та створити впізнаваний візуальний образ.",
+
+foodPackagingWorkConcept: "Розробка візуальної концепції харчового пакування",
+
+foodPackagingWorkDesign: "Створення дизайну пакування для продуктів харчування",
+
+foodPackagingWorkConfectionery: "Розробка оформлення пакування солодощів і кондитерських виробів",
+
+foodPackagingWorkSnacks: "Створення дизайну пакування снеків і сухих продуктів",
+
+foodPackagingWorkMandatoryInformation: "Розміщення наданих замовником даних про склад, харчову цінність, терміни придатності та маркування",
+
+foodPackagingResultCustomDesign: "Індивідуальний дизайн харчового пакування",
+
+foodPackagingResultProductVariants: "Можливість адаптації оформлення для різних смаків, об'ємів і варіантів продукції",
+
+foodPackagingAudienceNewProducts: "Компанії, які запускають нові харчові продукти",
+
+foodPackagingWhyMeText1: "Дизайн харчового пакування має не лише привертати увагу покупців, а й коректно відтворюватися під час друку на обраному пакувальному матеріалі.",
+
+foodPackagingMandatoryInformationResponsibility: "Інформацію про склад, алергени, харчову цінність, терміни придатності та інші обов'язкові дані надає й затверджує замовник.",
+
+foodPackagingContactText: "Я допоможу розробити дизайн харчового пакування та підготувати макет до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3907,6 +3977,76 @@ premiumResultCustomDesign: "Custom premium packaging design",
 premiumWhyMeText1: "Premium packaging requires attention not only to visual design but also to the quality of its reproduction during production. I combine graphic design with professional prepress expertise.",
 
 premiumContactText: "I will help you develop a distinctive premium packaging design with its subsequent production requirements in mind.",
+        // COMMON — FOOD PACKAGING DESIGN
+
+commonPackagingMaterialInformationRequirements: "During the design process, I consider packaging material characteristics, the placement of product information, and print production requirements.",
+
+commonPackagingBoxesBagsPacksGraphics: "Graphic design for boxes, bags, and packs",
+commonPackagingLogoNameInformation: "Placement of the logo, product name, and product information",
+commonPackagingDimensionsDielinesAdaptation: "Adaptation of the design to packaging dimensions and dielines",
+commonPackagingCmykPantoneArtworkPreparation: "Artwork preparation with consideration for CMYK and additional Pantone spot colors",
+
+commonPackagingAttractiveProductGraphics: "Attractive graphic design for your products",
+commonPackagingThoughtfulInformationPlacement: "Carefully planned placement of text and graphic information",
+commonPackagingFormatAdaptedDesign: "Design adapted to the packaging format",
+commonPackagingPrintReadyArtwork: "Print-ready artwork",
+
+commonPackagingChocolateCandyManufacturers: "Chocolate and candy manufacturers",
+commonPackagingSnackBrands: "Snack food brands",
+commonPackagingCerealPastaManufacturers: "Grain and pasta manufacturers",
+commonPackagingCoffeeTeaManufacturers: "Coffee and tea manufacturers",
+commonPackagingBakeries: "Bakeries and commercial baking companies",
+commonPackagingDairyManufacturers: "Dairy product manufacturers",
+commonPackagingFarms: "Farms and agricultural businesses",
+commonPackagingRetailBrandsChains: "Retail brands and store chains",
+
+commonPackagingWhyMePrepressExperience: "I combine graphic design with professional prepress experience. I consider color reproduction, CMYK and Pantone colors, the printer's technical requirements, bleeds, safe zones, and the structural characteristics of the packaging.",
+
+commonPackagingWhyMeTechnicalRisk: "This approach helps prepare designs for actual production and reduces the risk of technical errors.",
+
+commonPackagingClientProductInformation: "Placement of product information provided by the client",
+
+commonPackagingContactProductBrief: "Tell me about your product, packaging type, and preferred visual style. If you have a logo, photographs, a packaging dieline, labeling information, or technical requirements from your printer, please send them along with your project brief.",
+
+
+// FOOD PACKAGING DESIGN — SEO
+
+foodPackagingSeoTitle: "Custom Food Packaging Design | Bogaturev Design",
+
+foodPackagingSeoDescription: "Packaging design for food products, sweets, snacks, coffee, and tea. Box and bag design with professional print-ready artwork preparation.",
+
+
+// FOOD PACKAGING DESIGN — CONTENT
+
+foodPackagingHeroTitle: "Food Packaging Design",
+
+foodPackagingSubtitle: "Packaging design for food products, sweets, snacks, and other food items",
+
+foodPackagingProblemText1: "Do you have a high-quality product whose packaging fails to attract customers, stand out from competitors, or reflect your brand's identity?",
+
+foodPackagingProblemText2: "I will develop a food packaging design that helps present your product, highlight its benefits, and create a recognizable visual identity.",
+
+foodPackagingWorkConcept: "Development of a visual concept for food packaging",
+
+foodPackagingWorkDesign: "Packaging design for food products",
+
+foodPackagingWorkConfectionery: "Packaging design for sweets and confectionery products",
+
+foodPackagingWorkSnacks: "Packaging design for snacks and dry food products",
+
+foodPackagingWorkMandatoryInformation: "Placement of client-provided information on ingredients, nutritional values, shelf life, and labeling",
+
+foodPackagingResultCustomDesign: "Custom food packaging design",
+
+foodPackagingResultProductVariants: "Option to adapt the design to different flavors, package sizes, and product variants",
+
+foodPackagingAudienceNewProducts: "Companies launching new food products",
+
+foodPackagingWhyMeText1: "Food packaging design must not only attract customers but also reproduce correctly when printed on the selected packaging material.",
+
+foodPackagingMandatoryInformationResponsibility: "Information about ingredients, allergens, nutritional values, shelf life, and other mandatory labeling details must be provided and approved by the client.",
+
+foodPackagingContactText: "I will help you develop your food packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5994,6 +6134,76 @@ premiumResultCustomDesign: "Индивидуальный дизайн преми
 premiumWhyMeText1: "Премиальная упаковка требует внимания не только к визуальному оформлению, но и к качеству его воспроизведения во время производства. Я совмещаю графический дизайн с профессиональными знаниями допечатной подготовки.",
 
 premiumContactText: "Я помогу разработать выразительный дизайн премиальной упаковки с учётом её дальнейшего производства.",
+        // COMMON — FOOD PACKAGING DESIGN
+
+commonPackagingMaterialInformationRequirements: "При разработке учитываю особенности упаковочного материала, размещение информации о продукте и требования печатного производства.",
+
+commonPackagingBoxesBagsPacksGraphics: "Разработка графического оформления коробок, пакетов и пачек",
+commonPackagingLogoNameInformation: "Размещение логотипа, названия и информации о продукте",
+commonPackagingDimensionsDielinesAdaptation: "Адаптация дизайна к размерам и развёрткам упаковки",
+commonPackagingCmykPantoneArtworkPreparation: "Подготовка макетов с учётом CMYK и дополнительных красок Pantone",
+
+commonPackagingAttractiveProductGraphics: "Привлекательное графическое оформление продукции",
+commonPackagingThoughtfulInformationPlacement: "Продуманное размещение текстовой и графической информации",
+commonPackagingFormatAdaptedDesign: "Дизайн, адаптированный к формату упаковки",
+commonPackagingPrintReadyArtwork: "Подготовленные к печати макеты",
+
+commonPackagingChocolateCandyManufacturers: "Производители шоколада и конфет",
+commonPackagingSnackBrands: "Бренды снеков и закусок",
+commonPackagingCerealPastaManufacturers: "Производители круп и макаронных изделий",
+commonPackagingCoffeeTeaManufacturers: "Производители кофе и чая",
+commonPackagingBakeries: "Пекарни и хлебопекарные предприятия",
+commonPackagingDairyManufacturers: "Производители молочной продукции",
+commonPackagingFarms: "Фермерские хозяйства",
+commonPackagingRetailBrandsChains: "Торговые марки и сети магазинов",
+
+commonPackagingWhyMePrepressExperience: "Я совмещаю графический дизайн с опытом профессиональной допечатной подготовки. Учитываю особенности цветовоспроизведения, работу с CMYK и Pantone, технические требования типографии, вылеты, безопасные зоны и конструктивные особенности упаковки.",
+
+commonPackagingWhyMeTechnicalRisk: "Это помогает подготовить дизайн к реальному производству и снизить риск технических ошибок.",
+
+commonPackagingClientProductInformation: "Размещение предоставленной заказчиком информации о продукте",
+
+commonPackagingContactProductBrief: "Расскажите о вашем продукте, типе упаковки и желаемом визуальном стиле. Если у вас есть логотип, фотографии, развёртка упаковки, информация для маркировки или технические требования типографии, отправьте их вместе с заданием.",
+
+
+// FOOD PACKAGING DESIGN — SEO
+
+foodPackagingSeoTitle: "Дизайн пищевой упаковки на заказ | Bogaturev Design",
+
+foodPackagingSeoDescription: "Дизайн упаковки для продуктов питания, сладостей, снеков, кофе и чая. Разработка оформления коробок и пакетов, подготовка макетов к печати.",
+
+
+// FOOD PACKAGING DESIGN — CONTENT
+
+foodPackagingHeroTitle: "Дизайн пищевой упаковки",
+
+foodPackagingSubtitle: "Разработка дизайна упаковки для продуктов питания, сладостей, снеков и другой пищевой продукции",
+
+foodPackagingProblemText1: "Ваш продукт качественный, но его упаковка недостаточно привлекает внимание покупателей, не выделяется среди конкурентов или не передаёт особенностей бренда?",
+
+foodPackagingProblemText2: "Я разработаю дизайн пищевой упаковки, который поможет представить продукт, подчеркнуть его преимущества и создать узнаваемый визуальный образ.",
+
+foodPackagingWorkConcept: "Разработка визуальной концепции пищевой упаковки",
+
+foodPackagingWorkDesign: "Создание дизайна упаковки для продуктов питания",
+
+foodPackagingWorkConfectionery: "Разработка оформления упаковки сладостей и кондитерских изделий",
+
+foodPackagingWorkSnacks: "Создание дизайна упаковки снеков и сухих продуктов",
+
+foodPackagingWorkMandatoryInformation: "Размещение предоставленных заказчиком данных о составе, пищевой ценности, сроках годности и маркировке",
+
+foodPackagingResultCustomDesign: "Индивидуальный дизайн пищевой упаковки",
+
+foodPackagingResultProductVariants: "Возможность адаптации оформления для разных вкусов, объёмов и вариантов продукции",
+
+foodPackagingAudienceNewProducts: "Компании, запускающие новые продукты питания",
+
+foodPackagingWhyMeText1: "Дизайн пищевой упаковки должен не только привлекать внимание покупателей, но и корректно воспроизводиться при печати на выбранном упаковочном материале.",
+
+foodPackagingMandatoryInformationResponsibility: "Информацию о составе, аллергенах, пищевой ценности, сроках годности и другие обязательные данные предоставляет и утверждает заказчик.",
+
+foodPackagingContactText: "Я помогу разработать дизайн пищевой упаковки и подготовить макет к печати.",
         
         // GRAPHIC DESIGN — SEO
 
