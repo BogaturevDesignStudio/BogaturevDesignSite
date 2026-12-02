@@ -98,7 +98,62 @@ prepressLargeFormatDescription: "Підготовка файлів для бан
 
 prepressImpositionTitle: "Спуск шпальт",
 
-prepressImpositionDescription: "Розміщення сторінок і друкованих елементів на аркуші відповідно до формату, способу друку та технологічних вимог виробництва."
+
+prepressImpositionDescription: "Розміщення сторінок і друкованих елементів на аркуші відповідно до формату, способу друку та технологічних вимог виробництва.",
+
+
+// =====================================================
+// BRANDING — SEO
+// =====================================================
+
+brandingSeoTitle: "Брендинг і фірмовий стиль на замовлення | Bogaturev Design",
+
+brandingSeoDescription: "Розробка фірмового стилю, брендбуків, ділової поліграфії, брендингу упаковки та оформлення соціальних мереж. Послуги брендингу від Bogaturev Design.",
+
+
+// BRANDING — HERO
+
+brandingHeroTitle: "Брендинг і фірмовий стиль",
+
+brandingHeroDescription: "Розробка єдиної візуальної системи бренду: від фірмового стилю та брендбука до оформлення ділових матеріалів, упаковки й цифрових носіїв.",
+
+
+// BRANDING — CARDS
+
+brandingIdentityTitle: "Фірмовий стиль",
+
+brandingIdentityDescription: "Розробка єдиної візуальної системи бренду: кольори, типографіка, графічні елементи та правила їх використання.",
+
+
+brandingGuidelinesTitle: "Брендбук",
+
+brandingGuidelinesDescription: "Створення керівництва з використання фірмового стилю для друкованої продукції, цифрових носіїв і реклами.",
+
+
+brandingStationeryTitle: "Фірмова ділова поліграфія",
+
+brandingStationeryDescription: "Розробка візиток, фірмових бланків, конвертів, папок, комерційних пропозицій та інших ділових матеріалів у єдиному стилі компанії.",
+
+
+brandingPackagingTitle: "Брендинг упаковки",
+
+brandingPackagingDescription: "Адаптація фірмового стилю до упаковки та етикеток: використання логотипа, корпоративних кольорів, типографіки й графічних елементів.",
+
+
+brandingSocialMediaTitle: "Оформлення соціальних мереж",
+
+brandingSocialMediaDescription: "Створення шаблонів публікацій, обкладинок, аватарів і візуального оформлення для соціальних мереж та цифрових платформ.",
+
+
+brandingRefreshTitle: "Оновлення фірмового стилю",
+
+brandingRefreshDescription: "Модернізація наявного фірмового стилю зі збереженням впізнаваності бренду, його характеру та основних цінностей.",
+
+
+brandingImplementationTitle: "Впровадження фірмового стилю",
+
+brandingImplementationDescription: "Адаптація айдентики для друкованої продукції, зовнішньої реклами, сувенірної продукції та цифрових носіїв."
+
 
 
     },
@@ -200,7 +255,62 @@ prepressLargeFormatDescription: "File preparation for banners, signs and other l
 
 prepressImpositionTitle: "Print Imposition",
 
-prepressImpositionDescription: "Arrangement of pages and printed elements on a sheet according to sheet format, printing method and technical production requirements."
+
+prepressImpositionDescription: "Arrangement of pages and printed elements on a sheet according to sheet format, printing method and technical production requirements.",
+
+
+// =====================================================
+// BRANDING — SEO
+// =====================================================
+
+brandingSeoTitle: "Professional Branding and Brand Identity Design | Bogaturev Design",
+
+brandingSeoDescription: "Brand identity design, brand guidelines, corporate stationery, packaging branding and social media design. Professional branding services by Bogaturev Design.",
+
+
+// BRANDING — HERO
+
+brandingHeroTitle: "Branding and Brand Identity",
+
+brandingHeroDescription: "Development of a consistent visual brand system, from brand identity and brand guidelines to business materials, packaging and digital media.",
+
+
+// BRANDING — CARDS
+
+brandingIdentityTitle: "Brand Identity Design",
+
+brandingIdentityDescription: "Development of a consistent visual brand system, including colors, typography, graphic elements and guidelines for their use.",
+
+
+brandingGuidelinesTitle: "Brand Guidelines",
+
+brandingGuidelinesDescription: "Creation of brand identity guidelines for printed materials, digital media and advertising.",
+
+
+brandingStationeryTitle: "Corporate Stationery and Business Materials",
+
+brandingStationeryDescription: "Design of business cards, letterheads, envelopes, folders, business proposals and other business materials in a consistent corporate style.",
+
+
+brandingPackagingTitle: "Packaging Branding",
+
+brandingPackagingDescription: "Adaptation of brand identity for packaging and labels, including logos, corporate colors, typography and graphic elements.",
+
+
+brandingSocialMediaTitle: "Social Media Branding",
+
+brandingSocialMediaDescription: "Creation of post templates, cover images, profile pictures and visual assets for social media and digital platforms.",
+
+
+brandingRefreshTitle: "Brand Identity Refresh",
+
+brandingRefreshDescription: "Modernization of an existing brand identity while preserving brand recognition, character and core values.",
+
+
+brandingImplementationTitle: "Brand Identity Implementation",
+
+brandingImplementationDescription: "Adaptation of brand identity for printed materials, outdoor advertising, promotional merchandise and digital media."
+
 
 
     },
@@ -302,7 +412,62 @@ prepressLargeFormatDescription: "Подготовка файлов для бан
 
 prepressImpositionTitle: "Спуск полос",
 
-prepressImpositionDescription: "Размещение страниц и печатных элементов на листе в соответствии с форматом, способом печати и технологическими требованиями производства."
+
+prepressImpositionDescription: "Размещение страниц и печатных элементов на листе в соответствии с форматом, способом печати и технологическими требованиями производства.",
+
+
+// =====================================================
+// BRANDING — SEO
+// =====================================================
+
+brandingSeoTitle: "Брендинг и фирменный стиль на заказ | Bogaturev Design",
+
+brandingSeoDescription: "Разработка фирменного стиля, брендбуков, деловой полиграфии, брендинга упаковки и оформления социальных сетей. Услуги брендинга от Bogaturev Design.",
+
+
+// BRANDING — HERO
+
+brandingHeroTitle: "Брендинг и фирменный стиль",
+
+brandingHeroDescription: "Разработка единой визуальной системы бренда: от фирменного стиля и брендбука до оформления деловых материалов, упаковки и цифровых носителей.",
+
+
+// BRANDING — CARDS
+
+brandingIdentityTitle: "Фирменный стиль",
+
+brandingIdentityDescription: "Разработка единой визуальной системы бренда: цвета, типографика, графические элементы и правила их использования.",
+
+
+brandingGuidelinesTitle: "Брендбук",
+
+brandingGuidelinesDescription: "Создание руководства по использованию фирменного стиля для печатной продукции, цифровых носителей и рекламы.",
+
+
+brandingStationeryTitle: "Фирменная деловая полиграфия",
+
+brandingStationeryDescription: "Разработка визиток, фирменных бланков, конвертов, папок, коммерческих предложений и других деловых материалов в едином стиле компании.",
+
+
+brandingPackagingTitle: "Брендинг упаковки",
+
+brandingPackagingDescription: "Адаптация фирменного стиля для упаковки и этикеток: использование логотипа, корпоративных цветов, типографики и графических элементов.",
+
+
+brandingSocialMediaTitle: "Оформление социальных сетей",
+
+brandingSocialMediaDescription: "Создание шаблонов публикаций, обложек, аватаров и визуального оформления для социальных сетей и цифровых платформ.",
+
+
+brandingRefreshTitle: "Обновление фирменного стиля",
+
+brandingRefreshDescription: "Модернизация существующего фирменного стиля с сохранением узнаваемости бренда, его характера и основных ценностей.",
+
+
+brandingImplementationTitle: "Внедрение фирменного стиля",
+
+brandingImplementationDescription: "Адаптация айдентики для печатной продукции, наружной рекламы, сувенирной продукции и цифровых носителей."
+
 
 
     }
