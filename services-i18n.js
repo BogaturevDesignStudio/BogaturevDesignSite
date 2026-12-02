@@ -272,7 +272,7 @@ presentationFileFormats: "Формати файлів і підготовка п
 presentationGoogleSlides: "Google Slides (за запитом)",
 presentationDisplayPreparation: "Підготовка до демонстрації",
 
-presentationContactText: "Розкажіть про мету вашої презентації, її тематику та кількість слайдів, і я розроблю професійний дизайн для вашої аудиторії",
+presentationContactText: "Розкажіть про мету вашої презентації, її тематику та кількість слайдів, і я розроблю професійний дизайн для вашої аудиторії.",
         // COMMON — EDITORIAL DESIGN
 
 commonMultipageLayout: "Верстка багатосторінкових макетів",
