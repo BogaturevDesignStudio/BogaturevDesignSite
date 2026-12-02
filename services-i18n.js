@@ -2019,6 +2019,71 @@ householdPackagingMandatoryInformationResponsibility: "Інструкції із
 householdPackagingContactBrief: "Розкажіть про вашу продукцію, тип пакування, розміри та бажаний візуальний стиль. Якщо у вас є логотип, фотографії тари, розміри етикеток, інструкції, попередження, маркування або технічні вимоги друкарні, надішліть їх разом із завданням.",
 
 householdPackagingContactText: "Я допоможу розробити дизайн пакування побутової хімії та підготувати макети до друку.",
+        // COMMON — PRODUCT LABEL DESIGN
+
+commonPackagingLabelMaterialRequirements: "Під час розробки враховую форму пакування, розміри етикетки, особливості матеріалів і вимоги друкарського виробництва.",
+
+commonPackagingProductVisualConcept: "Створення візуальної концепції оформлення продукції",
+commonPackagingSelfAdhesiveLabelDesign: "Дизайн самоклейних етикеток для пляшок, банок та іншої тари",
+commonPackagingClientBarcodesIngredientsInstructions: "Розміщення наданих замовником штрихкодів, складу, інструкцій і маркування",
+commonPackagingLabelDimensionsShapeAdaptation: "Адаптація дизайну до різних розмірів і форм етикеток",
+commonPackagingCutContoursTechnicalElements: "Підготовка контурів висікання та технічних елементів",
+
+commonPackagingAttractiveBrandCharacterDesign: "Привабливе оформлення відповідно до характеру бренду",
+commonPackagingInformationVisualHierarchy: "Продуману візуальну ієрархію інформації",
+commonPackagingLabelShapeDimensionsAdaptedDesign: "Дизайн, адаптований до розмірів і форми етикетки",
+commonPackagingCorrectTextGraphicPlacement: "Коректне розміщення текстових і графічних елементів",
+commonPackagingConsistentLabelSeries: "Можливість створення серії етикеток у єдиному стилі",
+
+commonPackagingBeverageManufacturers: "Виробники напоїв",
+commonPackagingNaturalProductManufacturers: "Виробники натуральної продукції",
+commonPackagingOnlineStoresRetailBrands: "Інтернет-магазини та торговельні марки",
+
+commonPackagingWhyMeCmykPantoneCutContours: "Працюю з кольоровою моделлю CMYK, додатковими фарбами Pantone, вильотами, безпечними зонами, контурами висікання та вимогами друкарні.",
+
+commonPackagingWhyMeSelfAdhesiveMaterials: "Враховую особливості друку на різних матеріалах, зокрема самоклейному папері та плівці, щоб підготувати макет до подальшого виробництва.",
+
+commonPackagingLabelArtworkAgreedSize: "Макет етикетки в узгодженому розмірі",
+commonPackagingOptionalTechnicalCutColor: "Контур висікання окремим технічним кольором — за потреби",
+commonPackagingAdditionalLabelVariants: "Додаткові варіанти етикеток за умови узгодження серії продукції",
+
+
+// PRODUCT LABEL DESIGN — SEO
+
+productLabelSeoTitle: "Дизайн етикеток на замовлення | Bogaturev Design",
+
+productLabelSeoDescription: "Дизайн етикеток для харчових продуктів, напоїв, косметики та побутової хімії. Розробка товарних етикеток і професійна підготовка макетів до друку.",
+
+
+// PRODUCT LABEL DESIGN — CONTENT
+
+productLabelHeroTitle: "Дизайн етикеток",
+
+productLabelSubtitle: "Розробка товарних етикеток для різних видів продукції з професійною підготовкою до друку",
+
+productLabelProblemText1: "Вашому продукту потрібна приваблива етикетка, яка допоможе вирізнитися серед конкурентів, підкреслить особливості бренду та надасть покупцеві необхідну інформацію?",
+
+productLabelProblemText2: "Я розроблю дизайн етикетки, який поєднає виразне графічне оформлення, зручне розміщення інформації та технічну підготовку до друку.",
+
+productLabelWorkCustomDesign: "Розробка індивідуального дизайну товарних етикеток",
+
+productLabelWorkFoodBeverages: "Розробка етикеток для харчових продуктів і напоїв",
+
+productLabelWorkCosmeticsPerfume: "Створення дизайну етикеток для косметики та парфумерії",
+
+productLabelWorkHouseholdChemicals: "Розробка оформлення етикеток побутової хімії",
+
+productLabelResultCustomDesign: "Індивідуальний дизайн товарної етикетки",
+
+productLabelResultFutureAdaptation: "Можливість подальшої адаптації до нових товарів та об'ємів пакування",
+
+productLabelWhyMeText1: "Етикетка має не лише привертати увагу, а й правильно відтворюватися під час друку. Я поєдную графічний дизайн із професійним досвідом додрукарської підготовки, тому враховую технічні особливості виробництва ще на етапі розробки оформлення.",
+
+productLabelMandatoryInformationResponsibility: "Інформацію про склад, характеристики продукту, інструкції, попередження та інші обов'язкові дані для маркування надає й затверджує замовник.",
+
+productLabelContactBrief: "Розкажіть про ваш продукт, розміри етикетки, тип пакування та бажаний візуальний стиль. Якщо у вас є логотип, фотографії товару, інформація для маркування, технічні вимоги друкарні або приклади етикеток, які вам подобаються, надішліть їх разом із завданням.",
+
+productLabelContactText: "Я допоможу розробити дизайн етикетки та підготувати макет до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4307,6 +4372,71 @@ householdPackagingMandatoryInformationResponsibility: "Instructions for use, war
 householdPackagingContactBrief: "Tell me about your products, packaging type, dimensions, and preferred visual style. If you have a logo, container photographs, label dimensions, instructions, warnings, labeling information, or technical requirements from your printer, please send them along with your project brief.",
 
 householdPackagingContactText: "I will help you develop your household chemical packaging design and prepare the artwork for printing.",
+        // COMMON — PRODUCT LABEL DESIGN
+
+commonPackagingLabelMaterialRequirements: "During the design process, I consider the packaging shape, label dimensions, material characteristics, and print production requirements.",
+
+commonPackagingProductVisualConcept: "Development of a visual concept for product design",
+commonPackagingSelfAdhesiveLabelDesign: "Self-adhesive label design for bottles, cans, and other containers",
+commonPackagingClientBarcodesIngredientsInstructions: "Placement of client-provided barcodes, ingredient information, instructions, and labeling details",
+commonPackagingLabelDimensionsShapeAdaptation: "Adaptation of the design to different label dimensions and shapes",
+commonPackagingCutContoursTechnicalElements: "Preparation of die-cutting contours and technical elements",
+
+commonPackagingAttractiveBrandCharacterDesign: "Attractive visual design that reflects the brand's character",
+commonPackagingInformationVisualHierarchy: "A carefully planned visual hierarchy of information",
+commonPackagingLabelShapeDimensionsAdaptedDesign: "Design adapted to the dimensions and shape of the label",
+commonPackagingCorrectTextGraphicPlacement: "Accurate placement of text and graphic elements",
+commonPackagingConsistentLabelSeries: "Option to create a series of labels in a consistent visual style",
+
+commonPackagingBeverageManufacturers: "Beverage manufacturers",
+commonPackagingNaturalProductManufacturers: "Natural product manufacturers",
+commonPackagingOnlineStoresRetailBrands: "Online stores and retail brands",
+
+commonPackagingWhyMeCmykPantoneCutContours: "I work with the CMYK color model, additional Pantone spot colors, bleeds, safe zones, die-cutting contours, and printer requirements.",
+
+commonPackagingWhyMeSelfAdhesiveMaterials: "I consider printing characteristics across different materials, including self-adhesive paper and film, to prepare artwork for subsequent production.",
+
+commonPackagingLabelArtworkAgreedSize: "Label artwork in the agreed dimensions",
+commonPackagingOptionalTechnicalCutColor: "Die-cutting contour in a separate technical spot color — if required",
+commonPackagingAdditionalLabelVariants: "Additional label variants when a product series is included in the agreed scope",
+
+
+// PRODUCT LABEL DESIGN — SEO
+
+productLabelSeoTitle: "Custom Product Label Design | Bogaturev Design",
+
+productLabelSeoDescription: "Label design for food products, beverages, cosmetics, and household chemicals. Custom product labels and professional print-ready artwork preparation.",
+
+
+// PRODUCT LABEL DESIGN — CONTENT
+
+productLabelHeroTitle: "Label Design",
+
+productLabelSubtitle: "Custom product label design for various product categories with professional print-ready artwork preparation",
+
+productLabelProblemText1: "Does your product need an attractive label that helps it stand out from competitors, reflects your brand's identity, and provides customers with essential information?",
+
+productLabelProblemText2: "I will develop a label design that combines distinctive graphics, clear information placement, and professional preparation for printing.",
+
+productLabelWorkCustomDesign: "Development of custom product label designs",
+
+productLabelWorkFoodBeverages: "Label design for food products and beverages",
+
+productLabelWorkCosmeticsPerfume: "Label design for cosmetics and perfumes",
+
+productLabelWorkHouseholdChemicals: "Label design for household chemical products",
+
+productLabelResultCustomDesign: "Custom product label design",
+
+productLabelResultFutureAdaptation: "Option to adapt the design to new products and packaging volumes in the future",
+
+productLabelWhyMeText1: "A label must not only attract attention but also reproduce correctly during printing. I combine graphic design with professional prepress experience, allowing me to consider technical production requirements from the initial design stage.",
+
+productLabelMandatoryInformationResponsibility: "Information about ingredients, product characteristics, instructions, warnings, and other mandatory labeling details must be provided and approved by the client.",
+
+productLabelContactBrief: "Tell me about your product, label dimensions, packaging type, and preferred visual style. If you have a logo, product photographs, labeling information, technical requirements from your printer, or examples of labels you like, please send them along with your project brief.",
+
+productLabelContactText: "I will help you develop your label design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -6594,6 +6724,71 @@ householdPackagingMandatoryInformationResponsibility: "Инструкции по
 householdPackagingContactBrief: "Расскажите о вашей продукции, типе упаковки, размерах и желаемом визуальном стиле. Если у вас есть логотип, фотографии тары, размеры этикеток, инструкции, предупреждения, маркировка или технические требования типографии, отправьте их вместе с заданием.",
 
 householdPackagingContactText: "Я помогу разработать дизайн упаковки бытовой химии и подготовить макеты к печати.",
+        // COMMON — PRODUCT LABEL DESIGN
+
+commonPackagingLabelMaterialRequirements: "При разработке учитываю форму упаковки, размеры этикетки, особенности материалов и требования печатного производства.",
+
+commonPackagingProductVisualConcept: "Создание визуальной концепции оформления продукции",
+commonPackagingSelfAdhesiveLabelDesign: "Дизайн самоклеящихся этикеток для бутылок, банок и другой тары",
+commonPackagingClientBarcodesIngredientsInstructions: "Размещение предоставленных заказчиком штрихкодов, состава, инструкций и маркировки",
+commonPackagingLabelDimensionsShapeAdaptation: "Адаптация дизайна к различным размерам и формам этикеток",
+commonPackagingCutContoursTechnicalElements: "Подготовка контуров высечки и технических элементов",
+
+commonPackagingAttractiveBrandCharacterDesign: "Привлекательное оформление в соответствии с характером бренда",
+commonPackagingInformationVisualHierarchy: "Продуманную визуальную иерархию информации",
+commonPackagingLabelShapeDimensionsAdaptedDesign: "Дизайн, адаптированный к размерам и форме этикетки",
+commonPackagingCorrectTextGraphicPlacement: "Корректное размещение текстовых и графических элементов",
+commonPackagingConsistentLabelSeries: "Возможность создания серии этикеток в едином стиле",
+
+commonPackagingBeverageManufacturers: "Производители напитков",
+commonPackagingNaturalProductManufacturers: "Производители натуральной продукции",
+commonPackagingOnlineStoresRetailBrands: "Интернет-магазины и торговые марки",
+
+commonPackagingWhyMeCmykPantoneCutContours: "Работаю с цветовой моделью CMYK, дополнительными красками Pantone, вылетами, безопасными зонами, контурами высечки и требованиями типографии.",
+
+commonPackagingWhyMeSelfAdhesiveMaterials: "Учитываю особенности печати на различных материалах, в частности самоклеящейся бумаге и плёнке, чтобы подготовить макет к дальнейшему производству.",
+
+commonPackagingLabelArtworkAgreedSize: "Макет этикетки в согласованном размере",
+commonPackagingOptionalTechnicalCutColor: "Контур высечки отдельным техническим цветом — при необходимости",
+commonPackagingAdditionalLabelVariants: "Дополнительные варианты этикеток при условии согласования серии продукции",
+
+
+// PRODUCT LABEL DESIGN — SEO
+
+productLabelSeoTitle: "Дизайн этикеток на заказ | Bogaturev Design",
+
+productLabelSeoDescription: "Дизайн этикеток для продуктов питания, напитков, косметики и бытовой химии. Разработка товарных этикеток и профессиональная подготовка макетов к печати.",
+
+
+// PRODUCT LABEL DESIGN — CONTENT
+
+productLabelHeroTitle: "Дизайн этикеток",
+
+productLabelSubtitle: "Разработка товарных этикеток для различных видов продукции с профессиональной подготовкой к печати",
+
+productLabelProblemText1: "Вашему продукту нужна привлекательная этикетка, которая поможет выделиться среди конкурентов, подчеркнёт особенности бренда и предоставит покупателю необходимую информацию?",
+
+productLabelProblemText2: "Я разработаю дизайн этикетки, который объединит выразительное графическое оформление, удобное размещение информации и техническую подготовку к печати.",
+
+productLabelWorkCustomDesign: "Разработка индивидуального дизайна товарных этикеток",
+
+productLabelWorkFoodBeverages: "Разработка этикеток для продуктов питания и напитков",
+
+productLabelWorkCosmeticsPerfume: "Создание дизайна этикеток для косметики и парфюмерии",
+
+productLabelWorkHouseholdChemicals: "Разработка оформления этикеток бытовой химии",
+
+productLabelResultCustomDesign: "Индивидуальный дизайн товарной этикетки",
+
+productLabelResultFutureAdaptation: "Возможность дальнейшей адаптации к новым товарам и объёмам упаковки",
+
+productLabelWhyMeText1: "Этикетка должна не только привлекать внимание, но и правильно воспроизводиться при печати. Я совмещаю графический дизайн с профессиональным опытом допечатной подготовки, поэтому учитываю технические особенности производства ещё на этапе разработки оформления.",
+
+productLabelMandatoryInformationResponsibility: "Информацию о составе, характеристиках продукта, инструкции, предупреждения и другие обязательные данные для маркировки предоставляет и утверждает заказчик.",
+
+productLabelContactBrief: "Расскажите о вашем продукте, размерах этикетки, типе упаковки и желаемом визуальном стиле. Если у вас есть логотип, фотографии товара, информация для маркировки, технические требования типографии или примеры этикеток, которые вам нравятся, отправьте их вместе с заданием.",
+
+productLabelContactText: "Я помогу разработать дизайн этикетки и подготовить макет к печати.",
         
         // GRAPHIC DESIGN — SEO
 
