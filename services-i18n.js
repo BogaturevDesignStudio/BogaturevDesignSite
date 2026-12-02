@@ -1035,6 +1035,60 @@ packagingBrandingWhyMeText1: "Я поєдную графічний дизайн 
 packagingBrandingWhyMeText2: "Під час розробки враховую особливості матеріалів, способу друку, кольоровідтворення, вильотів, розмірів і технічних вимог виробництва. Це допомагає створювати візуально узгоджені та технічно підготовлені макети.",
 
 packagingBrandingContactText: "Розкажіть про ваш товар, тип упаковки та фірмовий стиль бренду. Я допоможу адаптувати айдентику до упаковки та підготувати макети для подальшого виробництва.",
+        // COMMON — SOCIAL MEDIA BRANDING
+
+commonProfileAvatarCoverDesign: "Оформлення аватара та обкладинок профілю",
+commonPostTemplateCreation: "Створення шаблонів для дописів",
+commonAdvertisingInformationPostDesign: "Дизайн рекламних та інформаційних публікацій",
+commonStoriesTemplateCreation: "Створення шаблонів Stories",
+commonVideoReelsCoverDesign: "Оформлення обкладинок для відео та Reels",
+commonBrandGraphicElementsDevelopment: "Розробка фірмових графічних елементів",
+commonSocialPlatformDesignAdaptation: "Адаптація дизайну до різних соціальних платформ",
+commonPublicationMaterialsPreparation: "Підготовка готових матеріалів для публікації",
+
+commonProfessionalProfileDesign: "Професійне оформлення профілю",
+commonReadyPostTemplateSet: "Набір готових шаблонів для дописів",
+commonBrandedStoriesAdvertisingTemplates: "Фірмові шаблони Stories і рекламних матеріалів",
+commonRecognizableBrandIdentity: "Впізнаваний візуальний образ бренду",
+commonReadyFilesForFurtherUse: "Готові файли для подальшого використання",
+
+commonExpertsSpecialists: "Експерти та фахівці",
+
+commonPostTemplates: "Шаблони дописів",
+commonStoriesTemplates: "Шаблони Stories",
+commonSocialMediaCovers: "Обкладинки для соціальних мереж",
+commonProfileAvatar: "Аватар профілю",
+commonAdvertisingMaterialTemplates: "Шаблони рекламних матеріалів",
+commonPngJpgPublicationFiles: "Файли PNG та JPG для публікації",
+commonPdfTemplateUsageRecommendations: "PDF з рекомендаціями щодо використання шаблонів — за домовленістю",
+
+
+// SOCIAL MEDIA BRANDING — SEO
+
+socialBrandingSeoTitle: "Оформлення соціальних мереж та дизайн соцмереж | Bogaturev Design",
+
+socialBrandingSeoDescription: "Оформлення соціальних мереж для бізнесу та брендів: дизайн профілів, аватарів, обкладинок, шаблонів дописів, Stories і рекламних матеріалів у єдиному фірмовому стилі.",
+
+
+// SOCIAL MEDIA BRANDING — CONTENT
+
+socialBrandingHeroTitle: "Оформлення соціальних мереж",
+
+socialBrandingSubtitle: "Створення єдиного візуального стилю соціальних мереж для впізнаваного та професійного образу бренду",
+
+socialBrandingProblemText1: "Соціальні мережі бренду виглядають розрізнено, публікації мають різний стиль, а візуальне оформлення не відповідає фірмовому стилю компанії?",
+
+socialBrandingProblemText2: "Я розроблю єдину візуальну систему для соціальних мереж, яка допоможе зробити профіль впізнаваним, професійним і візуально пов'язаним із вашим брендом.",
+
+socialBrandingWorkConcept: "Розробка візуальної концепції соціальних мереж",
+
+socialBrandingResultVisualStyle: "Єдиний візуальний стиль соціальних мереж",
+
+socialBrandingWhyMeText1: "Я створюю оформлення соціальних мереж не як набір окремих зображень, а як єдину візуальну систему бренду. Кожен елемент розробляю з урахуванням фірмового стилю, зручності використання та особливостей цифрових платформ.",
+
+socialBrandingWhyMeText2: "Завдяки досвіду в графічному дизайні я допомагаю створити візуальне оформлення, яке буде послідовним і впізнаваним у дописах, Stories, рекламних матеріалах та інших форматах соціальних мереж.",
+
+socialBrandingContactText: "Розкажіть про ваш бренд, соціальні мережі та бажаний стиль оформлення. Я допоможу створити єдину візуальну систему, яка зробить сторінки впізнаваними та підтримає фірмовий стиль компанії.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2339,6 +2393,60 @@ packagingBrandingWhyMeText1: "I combine graphic design with prepress experience 
 packagingBrandingWhyMeText2: "During the design process, I consider material properties, printing methods, color reproduction, bleeds, dimensions and technical production requirements. This helps create visually consistent and technically prepared artwork.",
 
 packagingBrandingContactText: "Tell me about your product, packaging type and brand identity. I will help adapt your visual identity to packaging and prepare the artwork for production.",
+        // COMMON — SOCIAL MEDIA BRANDING
+
+commonProfileAvatarCoverDesign: "Profile avatar and cover design",
+commonPostTemplateCreation: "Creation of social media post templates",
+commonAdvertisingInformationPostDesign: "Design of promotional and informational posts",
+commonStoriesTemplateCreation: "Creation of Stories templates",
+commonVideoReelsCoverDesign: "Cover design for videos and Reels",
+commonBrandGraphicElementsDevelopment: "Development of branded graphic elements",
+commonSocialPlatformDesignAdaptation: "Design adaptation for different social media platforms",
+commonPublicationMaterialsPreparation: "Preparation of ready-to-publish materials",
+
+commonProfessionalProfileDesign: "Professional profile design",
+commonReadyPostTemplateSet: "A set of ready-to-use post templates",
+commonBrandedStoriesAdvertisingTemplates: "Branded Stories and advertising templates",
+commonRecognizableBrandIdentity: "A recognizable visual brand identity",
+commonReadyFilesForFurtherUse: "Ready-to-use files for future use",
+
+commonExpertsSpecialists: "Experts and professionals",
+
+commonPostTemplates: "Post templates",
+commonStoriesTemplates: "Stories templates",
+commonSocialMediaCovers: "Social media covers",
+commonProfileAvatar: "Profile avatar",
+commonAdvertisingMaterialTemplates: "Advertising material templates",
+commonPngJpgPublicationFiles: "PNG and JPG files for publishing",
+commonPdfTemplateUsageRecommendations: "PDF with template usage recommendations as agreed",
+
+
+// SOCIAL MEDIA BRANDING — SEO
+
+socialBrandingSeoTitle: "Social Media Branding and Design | Bogaturev Design",
+
+socialBrandingSeoDescription: "Social media design for businesses and brands: profile design, avatars, covers, post templates, Stories and advertising materials with a consistent brand identity.",
+
+
+// SOCIAL MEDIA BRANDING — CONTENT
+
+socialBrandingHeroTitle: "Social Media Branding",
+
+socialBrandingSubtitle: "Creation of a consistent social media visual style for a recognizable and professional brand image",
+
+socialBrandingProblemText1: "Do your brand's social media pages look inconsistent, with posts in different styles and visuals that do not match your corporate identity?",
+
+socialBrandingProblemText2: "I will develop a unified visual system for social media that helps make your profile recognizable, professional and visually connected to your brand.",
+
+socialBrandingWorkConcept: "Development of a social media visual concept",
+
+socialBrandingResultVisualStyle: "A consistent visual style across social media",
+
+socialBrandingWhyMeText1: "I approach social media design not as a collection of individual images but as a unified visual brand system. Every element is developed with brand identity, usability and the characteristics of digital platforms in mind.",
+
+socialBrandingWhyMeText2: "With experience in graphic design, I help create a consistent and recognizable visual identity across posts, Stories, advertising materials and other social media formats.",
+
+socialBrandingContactText: "Tell me about your brand, social media platforms and preferred visual style. I will help create a unified visual system that makes your pages recognizable and reinforces your company's brand identity.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3643,6 +3751,60 @@ packagingBrandingWhyMeText1: "Я совмещаю графический диз�
 packagingBrandingWhyMeText2: "При разработке учитываю особенности материалов, способа печати, цветовоспроизведения, вылетов, размеров и технических требований производства. Это помогает создавать визуально согласованные и технически подготовленные макеты.",
 
 packagingBrandingContactText: "Расскажите о вашем товаре, типе упаковки и фирменном стиле бренда. Я помогу адаптировать айдентику к упаковке и подготовить макеты для дальнейшего производства.",
+        // COMMON — SOCIAL MEDIA BRANDING
+
+commonProfileAvatarCoverDesign: "Оформление аватара и обложек профиля",
+commonPostTemplateCreation: "Создание шаблонов для публикаций",
+commonAdvertisingInformationPostDesign: "Дизайн рекламных и информационных публикаций",
+commonStoriesTemplateCreation: "Создание шаблонов Stories",
+commonVideoReelsCoverDesign: "Оформление обложек для видео и Reels",
+commonBrandGraphicElementsDevelopment: "Разработка фирменных графических элементов",
+commonSocialPlatformDesignAdaptation: "Адаптация дизайна к различным социальным платформам",
+commonPublicationMaterialsPreparation: "Подготовка готовых материалов для публикации",
+
+commonProfessionalProfileDesign: "Профессиональное оформление профиля",
+commonReadyPostTemplateSet: "Набор готовых шаблонов для публикаций",
+commonBrandedStoriesAdvertisingTemplates: "Фирменные шаблоны Stories и рекламных материалов",
+commonRecognizableBrandIdentity: "Узнаваемый визуальный образ бренда",
+commonReadyFilesForFurtherUse: "Готовые файлы для дальнейшего использования",
+
+commonExpertsSpecialists: "Эксперты и специалисты",
+
+commonPostTemplates: "Шаблоны публикаций",
+commonStoriesTemplates: "Шаблоны Stories",
+commonSocialMediaCovers: "Обложки для социальных сетей",
+commonProfileAvatar: "Аватар профиля",
+commonAdvertisingMaterialTemplates: "Шаблоны рекламных материалов",
+commonPngJpgPublicationFiles: "Файлы PNG и JPG для публикации",
+commonPdfTemplateUsageRecommendations: "PDF с рекомендациями по использованию шаблонов — по договорённости",
+
+
+// SOCIAL MEDIA BRANDING — SEO
+
+socialBrandingSeoTitle: "Оформление социальных сетей и дизайн соцсетей | Bogaturev Design",
+
+socialBrandingSeoDescription: "Оформление социальных сетей для бизнеса и брендов: дизайн профилей, аватаров, обложек, шаблонов публикаций, Stories и рекламных материалов в едином фирменном стиле.",
+
+
+// SOCIAL MEDIA BRANDING — CONTENT
+
+socialBrandingHeroTitle: "Оформление социальных сетей",
+
+socialBrandingSubtitle: "Создание единого визуального стиля социальных сетей для узнаваемого и профессионального образа бренда",
+
+socialBrandingProblemText1: "Социальные сети бренда выглядят разрозненно, публикации имеют разный стиль, а визуальное оформление не соответствует фирменному стилю компании?",
+
+socialBrandingProblemText2: "Я разработаю единую визуальную систему для социальных сетей, которая поможет сделать профиль узнаваемым, профессиональным и визуально связанным с вашим брендом.",
+
+socialBrandingWorkConcept: "Разработка визуальной концепции социальных сетей",
+
+socialBrandingResultVisualStyle: "Единый визуальный стиль социальных сетей",
+
+socialBrandingWhyMeText1: "Я создаю оформление социальных сетей не как набор отдельных изображений, а как единую визуальную систему бренда. Каждый элемент разрабатываю с учётом фирменного стиля, удобства использования и особенностей цифровых платформ.",
+
+socialBrandingWhyMeText2: "Благодаря опыту в графическом дизайне я помогаю создать визуальное оформление, которое будет последовательным и узнаваемым в публикациях, Stories, рекламных материалах и других форматах социальных сетей.",
+
+socialBrandingContactText: "Расскажите о вашем бренде, социальных сетях и желаемом стиле оформления. Я помогу создать единую визуальную систему, которая сделает страницы узнаваемыми и поддержит фирменный стиль компании.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
