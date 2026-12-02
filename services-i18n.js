@@ -1375,6 +1375,80 @@ mainImageWhyMeText2: "Під час роботи враховую компози
 mainImageWhyMeText3: "Завдяки досвіду в графічному дизайні та додрукарській підготовці можу професійно обробити й підготувати зображення для використання в картці товару та каталозі маркетплейсу.",
 
 mainImageContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я підготую головне зображення, яке чітко представить продукцію та допоможе привернути увагу покупців.",
+        // COMMON — AMAZON A+ CONTENT
+
+commonProductPageVisualModulesDesign: "Дизайн візуальних модулів для сторінки товару",
+commonBrandedBannersCreation: "Створення брендових банерів",
+commonProductFeaturesDesign: "Оформлення характеристик та особливостей товару",
+commonComparisonTablesInformationBlocksDesign: "Дизайн порівняльних таблиць та інформаційних блоків",
+commonTypographyColorSchemeSelection: "Добір типографіки та кольорової гами",
+commonBrandIdentityUsage: "Використання фірмового стилю бренду",
+commonProductImagesProcessingAdaptation: "Обробка й адаптація зображень продукції",
+
+commonProductPageConsistentVisualStyle: "Єдиний візуальний стиль сторінки товару",
+commonBrandedBannersGraphicModules: "Брендові банери та графічні модулі",
+commonClearProductBenefitsPresentation: "Наочну презентацію переваг продукції",
+commonCohesiveContentVisualDesign: "Цілісне візуальне оформлення контенту",
+
+commonAmazonSellerBrands: "Бренди, що продають товари на Amazon",
+commonConsumerGoodsManufacturers: "Виробники споживчих товарів",
+commonPrivateLabelBrands: "Бренди Private Label",
+commonNewAmazonBrands: "Нові бренди, що виходять на Amazon",
+commonElectronicsManufacturers: "Виробники електроніки",
+commonClothingAccessoriesBrands: "Бренди одягу та аксесуарів",
+commonSportsGoodsBrands: "Бренди спортивних товарів",
+
+commonBrandedBanners: "Брендові банери",
+commonInformationModules: "Інформаційні модулі",
+commonProductBenefitsBlocks: "Блоки з перевагами продукції",
+commonOptionalComparisonTables: "Порівняльні таблиці — за потреби",
+commonProductImagesAgreedFormats: "Зображення товару в погоджених форматах",
+
+
+// AMAZON A+ CONTENT — SEO
+
+aplusSeoTitle: "Дизайн Amazon A+ Content для товарів | Bogaturev Design",
+
+aplusSeoDescription: "Дизайн Amazon A+ Content для брендів і товарів: банери, інформаційні модулі, порівняльні таблиці та візуальне оформлення сторінки товару на Amazon.",
+
+
+// AMAZON A+ CONTENT — CONTENT
+
+aplusHeroTitle: "Дизайн Amazon A+ Content",
+
+aplusSubtitle: "Розробка розширеного візуального контенту для сторінок товарів на Amazon: брендові банери, інформаційні модулі та презентація переваг продукції",
+
+aplusProblemText1: "Ви продаєте якісний товар на Amazon, але стандартного опису недостатньо, щоб повноцінно представити його переваги та розкрити особливості бренду?",
+
+aplusProblemText2: "Amazon A+ Content дає змогу доповнити сторінку товару візуальними модулями, зображеннями та структурованою інформацією за умови доступності цієї функції для вашого облікового запису.",
+
+aplusProblemText3: "Я розроблю дизайн A+ Content, який допоможе послідовно представити продукцію, підкреслити її переваги та створити цілісний візуальний образ бренду.",
+
+aplusWorkConcept: "Розробка концепції Amazon A+ Content",
+
+aplusWorkAmazonRequirements: "Підготовка дизайну з урахуванням вимог Amazon A+ Content",
+
+aplusResultProfessionalDesign: "Професійний дизайн Amazon A+ Content",
+
+aplusResultAmazonUploadImages: "Зображення, підготовлені для завантаження в Amazon",
+
+aplusResultModuleRequirements: "Дизайн з урахуванням технічних вимог обраних модулів",
+
+aplusEligibilityText: "Використання A+ Content залежить від відповідності облікового запису та бренду умовам Amazon.",
+
+aplusWhyMeText1: "Я створюю A+ Content не просто як набір привабливих банерів, а як єдину візуальну систему, яка допомагає послідовно представити товар і бренд покупцеві.",
+
+aplusWhyMeText2: "Під час розробки враховую особливості продукції, фірмовий стиль, візуальну ієрархію, читабельність тексту, композицію зображень і вимоги Amazon до оформлення A+ Content.",
+
+aplusWhyMeText3: "Завдяки досвіду в графічному дизайні та створенні комерційних візуальних матеріалів можу розробити професійне оформлення, яке матиме цілісний і сучасний вигляд.",
+
+aplusModuleFileFormats: "Файли JPG або PNG відповідно до вимог модулів",
+
+aplusAmazonUploadMaterials: "Графічні матеріали, підготовлені для завантаження в Amazon",
+
+aplusPackageAgreement: "Кількість модулів, формати файлів та склад готового комплекту узгоджуються перед початком роботи. Публікація контенту й остаточне схвалення матеріалів залежать від Amazon.",
+
+aplusContactText: "Розкажіть про ваш товар і бренд на Amazon. Я розроблю дизайн A+ Content, який допоможе наочно представити переваги продукції та створити цілісну презентацію бренду.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3019,6 +3093,80 @@ mainImageWhyMeText2: "During the design process, I consider composition, product
 mainImageWhyMeText3: "With experience in graphic design and prepress, I can professionally edit and prepare images for use in product listings and marketplace catalogs.",
 
 mainImageContactText: "Tell me about your product and the marketplace where you plan to sell it. I will prepare a main image that clearly presents your product and helps attract customers' attention.",
+        // COMMON — AMAZON A+ CONTENT
+
+commonProductPageVisualModulesDesign: "Design of visual modules for product pages",
+commonBrandedBannersCreation: "Creation of branded banners",
+commonProductFeaturesDesign: "Visual presentation of product specifications and features",
+commonComparisonTablesInformationBlocksDesign: "Design of comparison tables and information blocks",
+commonTypographyColorSchemeSelection: "Selection of typography and color schemes",
+commonBrandIdentityUsage: "Application of brand identity",
+commonProductImagesProcessingAdaptation: "Editing and adaptation of product images",
+
+commonProductPageConsistentVisualStyle: "A consistent visual style across the product page",
+commonBrandedBannersGraphicModules: "Branded banners and graphic modules",
+commonClearProductBenefitsPresentation: "A clear presentation of product benefits",
+commonCohesiveContentVisualDesign: "Cohesive visual content design",
+
+commonAmazonSellerBrands: "Brands selling products on Amazon",
+commonConsumerGoodsManufacturers: "Consumer goods manufacturers",
+commonPrivateLabelBrands: "Private label brands",
+commonNewAmazonBrands: "New brands entering the Amazon marketplace",
+commonElectronicsManufacturers: "Electronics manufacturers",
+commonClothingAccessoriesBrands: "Clothing and accessories brands",
+commonSportsGoodsBrands: "Sporting goods brands",
+
+commonBrandedBanners: "Branded banners",
+commonInformationModules: "Information modules",
+commonProductBenefitsBlocks: "Product benefit sections",
+commonOptionalComparisonTables: "Comparison tables if required",
+commonProductImagesAgreedFormats: "Product images in the agreed formats",
+
+
+// AMAZON A+ CONTENT — SEO
+
+aplusSeoTitle: "Amazon A+ Content Design for Products | Bogaturev Design",
+
+aplusSeoDescription: "Amazon A+ Content design for brands and products: banners, information modules, comparison tables and visual design for Amazon product pages.",
+
+
+// AMAZON A+ CONTENT — CONTENT
+
+aplusHeroTitle: "Amazon A+ Content Design",
+
+aplusSubtitle: "Enhanced visual content design for Amazon product pages, including branded banners, information modules and product benefit presentations",
+
+aplusProblemText1: "Do you sell a high-quality product on Amazon but find that the standard description is insufficient to fully communicate its benefits and showcase your brand?",
+
+aplusProblemText2: "Amazon A+ Content allows you to enhance product pages with visual modules, images and structured information, provided this feature is available for your account.",
+
+aplusProblemText3: "I will develop an A+ Content design that helps present your products consistently, highlight their benefits and create a cohesive visual brand image.",
+
+aplusWorkConcept: "Development of an Amazon A+ Content design concept",
+
+aplusWorkAmazonRequirements: "Design preparation according to Amazon A+ Content requirements",
+
+aplusResultProfessionalDesign: "Professional Amazon A+ Content design",
+
+aplusResultAmazonUploadImages: "Images prepared for upload to Amazon",
+
+aplusResultModuleRequirements: "Design tailored to the technical requirements of the selected modules",
+
+aplusEligibilityText: "Access to A+ Content depends on whether your account and brand meet Amazon's eligibility requirements.",
+
+aplusWhyMeText1: "I create A+ Content not simply as a collection of attractive banners but as a cohesive visual system that helps present your product and brand consistently to customers.",
+
+aplusWhyMeText2: "During the design process, I consider product characteristics, brand identity, visual hierarchy, text readability, image composition and Amazon A+ Content design requirements.",
+
+aplusWhyMeText3: "With experience in graphic design and creating commercial visual materials, I can develop a professional design with a cohesive and modern appearance.",
+
+aplusModuleFileFormats: "JPG or PNG files according to module requirements",
+
+aplusAmazonUploadMaterials: "Graphic materials prepared for upload to Amazon",
+
+aplusPackageAgreement: "The number of modules, file formats and contents of the final package are agreed upon before work begins. Content publication and final approval of materials are subject to Amazon's requirements and review.",
+
+aplusContactText: "Tell me about your product and brand on Amazon. I will develop an A+ Content design that clearly presents your product benefits and creates a cohesive brand presentation.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -4663,6 +4811,80 @@ mainImageWhyMeText2: "Во время работы учитываю композ
 mainImageWhyMeText3: "Благодаря опыту в графическом дизайне и допечатной подготовке могу профессионально обработать и подготовить изображение для использования в карточке товара и каталоге маркетплейса.",
 
 mainImageContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я подготовлю главное изображение, которое чётко представит продукцию и поможет привлечь внимание покупателей.",
+        // COMMON — AMAZON A+ CONTENT
+
+commonProductPageVisualModulesDesign: "Дизайн визуальных модулей для страницы товара",
+commonBrandedBannersCreation: "Создание брендовых баннеров",
+commonProductFeaturesDesign: "Оформление характеристик и особенностей товара",
+commonComparisonTablesInformationBlocksDesign: "Дизайн сравнительных таблиц и информационных блоков",
+commonTypographyColorSchemeSelection: "Подбор типографики и цветовой гаммы",
+commonBrandIdentityUsage: "Использование фирменного стиля бренда",
+commonProductImagesProcessingAdaptation: "Обработка и адаптация изображений продукции",
+
+commonProductPageConsistentVisualStyle: "Единый визуальный стиль страницы товара",
+commonBrandedBannersGraphicModules: "Брендовые баннеры и графические модули",
+commonClearProductBenefitsPresentation: "Наглядную презентацию преимуществ продукции",
+commonCohesiveContentVisualDesign: "Целостное визуальное оформление контента",
+
+commonAmazonSellerBrands: "Бренды, продающие товары на Amazon",
+commonConsumerGoodsManufacturers: "Производители потребительских товаров",
+commonPrivateLabelBrands: "Бренды Private Label",
+commonNewAmazonBrands: "Новые бренды, выходящие на Amazon",
+commonElectronicsManufacturers: "Производители электроники",
+commonClothingAccessoriesBrands: "Бренды одежды и аксессуаров",
+commonSportsGoodsBrands: "Бренды спортивных товаров",
+
+commonBrandedBanners: "Брендовые баннеры",
+commonInformationModules: "Информационные модули",
+commonProductBenefitsBlocks: "Блоки с преимуществами продукции",
+commonOptionalComparisonTables: "Сравнительные таблицы — при необходимости",
+commonProductImagesAgreedFormats: "Изображения товара в согласованных форматах",
+
+
+// AMAZON A+ CONTENT — SEO
+
+aplusSeoTitle: "Дизайн Amazon A+ Content для товаров | Bogaturev Design",
+
+aplusSeoDescription: "Дизайн Amazon A+ Content для брендов и товаров: баннеры, информационные модули, сравнительные таблицы и визуальное оформление страницы товара на Amazon.",
+
+
+// AMAZON A+ CONTENT — CONTENT
+
+aplusHeroTitle: "Дизайн Amazon A+ Content",
+
+aplusSubtitle: "Разработка расширенного визуального контента для страниц товаров на Amazon: брендовые баннеры, информационные модули и презентация преимуществ продукции",
+
+aplusProblemText1: "Вы продаёте качественный товар на Amazon, но стандартного описания недостаточно, чтобы полноценно представить его преимущества и раскрыть особенности бренда?",
+
+aplusProblemText2: "Amazon A+ Content позволяет дополнить страницу товара визуальными модулями, изображениями и структурированной информацией при условии доступности этой функции для вашего аккаунта.",
+
+aplusProblemText3: "Я разработаю дизайн A+ Content, который поможет последовательно представить продукцию, подчеркнуть её преимущества и создать целостный визуальный образ бренда.",
+
+aplusWorkConcept: "Разработка концепции Amazon A+ Content",
+
+aplusWorkAmazonRequirements: "Подготовка дизайна с учётом требований Amazon A+ Content",
+
+aplusResultProfessionalDesign: "Профессиональный дизайн Amazon A+ Content",
+
+aplusResultAmazonUploadImages: "Изображения, подготовленные для загрузки на Amazon",
+
+aplusResultModuleRequirements: "Дизайн с учётом технических требований выбранных модулей",
+
+aplusEligibilityText: "Использование A+ Content зависит от соответствия аккаунта и бренда условиям Amazon.",
+
+aplusWhyMeText1: "Я создаю A+ Content не просто как набор привлекательных баннеров, а как единую визуальную систему, которая помогает последовательно представить товар и бренд покупателю.",
+
+aplusWhyMeText2: "При разработке учитываю особенности продукции, фирменный стиль, визуальную иерархию, читаемость текста, композицию изображений и требования Amazon к оформлению A+ Content.",
+
+aplusWhyMeText3: "Благодаря опыту в графическом дизайне и создании коммерческих визуальных материалов могу разработать профессиональное оформление, которое будет иметь целостный и современный вид.",
+
+aplusModuleFileFormats: "Файлы JPG или PNG в соответствии с требованиями модулей",
+
+aplusAmazonUploadMaterials: "Графические материалы, подготовленные для загрузки на Amazon",
+
+aplusPackageAgreement: "Количество модулей, форматы файлов и состав готового комплекта согласовываются перед началом работы. Публикация контента и окончательное одобрение материалов зависят от Amazon.",
+
+aplusContactText: "Расскажите о вашем товаре и бренде на Amazon. Я разработаю дизайн A+ Content, который поможет наглядно представить преимущества продукции и создать целостную презентацию бренда.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
