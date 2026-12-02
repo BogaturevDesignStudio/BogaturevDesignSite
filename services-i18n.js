@@ -134,6 +134,45 @@ businessCardResultDesign: "Індивідуальний дизайн візит�
 businessCardWhyMeText: "Завдяки досвіду в графічному дизайні та додрукарській підготовці я приділяю увагу не лише зовнішньому вигляду візитки, а й технічній правильності макета. Враховую колірну модель, вильоти, безпечні зони та вимоги друкарні, щоб зменшити ризик помилок під час друку.",
 
 businessCardContactText: "Розкажіть, який стиль візитки вам потрібен, і я розроблю професійний дизайн із підготовкою макета до друку.",
+        // COMMON — ADVERTISING DESIGN
+
+commonAdvertisingFormats: "Створення рекламних макетів різних форматів",
+commonColorTypography: "Підбір колірної палітри та типографіки",
+commonTextImagePlacement: "Грамотне розміщення тексту та зображень",
+commonSingleDoubleSided: "Розробка односторонніх і двосторонніх макетів",
+commonWebSocialFiles: "Файли для публікації в інтернеті та соціальних мережах",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonRetailStores: "Магазини й торговельні мережі",
+commonBeautySalons: "Салони краси",
+commonFitnessClubs: "Фітнес-клуби",
+commonMedicalCenters: "Медичні центри",
+commonEventOrganizers: "Організатори заходів",
+commonEducationalInstitutions: "Освітні заклади",
+commonServiceCompanies: "Компанії сфери послуг",
+
+// LEAFLET DESIGN — SEO
+
+leafletSeoTitle: "Дизайн листівок і флаєрів на замовлення | Bogaturev Design",
+
+leafletSeoDescription: "Професійний дизайн листівок і флаєрів для бізнесу, акцій та заходів. Розробка рекламних макетів із підготовкою до друку відповідно до вимог друкарні.",
+
+// LEAFLET DESIGN — CONTENT
+
+leafletSubtitle: "Рекламні листівки та флаєри для просування бізнесу, товарів і послуг",
+
+leafletProblemText1: "Потрібна рекламна листівка або флаєр, який приверне увагу потенційних клієнтів і допоможе зрозуміло представити вашу пропозицію?",
+
+leafletProblemText2: "Я розроблю індивідуальний дизайн рекламної поліграфії, який підкреслить переваги вашої компанії та буде підготовлений до якісного друку.",
+
+leafletWorkDesign: "Розробка індивідуального дизайну листівок і флаєрів",
+
+leafletResultDesign: "Індивідуальний дизайн листівки або флаєра",
+
+leafletWhyMeText: "Я розробляю рекламну поліграфію з урахуванням принципів графічного дизайну та технічних вимог друкарень. Завдяки досвіду в додрукарській підготовці приділяю увагу колірній моделі, якості зображень, вильотам і безпечним зонам, щоб зменшити ризик помилок під час друку.",
+
+leafletContactText: "Розкажіть про вашу компанію, рекламну акцію або захід, і я розроблю дизайн листівки чи флаєра з підготовкою макета до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -537,6 +576,45 @@ businessCardResultDesign: "A custom business card design",
 businessCardWhyMeText: "Thanks to my experience in graphic design and prepress, I focus not only on the appearance of your business card but also on the technical accuracy of the artwork. I take into account color mode, bleeds, safe zones and printing company requirements to reduce the risk of printing errors.",
 
 businessCardContactText: "Tell me what style of business card you need, and I will create a professional design with print-ready artwork preparation.",
+        // COMMON — ADVERTISING DESIGN
+
+commonAdvertisingFormats: "Creation of advertising artwork in various formats",
+commonColorTypography: "Color palette and typography selection",
+commonTextImagePlacement: "Effective arrangement of text and images",
+commonSingleDoubleSided: "Single-sided and double-sided artwork design",
+commonWebSocialFiles: "Files for websites and social media",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonRetailStores: "Retail stores and chains",
+commonBeautySalons: "Beauty salons",
+commonFitnessClubs: "Fitness clubs",
+commonMedicalCenters: "Medical centers",
+commonEventOrganizers: "Event organizers",
+commonEducationalInstitutions: "Educational institutions",
+commonServiceCompanies: "Service businesses",
+
+// LEAFLET DESIGN — SEO
+
+leafletSeoTitle: "Custom Leaflet and Flyer Design | Bogaturev Design",
+
+leafletSeoDescription: "Professional leaflet and flyer design for businesses, promotions and events. Custom advertising artwork with print preparation according to printing company requirements.",
+
+// LEAFLET DESIGN — CONTENT
+
+leafletSubtitle: "Promotional leaflets and flyers for businesses, products and services",
+
+leafletProblemText1: "Need a promotional leaflet or flyer that attracts potential customers and clearly communicates your offer?",
+
+leafletProblemText2: "I will create a custom promotional print design that highlights your company's strengths and is professionally prepared for high-quality printing.",
+
+leafletWorkDesign: "Custom leaflet and flyer design",
+
+leafletResultDesign: "A custom leaflet or flyer design",
+
+leafletWhyMeText: "I design promotional print materials with graphic design principles and printing company requirements in mind. Thanks to my experience in prepress, I pay particular attention to color mode, image quality, bleeds and safe zones to reduce the risk of printing errors.",
+
+leafletContactText: "Tell me about your company, promotion or event, and I will create a leaflet or flyer design with professional print preparation.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -940,6 +1018,45 @@ businessCardResultDesign: "Индивидуальный дизайн визит�
 businessCardWhyMeText: "Благодаря опыту в графическом дизайне и допечатной подготовке я уделяю внимание не только внешнему виду визитки, но и технической правильности макета. Учитываю цветовую модель, вылеты, безопасные зоны и требования типографии, чтобы снизить риск ошибок при печати.",
 
 businessCardContactText: "Расскажите, какой стиль визитки вам нужен, и я разработаю профессиональный дизайн с подготовкой макета к печати.",
+        // COMMON — ADVERTISING DESIGN
+
+commonAdvertisingFormats: "Создание рекламных макетов различных форматов",
+commonColorTypography: "Подбор цветовой палитры и типографики",
+commonTextImagePlacement: "Грамотное размещение текста и изображений",
+commonSingleDoubleSided: "Разработка односторонних и двусторонних макетов",
+commonWebSocialFiles: "Файлы для публикации в интернете и социальных сетях",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonRetailStores: "Магазины и торговые сети",
+commonBeautySalons: "Салоны красоты",
+commonFitnessClubs: "Фитнес-клубы",
+commonMedicalCenters: "Медицинские центры",
+commonEventOrganizers: "Организаторы мероприятий",
+commonEducationalInstitutions: "Образовательные учреждения",
+commonServiceCompanies: "Компании сферы услуг",
+
+// LEAFLET DESIGN — SEO
+
+leafletSeoTitle: "Дизайн листовок и флаеров на заказ | Bogaturev Design",
+
+leafletSeoDescription: "Профессиональный дизайн листовок и флаеров для бизнеса, акций и мероприятий. Разработка рекламных макетов с подготовкой к печати в соответствии с требованиями типографии.",
+
+// LEAFLET DESIGN — CONTENT
+
+leafletSubtitle: "Рекламные листовки и флаеры для продвижения бизнеса, товаров и услуг",
+
+leafletProblemText1: "Нужна рекламная листовка или флаер, который привлечёт внимание потенциальных клиентов и поможет понятно представить ваше предложение?",
+
+leafletProblemText2: "Я разработаю индивидуальный дизайн рекламной полиграфии, который подчеркнёт преимущества вашей компании и будет подготовлен к качественной печати.",
+
+leafletWorkDesign: "Разработка индивидуального дизайна листовок и флаеров",
+
+leafletResultDesign: "Индивидуальный дизайн листовки или флаера",
+
+leafletWhyMeText: "Я разрабатываю рекламную полиграфию с учётом принципов графического дизайна и технических требований типографий. Благодаря опыту в допечатной подготовке уделяю внимание цветовой модели, качеству изображений, вылетам и безопасным зонам, чтобы снизить риск ошибок при печати.",
+
+leafletContactText: "Расскажите о вашей компании, рекламной акции или мероприятии, и я разработаю дизайн листовки или флаера с подготовкой макета к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
