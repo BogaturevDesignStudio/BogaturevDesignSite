@@ -876,6 +876,66 @@ identityWhyMeText2: "Завдяки досвіду в графічному ди�
 identityWhyMeText3: "Це допомагає створити візуальну систему, яку зручно використовувати на різних носіях.",
 
 identityContactText: "Розкажіть мені про ваш бренд, сферу діяльності та завдання. Я допоможу розробити фірмовий стиль, який підкреслить індивідуальність компанії та буде придатним для використання в друкованих і цифрових матеріалах.",
+        // COMMON — BRAND GUIDELINES
+
+commonLogoUsageRulesCreation: "Створення правил використання логотипа",
+commonPrimarySecondaryPalette: "Систематизація основної та додаткової колірної палітри",
+commonTypographyRulesDescription: "Опис фірмових шрифтів і правил типографіки",
+commonGraphicPlacementRulesDefinition: "Визначення правил розміщення графічних елементів",
+commonBrandApplicationExamplesPreparation: "Підготовка прикладів застосування фірмового стилю",
+
+commonUnifiedBrandUsageRules: "Єдині правила використання фірмового стилю",
+commonLogoUsageRecommendations: "Рекомендації щодо використання логотипа",
+commonSystematizedBrandPalette: "Систематизовану колірну палітру бренду",
+commonBrandFontUsageRules: "Правила використання фірмових шрифтів",
+commonBrandApplicationExamples: "Приклади застосування фірмового стилю",
+commonAgreedProjectSourceFiles: "Вихідні файли проєкту відповідно до узгодженого комплекту",
+
+commonLargeCompanies: "Великі компанії",
+
+commonIllustratorSourceByAgreement: "Вихідний файл Adobe Illustrator (AI) — за домовленістю",
+commonLogoVariantsUsageRules: "Правила використання логотипа та його варіантів",
+commonBrandCmykRgbValues: "Значення фірмових кольорів у CMYK та RGB",
+commonBrandHexCodes: "HEX-коди фірмових кольорів",
+commonBrandFontsListRecommendations: "Перелік фірмових шрифтів і рекомендації щодо їх використання",
+commonGraphicPlacementRules: "Правила розміщення графічних елементів",
+commonAdditionalAgreedGraphics: "Додаткові графічні матеріали відповідно до узгодженого завдання",
+
+
+// BRAND GUIDELINES — SEO
+
+guidelinesSeoTitle: "Розробка брендбука та гайдлайнів бренду | Bogaturev Design",
+
+guidelinesSeoDescription: "Професійна розробка брендбука: правила використання логотипа, фірмових кольорів, шрифтів і графічних елементів. Створення брендгайду у форматі PDF.",
+
+
+// BRAND GUIDELINES — CONTENT
+
+guidelinesHeroTitle: "Розробка брендбука",
+
+guidelinesSubtitle: "Створення посібника з використання фірмового стилю для підтримання цілісного та впізнаваного образу бренду",
+
+guidelinesProblemText1: "У компанії є логотип і фірмовий стиль, але немає чітких правил їх використання? Через це рекламні та корпоративні матеріали виглядають по-різному, а бренд втрачає візуальну цілісність.",
+
+guidelinesProblemText2: "Я розроблю структурований брендбук, який систематизує візуальні елементи бренду та допоможе правильно використовувати фірмовий стиль у друкованих і цифрових матеріалах.",
+
+guidelinesWorkStructure: "Розробка структури брендбука",
+
+guidelinesWorkIdentityDescription: "Опис візуальної айдентики бренду",
+
+guidelinesWorkPrintDigital: "Оформлення брендбука для цифрового використання та друку",
+
+guidelinesResultBrandbook: "Професійно оформлений брендбук",
+
+guidelinesResultPdfDocument: "Готовий PDF-документ для співробітників і підрядників",
+
+guidelinesWhyMeText1: "Завдяки досвіду в графічному дизайні та додрукарській підготовці я приділяю увагу не лише візуальному оформленню брендбука, а й практичності його використання.",
+
+guidelinesWhyMeText2: "Правила використання логотипа, кольорів, шрифтів і графічних елементів подаю у зрозумілій структурі, щоб співробітники, дизайнери, маркетологи та друкарні могли послідовно застосовувати айдентику.",
+
+guidelinesDeliverablePdf: "Брендбук у форматі PDF",
+
+guidelinesContactText: "Розкажіть про вашу компанію та наявний фірмовий стиль. Надішліть логотип, графічні матеріали й побажання щодо структури документа. Я допоможу створити брендбук, який систематизує правила використання візуальної айдентики.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2021,6 +2081,66 @@ identityWhyMeText2: "My experience in graphic design and prepress allows me to c
 identityWhyMeText3: "This helps create a visual system that is easy to use across different media.",
 
 identityContactText: "Tell me about your brand, industry, and objectives. I will help you develop a brand identity that reflects your company's individuality and works effectively in both print and digital materials.",
+        // COMMON — BRAND GUIDELINES
+
+commonLogoUsageRulesCreation: "Development of logo usage guidelines",
+commonPrimarySecondaryPalette: "Organization of primary and secondary color palettes",
+commonTypographyRulesDescription: "Documentation of brand fonts and typography rules",
+commonGraphicPlacementRulesDefinition: "Definition of graphic element placement rules",
+commonBrandApplicationExamplesPreparation: "Preparation of brand identity application examples",
+
+commonUnifiedBrandUsageRules: "Consistent brand identity usage guidelines",
+commonLogoUsageRecommendations: "Logo usage recommendations",
+commonSystematizedBrandPalette: "A structured brand color palette",
+commonBrandFontUsageRules: "Brand font usage guidelines",
+commonBrandApplicationExamples: "Brand identity application examples",
+commonAgreedProjectSourceFiles: "Project source files according to the agreed deliverables",
+
+commonLargeCompanies: "Large companies",
+
+commonIllustratorSourceByAgreement: "Adobe Illustrator (AI) source file by agreement",
+commonLogoVariantsUsageRules: "Guidelines for using the logo and its variations",
+commonBrandCmykRgbValues: "Brand color values in CMYK and RGB",
+commonBrandHexCodes: "Brand color HEX codes",
+commonBrandFontsListRecommendations: "List of brand fonts and usage recommendations",
+commonGraphicPlacementRules: "Graphic element placement rules",
+commonAdditionalAgreedGraphics: "Additional graphic materials according to the agreed project scope",
+
+
+// BRAND GUIDELINES — SEO
+
+guidelinesSeoTitle: "Brand Guidelines and Brand Book Design | Bogaturev Design",
+
+guidelinesSeoDescription: "Professional brand book design: guidelines for using logos, brand colors, fonts and graphic elements. Creation of brand guidelines in PDF format.",
+
+
+// BRAND GUIDELINES — CONTENT
+
+guidelinesHeroTitle: "Brand Book Design",
+
+guidelinesSubtitle: "Creation of a brand identity guide to maintain a consistent and recognizable brand image",
+
+guidelinesProblemText1: "Does your company have a logo and brand identity but lack clear guidelines for their use? As a result, advertising and corporate materials look inconsistent, and the brand loses its visual coherence.",
+
+guidelinesProblemText2: "I will develop a structured brand book that organizes your brand's visual elements and helps ensure consistent use of your brand identity in printed and digital materials.",
+
+guidelinesWorkStructure: "Development of the brand book structure",
+
+guidelinesWorkIdentityDescription: "Documentation of the brand's visual identity",
+
+guidelinesWorkPrintDigital: "Brand book design for digital use and print",
+
+guidelinesResultBrandbook: "A professionally designed brand book",
+
+guidelinesResultPdfDocument: "A ready-to-use PDF document for employees and contractors",
+
+guidelinesWhyMeText1: "With experience in graphic design and prepress, I focus not only on the visual presentation of the brand book but also on its practical usability.",
+
+guidelinesWhyMeText2: "I present logo, color, font and graphic element usage guidelines in a clear structure so that employees, designers, marketing specialists and printing companies can apply the brand identity consistently.",
+
+guidelinesDeliverablePdf: "Brand book in PDF format",
+
+guidelinesContactText: "Tell me about your company and existing brand identity. Send me your logo, graphic materials and preferences regarding the document structure. I will help create a brand book that establishes clear guidelines for using your visual identity.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3166,6 +3286,66 @@ identityWhyMeText2: "Благодаря опыту в графическом д�
 identityWhyMeText3: "Это помогает создать визуальную систему, которую удобно использовать на разных носителях.",
 
 identityContactText: "Расскажите мне о вашем бренде, сфере деятельности и задачах. Я помогу разработать фирменный стиль, который подчеркнёт индивидуальность компании и будет пригоден для использования в печатных и цифровых материалах.",
+        // COMMON — BRAND GUIDELINES
+
+commonLogoUsageRulesCreation: "Создание правил использования логотипа",
+commonPrimarySecondaryPalette: "Систематизация основной и дополнительной цветовой палитры",
+commonTypographyRulesDescription: "Описание фирменных шрифтов и правил типографики",
+commonGraphicPlacementRulesDefinition: "Определение правил размещения графических элементов",
+commonBrandApplicationExamplesPreparation: "Подготовка примеров применения фирменного стиля",
+
+commonUnifiedBrandUsageRules: "Единые правила использования фирменного стиля",
+commonLogoUsageRecommendations: "Рекомендации по использованию логотипа",
+commonSystematizedBrandPalette: "Систематизированную цветовую палитру бренда",
+commonBrandFontUsageRules: "Правила использования фирменных шрифтов",
+commonBrandApplicationExamples: "Примеры применения фирменного стиля",
+commonAgreedProjectSourceFiles: "Исходные файлы проекта в соответствии с согласованным комплектом",
+
+commonLargeCompanies: "Крупные компании",
+
+commonIllustratorSourceByAgreement: "Исходный файл Adobe Illustrator (AI) — по договорённости",
+commonLogoVariantsUsageRules: "Правила использования логотипа и его вариантов",
+commonBrandCmykRgbValues: "Значения фирменных цветов в CMYK и RGB",
+commonBrandHexCodes: "HEX-коды фирменных цветов",
+commonBrandFontsListRecommendations: "Перечень фирменных шрифтов и рекомендации по их использованию",
+commonGraphicPlacementRules: "Правила размещения графических элементов",
+commonAdditionalAgreedGraphics: "Дополнительные графические материалы в соответствии с согласованным заданием",
+
+
+// BRAND GUIDELINES — SEO
+
+guidelinesSeoTitle: "Разработка брендбука и гайдлайнов бренда | Bogaturev Design",
+
+guidelinesSeoDescription: "Профессиональная разработка брендбука: правила использования логотипа, фирменных цветов, шрифтов и графических элементов. Создание брендгайда в формате PDF.",
+
+
+// BRAND GUIDELINES — CONTENT
+
+guidelinesHeroTitle: "Разработка брендбука",
+
+guidelinesSubtitle: "Создание руководства по использованию фирменного стиля для поддержания целостного и узнаваемого образа бренда",
+
+guidelinesProblemText1: "У компании есть логотип и фирменный стиль, но нет чётких правил их использования? Из-за этого рекламные и корпоративные материалы выглядят по-разному, а бренд теряет визуальную целостность.",
+
+guidelinesProblemText2: "Я разработаю структурированный брендбук, который систематизирует визуальные элементы бренда и поможет правильно использовать фирменный стиль в печатных и цифровых материалах.",
+
+guidelinesWorkStructure: "Разработка структуры брендбука",
+
+guidelinesWorkIdentityDescription: "Описание визуальной айдентики бренда",
+
+guidelinesWorkPrintDigital: "Оформление брендбука для цифрового использования и печати",
+
+guidelinesResultBrandbook: "Профессионально оформленный брендбук",
+
+guidelinesResultPdfDocument: "Готовый PDF-документ для сотрудников и подрядчиков",
+
+guidelinesWhyMeText1: "Благодаря опыту в графическом дизайне и допечатной подготовке я уделяю внимание не только визуальному оформлению брендбука, но и практичности его использования.",
+
+guidelinesWhyMeText2: "Правила использования логотипа, цветов, шрифтов и графических элементов представляю в понятной структуре, чтобы сотрудники, дизайнеры, маркетологи и типографии могли последовательно применять айдентику.",
+
+guidelinesDeliverablePdf: "Брендбук в формате PDF",
+
+guidelinesContactText: "Расскажите о вашей компании и существующем фирменном стиле. Пришлите логотип, графические материалы и пожелания относительно структуры документа. Я помогу создать брендбук, который систематизирует правила использования визуальной айдентики.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
