@@ -325,6 +325,52 @@ editorialWhyMeText: "Я створюю дизайн друкованих мат�
 editorialFoldLineRequirements: "Врахування ліній згину для буклетів",
 
 editorialContactText: "Розкажіть про ваш проєкт, формат, кількість сторінок і призначення друкованого матеріалу. Я розроблю дизайн брошури, каталогу або буклета з підготовкою до друку відповідно до вимог виробництва.",
+        // COMMON — TECHNICAL PREPARATION
+
+commonArtworkPrintRequirements: "Підготовка макетів до друку відповідно до вимог друкарні",
+commonCmykPrintRgbDigital: "Колірна модель CMYK для друку або RGB для цифрового використання",
+
+// COMMON — FOOD AND HOSPITALITY
+
+commonRestaurants: "Ресторани",
+commonCafes: "Кафе",
+commonBars: "Бари",
+commonCoffeeShops: "Кав'ярні",
+commonPizzerias: "Піцерії",
+commonFastFoodRestaurants: "Заклади швидкого харчування",
+commonConfectioneries: "Кондитерські",
+commonFoodDeliveryServices: "Служби доставки їжі",
+commonHotels: "Готелі",
+commonCateringCompanies: "Кейтерингові компанії",
+
+// MENU DESIGN — SEO
+
+menuSeoTitle: "Дизайн меню для кафе та ресторанів | Bogaturev Design",
+
+menuSeoDescription: "Професійний дизайн меню для ресторанів, кафе, барів і кав'ярень. Розробка друкованих та електронних меню, оформлення страв і цін, підготовка макетів до друку.",
+
+// MENU DESIGN — CONTENT
+
+menuSubtitle: "Сучасний дизайн меню для ресторанів, кафе, барів і кав'ярень",
+
+menuProblemText1: "Потрібне меню, яке матиме професійний вигляд, відповідатиме стилю закладу та допоможе відвідувачам легко обирати страви й напої?",
+
+menuProblemText2: "Я розроблю індивідуальний дизайн меню з продуманою структурою, читабельними текстами та підготовкою макета до друку або цифрового використання.",
+
+menuWorkDesign: "Розробка індивідуального дизайну меню",
+menuWorkPageFormats: "Створення односторінкових і багатосторінкових меню",
+menuWorkStructure: "Структурування розділів і категорій страв",
+menuWorkPhotosPrices: "Оформлення фотографій, цін та описів",
+menuWorkBrandIdentity: "Адаптація дизайну до фірмового стилю закладу",
+menuWorkPrintDigital: "Розробка друкованих та електронних меню",
+menuWorkQrCode: "Розміщення QR-коду для переходу до електронного меню за потреби",
+
+menuResultDesign: "Індивідуальний дизайн меню",
+menuResultStructure: "Зручну структуру меню для відвідувачів",
+
+menuWhyMeText: "Я створюю меню, які поєднують привабливий дизайн, зручну навігацію та технічно грамотну підготовку до друку. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу композиції, читабельності тексту, якості зображень, колірним моделям і вимогам друкарського виробництва.",
+
+menuContactText: "Розкажіть про ваш заклад, кількість позицій у меню, бажаний формат і спосіб використання. Я розроблю дизайн меню з підготовкою до друку або цифрового розміщення.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -919,6 +965,52 @@ editorialWhyMeText: "I design printed materials with readability, visual hierarc
 editorialFoldLineRequirements: "Consideration of booklet fold lines",
 
 editorialContactText: "Tell me about your project, format, number of pages and the intended use of your printed materials. I will create a brochure, catalog or booklet design with print preparation according to production requirements.",
+        // COMMON — TECHNICAL PREPARATION
+
+commonArtworkPrintRequirements: "Artwork preparation for printing according to printing company requirements",
+commonCmykPrintRgbDigital: "CMYK color mode for printing or RGB for digital use",
+
+// COMMON — FOOD AND HOSPITALITY
+
+commonRestaurants: "Restaurants",
+commonCafes: "Cafes",
+commonBars: "Bars",
+commonCoffeeShops: "Coffee shops",
+commonPizzerias: "Pizzerias",
+commonFastFoodRestaurants: "Fast food restaurants",
+commonConfectioneries: "Confectionery shops",
+commonFoodDeliveryServices: "Food delivery services",
+commonHotels: "Hotels",
+commonCateringCompanies: "Catering companies",
+
+// MENU DESIGN — SEO
+
+menuSeoTitle: "Menu Design for Cafes and Restaurants | Bogaturev Design",
+
+menuSeoDescription: "Professional menu design for restaurants, cafes, bars and coffee shops. Printed and digital menu design, food and price presentation, and artwork preparation for printing.",
+
+// MENU DESIGN — CONTENT
+
+menuSubtitle: "Modern menu design for restaurants, cafes, bars and coffee shops",
+
+menuProblemText1: "Need a professional menu that reflects your establishment's style and helps customers easily choose food and drinks?",
+
+menuProblemText2: "I will create a custom menu design with a well-planned structure, readable text and artwork prepared for printing or digital use.",
+
+menuWorkDesign: "Custom menu design",
+menuWorkPageFormats: "Creation of single-page and multi-page menus",
+menuWorkStructure: "Organization of menu sections and food categories",
+menuWorkPhotosPrices: "Presentation of photographs, prices and descriptions",
+menuWorkBrandIdentity: "Design adaptation to the establishment's brand identity",
+menuWorkPrintDigital: "Printed and digital menu design",
+menuWorkQrCode: "Placement of a QR code linking to the digital menu where required",
+
+menuResultDesign: "A custom menu design",
+menuResultStructure: "A user-friendly menu structure for customers",
+
+menuWhyMeText: "I create menus that combine attractive design, easy navigation and professional print preparation. Thanks to my experience in graphic design and prepress, I pay particular attention to composition, text readability, image quality, color modes and technical printing requirements.",
+
+menuContactText: "Tell me about your establishment, the number of menu items, your preferred format and intended use. I will create a menu design prepared for printing or digital publication.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1513,6 +1605,52 @@ editorialWhyMeText: "Я создаю дизайн печатных матери�
 editorialFoldLineRequirements: "Учёт линий сгиба для буклетов",
 
 editorialContactText: "Расскажите о вашем проекте, формате, количестве страниц и назначении печатного материала. Я разработаю дизайн брошюры, каталога или буклета с подготовкой к печати в соответствии с требованиями производства.",
+        // COMMON — TECHNICAL PREPARATION
+
+commonArtworkPrintRequirements: "Подготовка макетов к печати в соответствии с требованиями типографии",
+commonCmykPrintRgbDigital: "Цветовая модель CMYK для печати или RGB для цифрового использования",
+
+// COMMON — FOOD AND HOSPITALITY
+
+commonRestaurants: "Рестораны",
+commonCafes: "Кафе",
+commonBars: "Бары",
+commonCoffeeShops: "Кофейни",
+commonPizzerias: "Пиццерии",
+commonFastFoodRestaurants: "Заведения быстрого питания",
+commonConfectioneries: "Кондитерские",
+commonFoodDeliveryServices: "Службы доставки еды",
+commonHotels: "Отели",
+commonCateringCompanies: "Кейтеринговые компании",
+
+// MENU DESIGN — SEO
+
+menuSeoTitle: "Дизайн меню для кафе и ресторанов | Bogaturev Design",
+
+menuSeoDescription: "Профессиональный дизайн меню для ресторанов, кафе, баров и кофеен. Разработка печатных и электронных меню, оформление блюд и цен, подготовка макетов к печати.",
+
+// MENU DESIGN — CONTENT
+
+menuSubtitle: "Современный дизайн меню для ресторанов, кафе, баров и кофеен",
+
+menuProblemText1: "Нужно меню, которое будет выглядеть профессионально, соответствовать стилю заведения и поможет посетителям легко выбирать блюда и напитки?",
+
+menuProblemText2: "Я разработаю индивидуальный дизайн меню с продуманной структурой, читаемыми текстами и подготовкой макета к печати или цифровому использованию.",
+
+menuWorkDesign: "Разработка индивидуального дизайна меню",
+menuWorkPageFormats: "Создание одностраничных и многостраничных меню",
+menuWorkStructure: "Структурирование разделов и категорий блюд",
+menuWorkPhotosPrices: "Оформление фотографий, цен и описаний",
+menuWorkBrandIdentity: "Адаптация дизайна к фирменному стилю заведения",
+menuWorkPrintDigital: "Разработка печатных и электронных меню",
+menuWorkQrCode: "Размещение QR-кода для перехода к электронному меню при необходимости",
+
+menuResultDesign: "Индивидуальный дизайн меню",
+menuResultStructure: "Удобную структуру меню для посетителей",
+
+menuWhyMeText: "Я создаю меню, которые сочетают привлекательный дизайн, удобную навигацию и технически грамотную подготовку к печати. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание композиции, читаемости текста, качеству изображений, цветовым моделям и требованиям печатного производства.",
+
+menuContactText: "Расскажите о вашем заведении, количестве позиций в меню, желаемом формате и способе использования. Я разработаю дизайн меню с подготовкой к печати или цифровому размещению.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
