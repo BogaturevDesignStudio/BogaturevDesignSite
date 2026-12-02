@@ -273,6 +273,58 @@ presentationGoogleSlides: "Google Slides (за запитом)",
 presentationDisplayPreparation: "Підготовка до демонстрації",
 
 presentationContactText: "Розкажіть про мету вашої презентації, її тематику та кількість слайдів, і я розроблю професійний дизайн для вашої аудиторії",
+        // COMMON — EDITORIAL DESIGN
+
+commonMultipageLayout: "Верстка багатосторінкових макетів",
+commonPhotosTablesInfographics: "Оформлення фотографій, таблиць та інфографіки",
+commonBrandIdentityAdaptation: "Адаптація дизайну до фірмового стилю компанії",
+commonDigitalPdfVersion: "PDF-версію для цифрового використання",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonWholesaleSuppliers: "Оптові постачальники",
+commonFurnitureCompanies: "Меблеві компанії",
+commonCarDealerships: "Автосалони",
+commonTravelAgencies: "Туристичні агентства",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxPrinterRequirements: "PDF/X для друку відповідно до вимог друкарні",
+commonAiSourceByAgreement: "AI (Adobe Illustrator) або інші вихідні матеріали за домовленістю",
+commonPdfPreviewDigital: "PDF для перегляду та цифрового використання",
+commonCmykSpotColors: "Колірна модель CMYK або плашкові кольори за потреби",
+commonCorrectPageOrder: "Підготовка сторінок у правильному порядку",
+commonOutlinedEmbeddedFonts: "Шрифти, переведені в криві або вбудовані у PDF",
+commonTechnicalPreflight: "Перевірка основних технічних параметрів перед друком",
+
+// EDITORIAL DESIGN — SEO
+
+editorialSeoTitle: "Дизайн брошур, каталогів і буклетів | Bogaturev Design",
+
+editorialSeoDescription: "Професійний дизайн брошур, каталогів і буклетів для бізнесу. Верстка багатосторінкової поліграфії, оформлення сторінок і підготовка макетів до друку.",
+
+// EDITORIAL DESIGN — CONTENT
+
+editorialHeroTitle: "Дизайн брошур, каталогів і буклетів",
+
+editorialSubtitle: "Професійний дизайн і верстка друкованих матеріалів для бізнесу",
+
+editorialProblemText1: "Потрібна брошура, каталог або буклет, який професійно представить вашу компанію, товари чи послуги та допоможе донести важливу інформацію до клієнтів?",
+
+editorialProblemText2: "Я розроблю дизайн із продуманою структурою, зрозумілою подачею інформації та підготовкою макета відповідно до вимог друкарні.",
+
+editorialWorkDesign: "Розробка дизайну брошур, каталогів і буклетів",
+editorialWorkStructure: "Створення структури сторінок і розділів",
+editorialWorkFoldLines: "Підготовка буклетів з урахуванням ліній згину",
+
+editorialResultDesign: "Індивідуальний дизайн брошури, каталогу або буклета",
+editorialResultPageStyle: "Єдиний стиль оформлення сторінок",
+
+editorialWhyMeText: "Я створюю дизайн друкованих матеріалів з урахуванням зручності читання, візуальної ієрархії, фірмового стилю та технічних вимог друкарського виробництва. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу якості зображень, колірним моделям, вильотам, безпечним зонам і правильній підготовці багатосторінкових файлів.",
+
+editorialFoldLineRequirements: "Врахування ліній згину для буклетів",
+
+editorialContactText: "Розкажіть про ваш проєкт, формат, кількість сторінок і призначення друкованого матеріалу. Я розроблю дизайн брошури, каталогу або буклета з підготовкою до друку відповідно до вимог виробництва.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -815,6 +867,58 @@ presentationGoogleSlides: "Google Slides (on request)",
 presentationDisplayPreparation: "Preparation for presenting",
 
 presentationContactText: "Tell me about the purpose of your presentation, its topic and the number of slides, and I will create a professional design for your audience.",
+        // COMMON — EDITORIAL DESIGN
+
+commonMultipageLayout: "Multi-page artwork layout",
+commonPhotosTablesInfographics: "Design of photographs, tables and infographics",
+commonBrandIdentityAdaptation: "Design adaptation to the company's brand identity",
+commonDigitalPdfVersion: "A PDF version for digital use",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonWholesaleSuppliers: "Wholesale suppliers",
+commonFurnitureCompanies: "Furniture companies",
+commonCarDealerships: "Car dealerships",
+commonTravelAgencies: "Travel agencies",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxPrinterRequirements: "Print-ready PDF/X according to printing company requirements",
+commonAiSourceByAgreement: "AI (Adobe Illustrator) or other source materials as agreed",
+commonPdfPreviewDigital: "PDF for preview and digital use",
+commonCmykSpotColors: "CMYK color mode or spot colors where required",
+commonCorrectPageOrder: "Preparation of pages in the correct order",
+commonOutlinedEmbeddedFonts: "Fonts converted to outlines or embedded in the PDF",
+commonTechnicalPreflight: "Preflight checks of essential technical parameters before printing",
+
+// EDITORIAL DESIGN — SEO
+
+editorialSeoTitle: "Brochure, Catalog and Booklet Design | Bogaturev Design",
+
+editorialSeoDescription: "Professional brochure, catalog and booklet design for businesses. Multi-page print layout, page design and artwork preparation for printing.",
+
+// EDITORIAL DESIGN — CONTENT
+
+editorialHeroTitle: "Brochure, Catalog and Booklet Design",
+
+editorialSubtitle: "Professional design and layout of printed materials for businesses",
+
+editorialProblemText1: "Need a brochure, catalog or booklet that professionally presents your company, products or services and helps communicate important information to your customers?",
+
+editorialProblemText2: "I will create a design with a well-planned structure, clear presentation of information and artwork prepared according to printing company requirements.",
+
+editorialWorkDesign: "Brochure, catalog and booklet design",
+editorialWorkStructure: "Creation of page and section structures",
+editorialWorkFoldLines: "Booklet preparation with consideration of fold lines",
+
+editorialResultDesign: "A custom brochure, catalog or booklet design",
+editorialResultPageStyle: "A consistent design style across all pages",
+
+editorialWhyMeText: "I design printed materials with readability, visual hierarchy, brand identity and technical printing requirements in mind. Thanks to my experience in graphic design and prepress, I pay particular attention to image quality, color modes, bleeds, safe zones and the correct preparation of multi-page files.",
+
+editorialFoldLineRequirements: "Consideration of booklet fold lines",
+
+editorialContactText: "Tell me about your project, format, number of pages and the intended use of your printed materials. I will create a brochure, catalog or booklet design with print preparation according to production requirements.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1357,6 +1461,58 @@ presentationGoogleSlides: "Google Slides (по запросу)",
 presentationDisplayPreparation: "Подготовка к демонстрации",
 
 presentationContactText: "Расскажите о цели вашей презентации, её тематике и количестве слайдов, и я разработаю профессиональный дизайн для вашей аудитории.",
+        // COMMON — EDITORIAL DESIGN
+
+commonMultipageLayout: "Вёрстка многостраничных макетов",
+commonPhotosTablesInfographics: "Оформление фотографий, таблиц и инфографики",
+commonBrandIdentityAdaptation: "Адаптация дизайна к фирменному стилю компании",
+commonDigitalPdfVersion: "PDF-версию для цифрового использования",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonWholesaleSuppliers: "Оптовые поставщики",
+commonFurnitureCompanies: "Мебельные компании",
+commonCarDealerships: "Автосалоны",
+commonTravelAgencies: "Туристические агентства",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxPrinterRequirements: "PDF/X для печати в соответствии с требованиями типографии",
+commonAiSourceByAgreement: "AI (Adobe Illustrator) или другие исходные материалы по договорённости",
+commonPdfPreviewDigital: "PDF для просмотра и цифрового использования",
+commonCmykSpotColors: "Цветовая модель CMYK или плашечные цвета при необходимости",
+commonCorrectPageOrder: "Подготовка страниц в правильном порядке",
+commonOutlinedEmbeddedFonts: "Шрифты, переведённые в кривые или встроенные в PDF",
+commonTechnicalPreflight: "Проверка основных технических параметров перед печатью",
+
+// EDITORIAL DESIGN — SEO
+
+editorialSeoTitle: "Дизайн брошюр, каталогов и буклетов | Bogaturev Design",
+
+editorialSeoDescription: "Профессиональный дизайн брошюр, каталогов и буклетов для бизнеса. Вёрстка многостраничной полиграфии, оформление страниц и подготовка макетов к печати.",
+
+// EDITORIAL DESIGN — CONTENT
+
+editorialHeroTitle: "Дизайн брошюр, каталогов и буклетов",
+
+editorialSubtitle: "Профессиональный дизайн и вёрстка печатных материалов для бизнеса",
+
+editorialProblemText1: "Нужна брошюра, каталог или буклет, который профессионально представит вашу компанию, товары или услуги и поможет донести важную информацию до клиентов?",
+
+editorialProblemText2: "Я разработаю дизайн с продуманной структурой, понятной подачей информации и подготовкой макета в соответствии с требованиями типографии.",
+
+editorialWorkDesign: "Разработка дизайна брошюр, каталогов и буклетов",
+editorialWorkStructure: "Создание структуры страниц и разделов",
+editorialWorkFoldLines: "Подготовка буклетов с учётом линий сгиба",
+
+editorialResultDesign: "Индивидуальный дизайн брошюры, каталога или буклета",
+editorialResultPageStyle: "Единый стиль оформления страниц",
+
+editorialWhyMeText: "Я создаю дизайн печатных материалов с учётом удобства чтения, визуальной иерархии, фирменного стиля и технических требований печатного производства. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание качеству изображений, цветовым моделям, вылетам, безопасным зонам и правильной подготовке многостраничных файлов.",
+
+editorialFoldLineRequirements: "Учёт линий сгиба для буклетов",
+
+editorialContactText: "Расскажите о вашем проекте, формате, количестве страниц и назначении печатного материала. Я разработаю дизайн брошюры, каталога или буклета с подготовкой к печати в соответствии с требованиями производства.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
