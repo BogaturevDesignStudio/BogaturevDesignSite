@@ -1631,6 +1631,60 @@ multipleListingWhyMeText3: "Завдяки досвіду в графічном�
 multipleListingPackageAgreement: "Кількість товарів, зображень для кожної картки, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
 
 multipleListingContactText: "Розкажіть про вашу лінійку товарів і маркетплейс, на якому плануєте їх розміщувати. Я розроблю єдину систему дизайну карток, яка допоможе професійно та послідовно представити всю серію продукції.",
+        // COMMON — PRODUCT LISTING REDESIGN
+
+commonUpdatedVisualConceptDevelopment: "Розробка оновленої візуальної концепції",
+commonMainProductImageUpdate: "Оновлення головного зображення товару",
+commonInfographicRedesign: "Редизайн інфографіки",
+commonProductBenefitsPresentationImprovement: "Покращення візуальної презентації переваг продукції",
+commonCompositionInformationStructureRedesign: "Переробка композиції та структури інформації",
+commonTypographyVisualHierarchyWork: "Робота з типографікою та візуальною ієрархією",
+commonVisualClutterReduction: "Усунення зайвої візуальної перевантаженості",
+
+commonModernProductVisualPresentation: "Сучасну візуальну презентацію продукції",
+commonImprovedInformationStructure: "Зрозумілішу структуру інформації",
+commonKeyProductBenefitsEmphasis: "Акцент на ключових перевагах товару",
+commonUpdatedInfographicsResult: "Оновлену інфографіку",
+commonProfessionalImageDesign: "Професійне оформлення зображень",
+commonConsistentStyleWithBrandMaterials: "Єдиний візуальний стиль з іншими матеріалами бренду",
+
+commonBrandsWithExistingProductListings: "Бренди з наявними картками товарів",
+commonSellersWithOutdatedInfographics: "Продавці із застарілою інфографікою",
+commonCompaniesPlanningProductVisualRefresh: "Компанії, які планують оновити візуальний стиль своєї продукції",
+
+commonUpdatedInfographics: "Оновлена інфографіка",
+commonOptionalAdditionalInformationSlides: "Додаткові інформаційні слайди — за потреби",
+commonUpdatedColorTypographySystem: "Оновлена кольорова та типографічна система",
+
+
+// PRODUCT LISTING REDESIGN — SEO
+
+listingRedesignSeoTitle: "Редизайн картки товару для маркетплейсів | Bogaturev Design",
+
+listingRedesignSeoDescription: "Редизайн карток товарів для Amazon, Rozetka, Prom, Etsy та eBay. Оновлення зображень, інфографіки, композиції та візуального оформлення картки товару.",
+
+
+// PRODUCT LISTING REDESIGN — CONTENT
+
+listingRedesignSubtitle: "Оновлення дизайну картки товару для сучасної, зрозумілої та професійної презентації продукції на маркетплейсах",
+
+listingRedesignProblemText1: "Картка товару вже створена, але виглядає застарілою, перевантаженою інформацією або недостатньо привабливою порівняно з пропозиціями конкурентів?",
+
+listingRedesignProblemText2: "Я оновлю дизайн картки товару, зберігши важливу інформацію та переваги продукції, але зробивши візуальну подачу сучаснішою, зрозумілішою та професійнішою.",
+
+listingRedesignWorkAnalysis: "Аналіз наявного дизайну картки товару",
+
+listingRedesignResultUpdatedDesign: "Оновлений дизайн картки товару",
+
+listingRedesignWhyMeText1: "Редизайн картки товару — це не просто заміна кольорів або шрифтів. Важливо визначити, яка інформація дійсно потрібна покупцеві, правильно розставити акценти та зробити її зрозумілою навіть під час швидкого перегляду.",
+
+listingRedesignWhyMeText2: "Я аналізую наявний дизайн і переробляю його з урахуванням композиції, типографіки, візуальної ієрархії, якості зображень і вимог маркетплейсу.",
+
+listingRedesignWhyMeText3: "При цьому зберігаю важливу інформацію про продукцію та сильні сторони вже створеної картки товару.",
+
+listingRedesignPackageAgreement: "Кількість зображень, обсяг редизайну, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
+
+listingRedesignContactText: "Надішліть наявну картку товару та розкажіть, що саме вас не влаштовує в поточному дизайні. Я оновлю візуальне оформлення й допоможу зробити картку сучаснішою, зрозумілішою та професійнішою.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3531,6 +3585,60 @@ multipleListingWhyMeText3: "With experience in graphic design and prepress, I co
 multipleListingPackageAgreement: "The number of products, images per listing, file formats and contents of the final package are agreed upon before work begins.",
 
 multipleListingContactText: "Tell me about your product range and the marketplace where you plan to publish your listings. I will develop a unified listing design system that helps present your entire product range professionally and consistently.",
+        // COMMON — PRODUCT LISTING REDESIGN
+
+commonUpdatedVisualConceptDevelopment: "Development of an updated visual concept",
+commonMainProductImageUpdate: "Main product image update",
+commonInfographicRedesign: "Infographic redesign",
+commonProductBenefitsPresentationImprovement: "Improvement of the visual presentation of product benefits",
+commonCompositionInformationStructureRedesign: "Redesign of composition and information structure",
+commonTypographyVisualHierarchyWork: "Refinement of typography and visual hierarchy",
+commonVisualClutterReduction: "Reduction of unnecessary visual clutter",
+
+commonModernProductVisualPresentation: "A modern visual presentation of your products",
+commonImprovedInformationStructure: "A clearer information structure",
+commonKeyProductBenefitsEmphasis: "Emphasis on key product benefits",
+commonUpdatedInfographicsResult: "Updated infographics",
+commonProfessionalImageDesign: "Professional image design",
+commonConsistentStyleWithBrandMaterials: "A consistent visual style aligned with other brand materials",
+
+commonBrandsWithExistingProductListings: "Brands with existing product listings",
+commonSellersWithOutdatedInfographics: "Sellers with outdated infographics",
+commonCompaniesPlanningProductVisualRefresh: "Companies planning to refresh the visual style of their products",
+
+commonUpdatedInfographics: "Updated infographics",
+commonOptionalAdditionalInformationSlides: "Additional informational slides if required",
+commonUpdatedColorTypographySystem: "An updated color and typography system",
+
+
+// PRODUCT LISTING REDESIGN — SEO
+
+listingRedesignSeoTitle: "Product Listing Redesign for Marketplaces | Bogaturev Design",
+
+listingRedesignSeoDescription: "Product listing redesign for Amazon, Rozetka, Prom, Etsy and eBay. Image updates, infographic redesign, composition improvements and refreshed product listing visuals.",
+
+
+// PRODUCT LISTING REDESIGN — CONTENT
+
+listingRedesignSubtitle: "Product listing redesign for a modern, clear and professional presentation of products on marketplaces",
+
+listingRedesignProblemText1: "Do you already have a product listing that looks outdated, overloaded with information or less attractive than competing offers?",
+
+listingRedesignProblemText2: "I will redesign your product listing while preserving important information and product benefits, making its visual presentation more modern, clear and professional.",
+
+listingRedesignWorkAnalysis: "Analysis of the existing product listing design",
+
+listingRedesignResultUpdatedDesign: "An updated product listing design",
+
+listingRedesignWhyMeText1: "Product listing redesign is more than simply changing colors or fonts. It is important to identify the information customers actually need, establish the right visual priorities and make the content easy to understand even during a quick browse.",
+
+listingRedesignWhyMeText2: "I analyze the existing design and refine it with attention to composition, typography, visual hierarchy, image quality and marketplace requirements.",
+
+listingRedesignWhyMeText3: "At the same time, I preserve important product information and the strengths of the existing product listing.",
+
+listingRedesignPackageAgreement: "The number of images, scope of the redesign, file formats and contents of the final package are agreed upon before work begins.",
+
+listingRedesignContactText: "Send me your existing product listing and explain what you are dissatisfied with in the current design. I will refresh its visual appearance and help make your listing more modern, clear and professional.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5430,6 +5538,60 @@ multipleListingWhyMeText3: "Благодаря опыту в графическ�
 multipleListingPackageAgreement: "Количество товаров, изображений для каждой карточки, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
 
 multipleListingContactText: "Расскажите о вашей линейке товаров и маркетплейсе, на котором планируете их размещать. Я разработаю единую систему дизайна карточек, которая поможет профессионально и последовательно представить всю серию продукции.",
+        // COMMON — PRODUCT LISTING REDESIGN
+
+commonUpdatedVisualConceptDevelopment: "Разработка обновлённой визуальной концепции",
+commonMainProductImageUpdate: "Обновление главного изображения товара",
+commonInfographicRedesign: "Редизайн инфографики",
+commonProductBenefitsPresentationImprovement: "Улучшение визуальной презентации преимуществ продукции",
+commonCompositionInformationStructureRedesign: "Переработка композиции и структуры информации",
+commonTypographyVisualHierarchyWork: "Работа с типографикой и визуальной иерархией",
+commonVisualClutterReduction: "Устранение излишней визуальной перегруженности",
+
+commonModernProductVisualPresentation: "Современную визуальную презентацию продукции",
+commonImprovedInformationStructure: "Более понятную структуру информации",
+commonKeyProductBenefitsEmphasis: "Акцент на ключевых преимуществах товара",
+commonUpdatedInfographicsResult: "Обновлённую инфографику",
+commonProfessionalImageDesign: "Профессиональное оформление изображений",
+commonConsistentStyleWithBrandMaterials: "Единый визуальный стиль с другими материалами бренда",
+
+commonBrandsWithExistingProductListings: "Бренды с существующими карточками товаров",
+commonSellersWithOutdatedInfographics: "Продавцы с устаревшей инфографикой",
+commonCompaniesPlanningProductVisualRefresh: "Компании, которые планируют обновить визуальный стиль своей продукции",
+
+commonUpdatedInfographics: "Обновлённая инфографика",
+commonOptionalAdditionalInformationSlides: "Дополнительные информационные слайды — при необходимости",
+commonUpdatedColorTypographySystem: "Обновлённая цветовая и типографическая система",
+
+
+// PRODUCT LISTING REDESIGN — SEO
+
+listingRedesignSeoTitle: "Редизайн карточки товара для маркетплейсов | Bogaturev Design",
+
+listingRedesignSeoDescription: "Редизайн карточек товаров для Amazon, Rozetka, Prom, Etsy и eBay. Обновление изображений, инфографики, композиции и визуального оформления карточки товара.",
+
+
+// PRODUCT LISTING REDESIGN — CONTENT
+
+listingRedesignSubtitle: "Обновление дизайна карточки товара для современной, понятной и профессиональной презентации продукции на маркетплейсах",
+
+listingRedesignProblemText1: "Карточка товара уже создана, но выглядит устаревшей, перегруженной информацией или недостаточно привлекательной по сравнению с предложениями конкурентов?",
+
+listingRedesignProblemText2: "Я обновлю дизайн карточки товара, сохранив важную информацию и преимущества продукции, но сделав визуальную подачу более современной, понятной и профессиональной.",
+
+listingRedesignWorkAnalysis: "Анализ существующего дизайна карточки товара",
+
+listingRedesignResultUpdatedDesign: "Обновлённый дизайн карточки товара",
+
+listingRedesignWhyMeText1: "Редизайн карточки товара — это не просто замена цветов или шрифтов. Важно определить, какая информация действительно нужна покупателю, правильно расставить акценты и сделать её понятной даже при быстром просмотре.",
+
+listingRedesignWhyMeText2: "Я анализирую существующий дизайн и перерабатываю его с учётом композиции, типографики, визуальной иерархии, качества изображений и требований маркетплейса.",
+
+listingRedesignWhyMeText3: "При этом сохраняю важную информацию о продукции и сильные стороны уже созданной карточки товара.",
+
+listingRedesignPackageAgreement: "Количество изображений, объём редизайна, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
+
+listingRedesignContactText: "Пришлите существующую карточку товара и расскажите, что именно вас не устраивает в текущем дизайне. Я обновлю визуальное оформление и помогу сделать карточку более современной, понятной и профессиональной.",
         
         // GRAPHIC DESIGN — SEO
 
