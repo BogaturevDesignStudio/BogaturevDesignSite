@@ -1144,6 +1144,53 @@ brandRefreshWhyMeText1: "Під час оновлення фірмового с�
 brandRefreshWhyMeText2: "Завдяки досвіду в графічному дизайні та додрукарській підготовці враховую, як оновлений фірмовий стиль використовуватиметься в поліграфії, упаковці, рекламі, соціальних мережах та інших цифрових матеріалах.",
 
 brandRefreshContactText: "Розкажіть про вашу компанію, наявний фірмовий стиль та причини його оновлення. Я допоможу модернізувати візуальний образ бренду, зберігаючи його характерні особливості та впізнаваність.",
+        // COMMON — BRAND IMPLEMENTATION
+
+commonBrandIdentityMediaAdaptation: "Адаптація фірмового стилю до різних носіїв",
+commonCorporateStationeryDesign: "Оформлення корпоративної поліграфії",
+commonPackagingLabelBranding: "Брендування упаковки та етикеток",
+commonSocialMediaTemplateCreation: "Створення шаблонів для соціальних мереж",
+commonAdvertisingMaterialsDesign: "Оформлення рекламних матеріалів",
+commonBrandIdentityPresentationAdaptation: "Адаптація фірмового стилю для презентацій",
+commonOutdoorAdvertisingArtworkPreparation: "Підготовка макетів для зовнішньої реклами",
+
+commonReadyBrandedArtwork: "Готові фірмові макети для вибраних носіїв",
+commonConsistentLogoColorsTypography: "Узгоджене використання логотипа, кольорів і типографіки",
+commonConsistentPrintDigitalDesign: "Послідовне оформлення друкованих і цифрових матеріалів",
+commonProductionPublicationReadyFiles: "Файли, підготовлені до виробництва або публікації",
+commonTemplatesMaterialsForFurtherUse: "Шаблони та матеріали для подальшого використання",
+
+commonCompaniesWithExistingBrandIdentity: "Компанії з готовим фірмовим стилем",
+
+commonBrandedArtworkForAgreedMedia: "Фірмові макети для узгоджених носіїв",
+commonCmykPrintTechnicalRequirements: "Колірні параметри CMYK для друку — відповідно до технічних вимог",
+commonRgbVersionsForDigitalUse: "RGB-версії для цифрового використання",
+
+
+// BRAND IMPLEMENTATION — SEO
+
+implementationSeoTitle: "Впровадження фірмового стилю та адаптація айдентики | Bogaturev Design",
+
+implementationSeoDescription: "Впровадження фірмового стилю компанії: адаптація айдентики для поліграфії, упаковки, реклами, соціальних мереж, презентацій і цифрових матеріалів.",
+
+
+// BRAND IMPLEMENTATION — CONTENT
+
+implementationHeroTitle: "Впровадження фірмового стилю",
+
+implementationSubtitle: "Адаптація готової айдентики бренду для друкованих, рекламних і цифрових матеріалів",
+
+implementationProblemText1: "Фірмовий стиль уже розроблений, але його складно правильно використовувати на різних носіях? Поліграфія, упаковка, документи та соціальні мережі виглядають по-різному?",
+
+implementationProblemText2: "Я допоможу впровадити фірмовий стиль у матеріали компанії та адаптувати його до різних форматів, зберігаючи цілісний і впізнаваний візуальний образ бренду.",
+
+implementationResultVisualStyle: "Єдиний візуальний стиль матеріалів компанії",
+
+implementationWhyMeText1: "Я не просто переношу логотип і кольори бренду на готові макети. Під час впровадження фірмового стилю враховую особливості кожного носія, вимоги виробництва та практичне використання матеріалів.",
+
+implementationWhyMeText2: "Завдяки досвіду в графічному дизайні та додрукарській підготовці можу адаптувати фірмовий стиль для поліграфії, упаковки, реклами, корпоративної документації та цифрового середовища.",
+
+implementationContactText: "Розкажіть, які матеріали потрібно оформити у фірмовому стилі. Надішліть логотип, брендбук або наявні елементи айдентики. Я допоможу адаптувати фірмовий стиль для практичного використання в друці, рекламі та цифровому середовищі.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2557,6 +2604,53 @@ brandRefreshWhyMeText1: "When refreshing a brand identity, it is important not o
 brandRefreshWhyMeText2: "With experience in graphic design and prepress, I consider how the refreshed brand identity will be used in printed materials, packaging, advertising, social media and other digital materials.",
 
 brandRefreshContactText: "Tell me about your company, existing brand identity and reasons for updating it. I will help modernize your brand's visual identity while preserving its distinctive characteristics and recognition.",
+        // COMMON — BRAND IMPLEMENTATION
+
+commonBrandIdentityMediaAdaptation: "Adaptation of brand identity to different media",
+commonCorporateStationeryDesign: "Corporate stationery design",
+commonPackagingLabelBranding: "Packaging and label branding",
+commonSocialMediaTemplateCreation: "Creation of social media templates",
+commonAdvertisingMaterialsDesign: "Design of advertising materials",
+commonBrandIdentityPresentationAdaptation: "Adaptation of brand identity for presentations",
+commonOutdoorAdvertisingArtworkPreparation: "Artwork preparation for outdoor advertising",
+
+commonReadyBrandedArtwork: "Ready-to-use branded artwork for selected media",
+commonConsistentLogoColorsTypography: "Consistent use of logos, colors and typography",
+commonConsistentPrintDigitalDesign: "Consistent design across printed and digital materials",
+commonProductionPublicationReadyFiles: "Files ready for production or publication",
+commonTemplatesMaterialsForFurtherUse: "Templates and materials for future use",
+
+commonCompaniesWithExistingBrandIdentity: "Companies with an established brand identity",
+
+commonBrandedArtworkForAgreedMedia: "Branded artwork for the agreed media",
+commonCmykPrintTechnicalRequirements: "CMYK color settings for printing according to technical requirements",
+commonRgbVersionsForDigitalUse: "RGB versions for digital use",
+
+
+// BRAND IMPLEMENTATION — SEO
+
+implementationSeoTitle: "Brand Identity Implementation and Adaptation | Bogaturev Design",
+
+implementationSeoDescription: "Corporate brand identity implementation: adaptation of visual identity for printed materials, packaging, advertising, social media, presentations and digital materials.",
+
+
+// BRAND IMPLEMENTATION — CONTENT
+
+implementationHeroTitle: "Brand Identity Implementation",
+
+implementationSubtitle: "Adaptation of an existing brand identity for printed, advertising and digital materials",
+
+implementationProblemText1: "Has your brand identity already been developed but is difficult to apply correctly across different media? Do your printed materials, packaging, documents and social media look inconsistent?",
+
+implementationProblemText2: "I will help implement your brand identity across company materials and adapt it to different formats while maintaining a cohesive and recognizable visual brand image.",
+
+implementationResultVisualStyle: "A consistent visual style across company materials",
+
+implementationWhyMeText1: "I do more than simply apply a logo and brand colors to existing artwork. When implementing a brand identity, I consider the characteristics of each medium, production requirements and the practical use of materials.",
+
+implementationWhyMeText2: "With experience in graphic design and prepress, I can adapt your brand identity for printed materials, packaging, advertising, corporate documentation and digital environments.",
+
+implementationContactText: "Tell me which materials need to be designed in your brand's visual style. Send me your logo, brand guidelines or existing visual identity elements. I will help adapt your brand identity for practical use in print, advertising and digital environments.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3970,6 +4064,53 @@ brandRefreshWhyMeText1: "При обновлении фирменного сти
 brandRefreshWhyMeText2: "Благодаря опыту в графическом дизайне и допечатной подготовке учитываю, как обновлённый фирменный стиль будет использоваться в полиграфии, упаковке, рекламе, социальных сетях и других цифровых материалах.",
 
 brandRefreshContactText: "Расскажите о вашей компании, существующем фирменном стиле и причинах его обновления. Я помогу модернизировать визуальный образ бренда, сохраняя его характерные особенности и узнаваемость.",
+        // COMMON — BRAND IMPLEMENTATION
+
+commonBrandIdentityMediaAdaptation: "Адаптация фирменного стиля к различным носителям",
+commonCorporateStationeryDesign: "Оформление корпоративной полиграфии",
+commonPackagingLabelBranding: "Брендирование упаковки и этикеток",
+commonSocialMediaTemplateCreation: "Создание шаблонов для социальных сетей",
+commonAdvertisingMaterialsDesign: "Оформление рекламных материалов",
+commonBrandIdentityPresentationAdaptation: "Адаптация фирменного стиля для презентаций",
+commonOutdoorAdvertisingArtworkPreparation: "Подготовка макетов для наружной рекламы",
+
+commonReadyBrandedArtwork: "Готовые фирменные макеты для выбранных носителей",
+commonConsistentLogoColorsTypography: "Согласованное использование логотипа, цветов и типографики",
+commonConsistentPrintDigitalDesign: "Последовательное оформление печатных и цифровых материалов",
+commonProductionPublicationReadyFiles: "Файлы, подготовленные к производству или публикации",
+commonTemplatesMaterialsForFurtherUse: "Шаблоны и материалы для дальнейшего использования",
+
+commonCompaniesWithExistingBrandIdentity: "Компании с готовым фирменным стилем",
+
+commonBrandedArtworkForAgreedMedia: "Фирменные макеты для согласованных носителей",
+commonCmykPrintTechnicalRequirements: "Цветовые параметры CMYK для печати — в соответствии с техническими требованиями",
+commonRgbVersionsForDigitalUse: "RGB-версии для цифрового использования",
+
+
+// BRAND IMPLEMENTATION — SEO
+
+implementationSeoTitle: "Внедрение фирменного стиля и адаптация айдентики | Bogaturev Design",
+
+implementationSeoDescription: "Внедрение фирменного стиля компании: адаптация айдентики для полиграфии, упаковки, рекламы, социальных сетей, презентаций и цифровых материалов.",
+
+
+// BRAND IMPLEMENTATION — CONTENT
+
+implementationHeroTitle: "Внедрение фирменного стиля",
+
+implementationSubtitle: "Адаптация готовой айдентики бренда для печатных, рекламных и цифровых материалов",
+
+implementationProblemText1: "Фирменный стиль уже разработан, но его сложно правильно использовать на различных носителях? Полиграфия, упаковка, документы и социальные сети выглядят по-разному?",
+
+implementationProblemText2: "Я помогу внедрить фирменный стиль в материалы компании и адаптировать его к различным форматам, сохраняя целостный и узнаваемый визуальный образ бренда.",
+
+implementationResultVisualStyle: "Единый визуальный стиль материалов компании",
+
+implementationWhyMeText1: "Я не просто переношу логотип и цвета бренда на готовые макеты. При внедрении фирменного стиля учитываю особенности каждого носителя, требования производства и практическое использование материалов.",
+
+implementationWhyMeText2: "Благодаря опыту в графическом дизайне и допечатной подготовке могу адаптировать фирменный стиль для полиграфии, упаковки, рекламы, корпоративной документации и цифровой среды.",
+
+implementationContactText: "Расскажите, какие материалы необходимо оформить в фирменном стиле. Пришлите логотип, брендбук или существующие элементы айдентики. Я помогу адаптировать фирменный стиль для практического использования в печати, рекламе и цифровой среде.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
