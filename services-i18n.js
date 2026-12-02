@@ -29,7 +29,63 @@ commonProductionTypes: "Для якої продукції підходить",
 commonTelegram: "📨 Написати в Telegram",
 commonEmail: "✉️ Написати на Email",
 commonPhone: "📞 Зателефонувати",
+// COMMON — NAVIGATION
 
+commonBack: "Назад",
+
+// COMMON — DESIGN AND FILES
+
+commonColorPalette: "Підбір колірної палітри",
+commonFontSelection: "Підбір шрифтів",
+commonExportFormats: "Експорт у всі необхідні формати",
+commonVectorSourceFiles: "Векторні вихідні файли",
+commonPrintWebFiles: "Файли для друку та вебсайтів",
+commonScalableQuality: "Високу якість за будь-якого розміру",
+commonCommercialReady: "Готовність до комерційного використання",
+commonTransparentPNG: "PNG із прозорим фоном",
+commonBlackWhiteVersion: "Чорно-біла версія",
+commonFullColorVersion: "Повноколірна версія",
+
+// COMMON — CLIENTS
+
+commonSmallBusiness: "Малий бізнес",
+commonStartups: "Стартапи",
+commonOnlineStores: "Інтернет-магазини",
+commonManufacturingCompanies: "Виробничі компанії",
+commonClothingBrands: "Бренди одягу",
+commonCafesRestaurants: "Кафе та ресторани",
+commonConstructionCompanies: "Будівельні компанії",
+commonITCompanies: "IT-компанії",
+commonMarketplaceSellers: "Продавці на маркетплейсах",
+commonPersonalBrands: "Особисті бренди",
+
+// LOGO DESIGN — SEO
+
+logoSeoTitle: "Розробка логотипів | Дизайн логотипів на замовлення",
+
+logoSeoDescription: "Професійна розробка логотипів для бізнесу. Сучасні, мінімалістичні та унікальні логотипи, що відображають стиль бренду та підходять для друку й цифрових носіїв.",
+
+logoSeoKeywords: "розробка логотипа, дизайн логотипа, створення логотипа, логотип на замовлення, фірмовий стиль, брендинг, логотип для бізнесу",
+
+// LOGO DESIGN — CONTENT
+
+logoSubtitle: "Унікальні логотипи для бізнесу, брендів і стартапів",
+
+logoProblemText1: "Потрібен професійний логотип, який вирізнятиме компанію серед конкурентів і однаково добре виглядатиме в друці, інтернеті та на упаковці?",
+
+logoProblemText2: "Я розроблю логотип, який підкреслить індивідуальність вашого бренду та буде готовий до використання на будь-яких носіях.",
+
+logoWorkConcept: "Розробка унікальної концепції логотипа",
+logoWorkMinimal: "Створення сучасних мінімалістичних логотипів",
+logoWorkVector: "Розробка векторного логотипа",
+logoWorkMedia: "Підготовка логотипа для друку та цифрових платформ",
+logoWorkBrandIdentity: "Підготовка логотипа до подальшого використання у фірмовому стилі",
+
+logoResultUnique: "Унікальний логотип",
+
+logoWhyMeText: "Я створюю логотипи з урахуванням подальшого використання в поліграфії, упаковці, рекламі та цифровому середовищі. Завдяки досвіду в графічному дизайні та додрукарській підготовці ви отримуєте не лише красивий, а й технічно грамотний логотип.",
+
+logoContactText: "Розкажіть про свою компанію, і я розроблю логотип, який стане основою вашого фірмового стилю.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -328,6 +384,63 @@ commonProductionTypes: "Suitable Product Types",
 commonTelegram: "📨 Message on Telegram",
 commonEmail: "✉️ Send an Email",
 commonPhone: "📞 Call Me",
+        // COMMON — NAVIGATION
+
+commonBack: "Back",
+
+// COMMON — DESIGN AND FILES
+
+commonColorPalette: "Color palette selection",
+commonFontSelection: "Font selection",
+commonExportFormats: "Export to all required file formats",
+commonVectorSourceFiles: "Vector source files",
+commonPrintWebFiles: "Files for print and websites",
+commonScalableQuality: "High quality at any size",
+commonCommercialReady: "Ready for commercial use",
+commonTransparentPNG: "PNG with a transparent background",
+commonBlackWhiteVersion: "Black-and-white version",
+commonFullColorVersion: "Full-color version",
+
+// COMMON — CLIENTS
+
+commonSmallBusiness: "Small businesses",
+commonStartups: "Startups",
+commonOnlineStores: "Online stores",
+commonManufacturingCompanies: "Manufacturing companies",
+commonClothingBrands: "Clothing brands",
+commonCafesRestaurants: "Cafes and restaurants",
+commonConstructionCompanies: "Construction companies",
+commonITCompanies: "IT companies",
+commonMarketplaceSellers: "Marketplace sellers",
+commonPersonalBrands: "Personal brands",
+
+// LOGO DESIGN — SEO
+
+logoSeoTitle: "Professional Logo Design | Custom Logo Design Services",
+
+logoSeoDescription: "Professional logo design for businesses. Modern, minimalist and unique logos that reflect your brand identity and are suitable for print and digital media.",
+
+logoSeoKeywords: "logo design, custom logo design, logo creation, professional logo, brand identity, branding, business logo",
+
+// LOGO DESIGN — CONTENT
+
+logoSubtitle: "Unique logos for businesses, brands and startups",
+
+logoProblemText1: "Need a professional logo that makes your company stand out from competitors and looks equally good in print, online and on packaging?",
+
+logoProblemText2: "I will design a logo that reflects your brand's individuality and is ready for use across all types of media.",
+
+logoWorkConcept: "Development of a unique logo concept",
+logoWorkMinimal: "Creation of modern minimalist logos",
+logoWorkVector: "Vector logo design",
+logoWorkMedia: "Logo preparation for print and digital platforms",
+logoWorkBrandIdentity: "Logo preparation for future use in your brand identity",
+
+logoResultUnique: "A unique logo",
+
+logoWhyMeText: "I design logos with their future use in print, packaging, advertising and digital media in mind. Thanks to my experience in graphic design and prepress, you receive a logo that is both visually appealing and technically sound.",
+
+logoContactText: "Tell me about your company, and I will design a logo that becomes the foundation of your brand identity.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -626,6 +739,63 @@ commonProductionTypes: "Для какой продукции подходит",
 commonTelegram: "📨 Написать в Telegram",
 commonEmail: "✉️ Написать на Email",
 commonPhone: "📞 Позвонить",
+        // COMMON — NAVIGATION
+
+commonBack: "Назад",
+
+// COMMON — DESIGN AND FILES
+
+commonColorPalette: "Подбор цветовой палитры",
+commonFontSelection: "Подбор шрифтов",
+commonExportFormats: "Экспорт во все необходимые форматы",
+commonVectorSourceFiles: "Векторные исходные файлы",
+commonPrintWebFiles: "Файлы для печати и веб-сайтов",
+commonScalableQuality: "Высокое качество при любом размере",
+commonCommercialReady: "Готовность к коммерческому использованию",
+commonTransparentPNG: "PNG с прозрачным фоном",
+commonBlackWhiteVersion: "Чёрно-белая версия",
+commonFullColorVersion: "Полноцветная версия",
+
+// COMMON — CLIENTS
+
+commonSmallBusiness: "Малый бизнес",
+commonStartups: "Стартапы",
+commonOnlineStores: "Интернет-магазины",
+commonManufacturingCompanies: "Производственные компании",
+commonClothingBrands: "Бренды одежды",
+commonCafesRestaurants: "Кафе и рестораны",
+commonConstructionCompanies: "Строительные компании",
+commonITCompanies: "IT-компании",
+commonMarketplaceSellers: "Продавцы на маркетплейсах",
+commonPersonalBrands: "Личные бренды",
+
+// LOGO DESIGN — SEO
+
+logoSeoTitle: "Разработка логотипов | Дизайн логотипов на заказ",
+
+logoSeoDescription: "Профессиональная разработка логотипов для бизнеса. Современные, минималистичные и уникальные логотипы, которые отражают стиль бренда и подходят для печати и цифровых носителей.",
+
+logoSeoKeywords: "разработка логотипа, дизайн логотипа, создание логотипа, логотип на заказ, фирменный стиль, брендинг, логотип для бизнеса",
+
+// LOGO DESIGN — CONTENT
+
+logoSubtitle: "Уникальные логотипы для бизнеса, брендов и стартапов",
+
+logoProblemText1: "Нужен профессиональный логотип, который выделит компанию среди конкурентов и будет одинаково хорошо выглядеть в печати, интернете и на упаковке?",
+
+logoProblemText2: "Я разработаю логотип, который подчеркнёт индивидуальность вашего бренда и будет готов к использованию на любых носителях.",
+
+logoWorkConcept: "Разработка уникальной концепции логотипа",
+logoWorkMinimal: "Создание современных минималистичных логотипов",
+logoWorkVector: "Разработка векторного логотипа",
+logoWorkMedia: "Подготовка логотипа для печати и цифровых платформ",
+logoWorkBrandIdentity: "Подготовка логотипа к дальнейшему использованию в фирменном стиле",
+
+logoResultUnique: "Уникальный логотип",
+
+logoWhyMeText: "Я создаю логотипы с учётом дальнейшего использования в полиграфии, упаковке, рекламе и цифровой среде. Благодаря опыту в графическом дизайне и допечатной подготовке вы получаете не только красивый, но и технически грамотный логотип.",
+
+logoContactText: "Расскажите о своей компании, и я разработаю логотип, который станет основой вашего фирменного стиля.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
