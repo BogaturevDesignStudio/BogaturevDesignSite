@@ -173,6 +173,55 @@ leafletResultDesign: "Індивідуальний дизайн листівки
 leafletWhyMeText: "Я розробляю рекламну поліграфію з урахуванням принципів графічного дизайну та технічних вимог друкарень. Завдяки досвіду в додрукарській підготовці приділяю увагу колірній моделі, якості зображень, вильотам і безпечним зонам, щоб зменшити ризик помилок під час друку.",
 
 leafletContactText: "Розкажіть про вашу компанію, рекламну акцію або захід, і я розроблю дизайн листівки чи флаєра з підготовкою макета до друку.",
+        // COMMON — DESIGN ADAPTATION
+
+commonColorFontSelection: "Підбір колірної палітри та шрифтів",
+commonTextImageBrandPlacement: "Розміщення тексту, зображень і фірмової графіки",
+commonDesignAdaptation: "Адаптація дизайну під різні розміри та формати",
+commonPrintAdvertisingRequirements: "Підготовка файлів відповідно до технічних вимог друкарні або рекламного виробництва",
+commonPrintDigitalArtwork: "Макет, підготовлений до друку або цифрового розміщення",
+commonAdvertisingCampaignFiles: "Файли для сайтів, соціальних мереж і рекламних кампаній",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonTradingCompanies: "Торговельні компанії",
+commonExhibitionParticipants: "Учасники виставок і конференцій",
+commonMarketingAgencies: "Маркетингові агентства",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxProduction: "PDF/X для друку за вимогами виробництва",
+commonCmykRgbPurpose: "CMYK або RGB залежно від призначення",
+commonOptionalBleedsSafeZones: "Вильоти та безпечні зони за потреби",
+commonOutlinedPrintFonts: "Шрифти, переведені в криві для друкарських файлів",
+
+// ADVERTISING DESIGN — SEO
+
+advertisingSeoTitle: "Дизайн рекламних банерів для друку та інтернету | Bogaturev Design",
+
+advertisingSeoDescription: "Професійний дизайн рекламних банерів для зовнішньої реклами, широкоформатного друку, сайтів і соціальних мереж. Розробка макетів із підготовкою до друку та публікації.",
+
+// ADVERTISING DESIGN — CONTENT
+
+advertisingHeroTitle: "Дизайн рекламних банерів",
+
+advertisingSubtitle: "Рекламні банери для зовнішньої реклами, друку та цифрових платформ",
+
+advertisingProblemText1: "Потрібен рекламний банер, який приверне увагу потенційних клієнтів, підкреслить переваги вашої пропозиції та допоможе ефективно представити бізнес?",
+
+advertisingProblemText2: "Я розроблю індивідуальний дизайн банера з урахуванням його призначення, формату та особливостей розміщення — від зовнішньої реклами до цифрових платформ.",
+
+advertisingWorkDesign: "Розробка індивідуального дизайну рекламних банерів",
+advertisingWorkFormats: "Створення банерів різних форматів і розмірів",
+advertisingWorkLargeFormat: "Підготовка банерів для широкоформатного друку",
+advertisingWorkDigital: "Розробка банерів для сайтів і соціальних мереж",
+
+advertisingResultDesign: "Індивідуальний дизайн рекламного банера",
+advertisingResultAdaptation: "Адаптацію графіки відповідно до розміру та призначення банера",
+
+advertisingWhyMeText: "Я створюю рекламні банери з урахуванням особливостей їх використання. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу композиції, читабельності тексту, якості зображень, колірним моделям і технічним вимогам друку. Це допомагає підготувати макет для конкретного формату та способу розміщення.",
+
+advertisingContactText: "Розкажіть про ваш проєкт, розміри банера та місце його розміщення, і я розроблю дизайн із підготовкою до друку або публікації в інтернеті.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -615,6 +664,55 @@ leafletResultDesign: "A custom leaflet or flyer design",
 leafletWhyMeText: "I design promotional print materials with graphic design principles and printing company requirements in mind. Thanks to my experience in prepress, I pay particular attention to color mode, image quality, bleeds and safe zones to reduce the risk of printing errors.",
 
 leafletContactText: "Tell me about your company, promotion or event, and I will create a leaflet or flyer design with professional print preparation.",
+        // COMMON — DESIGN ADAPTATION
+
+commonColorFontSelection: "Color palette and font selection",
+commonTextImageBrandPlacement: "Arrangement of text, images and branded graphics",
+commonDesignAdaptation: "Design adaptation for different sizes and formats",
+commonPrintAdvertisingRequirements: "File preparation according to the technical requirements of printing or advertising production companies",
+commonPrintDigitalArtwork: "Artwork prepared for print or digital use",
+commonAdvertisingCampaignFiles: "Files for websites, social media and advertising campaigns",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonTradingCompanies: "Trading companies",
+commonExhibitionParticipants: "Exhibition and conference participants",
+commonMarketingAgencies: "Marketing agencies",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxProduction: "Print-ready PDF/X according to production requirements",
+commonCmykRgbPurpose: "CMYK or RGB depending on the intended use",
+commonOptionalBleedsSafeZones: "Bleeds and safe zones where required",
+commonOutlinedPrintFonts: "Fonts converted to outlines for print files",
+
+// ADVERTISING DESIGN — SEO
+
+advertisingSeoTitle: "Advertising Banner Design for Print and Web | Bogaturev Design",
+
+advertisingSeoDescription: "Professional advertising banner design for outdoor advertising, large-format printing, websites and social media. Custom artwork prepared for printing and online publication.",
+
+// ADVERTISING DESIGN — CONTENT
+
+advertisingHeroTitle: "Advertising Banner Design",
+
+advertisingSubtitle: "Advertising banners for outdoor advertising, print and digital platforms",
+
+advertisingProblemText1: "Need an advertising banner that attracts potential customers, highlights the benefits of your offer and effectively presents your business?",
+
+advertisingProblemText2: "I will create a custom banner design based on its purpose, format and placement requirements, from outdoor advertising to digital platforms.",
+
+advertisingWorkDesign: "Custom advertising banner design",
+advertisingWorkFormats: "Creation of banners in various formats and sizes",
+advertisingWorkLargeFormat: "Banner preparation for large-format printing",
+advertisingWorkDigital: "Banner design for websites and social media",
+
+advertisingResultDesign: "A custom advertising banner design",
+advertisingResultAdaptation: "Graphics adapted to the banner's size and intended use",
+
+advertisingWhyMeText: "I create advertising banners with their intended use in mind. Thanks to my experience in graphic design and prepress, I pay particular attention to composition, text readability, image quality, color modes and technical printing requirements. This helps ensure that the artwork is prepared for its specific format and placement.",
+
+advertisingContactText: "Tell me about your project, banner dimensions and intended placement, and I will create a design prepared for printing or online publication.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1057,6 +1155,55 @@ leafletResultDesign: "Индивидуальный дизайн листовки
 leafletWhyMeText: "Я разрабатываю рекламную полиграфию с учётом принципов графического дизайна и технических требований типографий. Благодаря опыту в допечатной подготовке уделяю внимание цветовой модели, качеству изображений, вылетам и безопасным зонам, чтобы снизить риск ошибок при печати.",
 
 leafletContactText: "Расскажите о вашей компании, рекламной акции или мероприятии, и я разработаю дизайн листовки или флаера с подготовкой макета к печати.",
+        // COMMON — DESIGN ADAPTATION
+
+commonColorFontSelection: "Подбор цветовой палитры и шрифтов",
+commonTextImageBrandPlacement: "Размещение текста, изображений и фирменной графики",
+commonDesignAdaptation: "Адаптация дизайна под различные размеры и форматы",
+commonPrintAdvertisingRequirements: "Подготовка файлов в соответствии с техническими требованиями типографии или рекламного производства",
+commonPrintDigitalArtwork: "Макет, подготовленный к печати или цифровому размещению",
+commonAdvertisingCampaignFiles: "Файлы для сайтов, социальных сетей и рекламных кампаний",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonTradingCompanies: "Торговые компании",
+commonExhibitionParticipants: "Участники выставок и конференций",
+commonMarketingAgencies: "Маркетинговые агентства",
+
+// COMMON — TECHNICAL PREPARATION
+
+commonPdfxProduction: "PDF/X для печати в соответствии с требованиями производства",
+commonCmykRgbPurpose: "CMYK или RGB в зависимости от назначения",
+commonOptionalBleedsSafeZones: "Вылеты и безопасные зоны при необходимости",
+commonOutlinedPrintFonts: "Шрифты, переведённые в кривые для печатных файлов",
+
+// ADVERTISING DESIGN — SEO
+
+advertisingSeoTitle: "Дизайн рекламных баннеров для печати и интернета | Bogaturev Design",
+
+advertisingSeoDescription: "Профессиональный дизайн рекламных баннеров для наружной рекламы, широкоформатной печати, сайтов и социальных сетей. Разработка макетов с подготовкой к печати и публикации.",
+
+// ADVERTISING DESIGN — CONTENT
+
+advertisingHeroTitle: "Дизайн рекламных баннеров",
+
+advertisingSubtitle: "Рекламные баннеры для наружной рекламы, печати и цифровых платформ",
+
+advertisingProblemText1: "Нужен рекламный баннер, который привлечёт внимание потенциальных клиентов, подчеркнёт преимущества вашего предложения и поможет эффективно представить бизнес?",
+
+advertisingProblemText2: "Я разработаю индивидуальный дизайн баннера с учётом его назначения, формата и особенностей размещения — от наружной рекламы до цифровых платформ.",
+
+advertisingWorkDesign: "Разработка индивидуального дизайна рекламных баннеров",
+advertisingWorkFormats: "Создание баннеров различных форматов и размеров",
+advertisingWorkLargeFormat: "Подготовка баннеров для широкоформатной печати",
+advertisingWorkDigital: "Разработка баннеров для сайтов и социальных сетей",
+
+advertisingResultDesign: "Индивидуальный дизайн рекламного баннера",
+advertisingResultAdaptation: "Адаптацию графики в соответствии с размером и назначением баннера",
+
+advertisingWhyMeText: "Я создаю рекламные баннеры с учётом особенностей их использования. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание композиции, читаемости текста, качеству изображений, цветовым моделям и техническим требованиям печати. Это помогает подготовить макет для конкретного формата и способа размещения.",
+
+advertisingContactText: "Расскажите о вашем проекте, размерах баннера и месте его размещения, и я разработаю дизайн с подготовкой к печати или публикации в интернете.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
