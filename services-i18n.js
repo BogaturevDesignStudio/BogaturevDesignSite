@@ -211,7 +211,67 @@ marketplaceMultipleDescription: "Оформлення кількох товар�
 
 marketplaceRedesignTitle: "Редизайн картки товару",
 
-marketplaceRedesignDescription: "Оновлення наявної картки товару: покращення композиції, інфографіки, типографіки та візуальної презентації продукції."
+
+marketplaceRedesignDescription: "Оновлення наявної картки товару: покращення композиції, інфографіки, типографіки та візуальної презентації продукції.",
+
+
+// =====================================================
+// PACKAGING — SEO
+// =====================================================
+
+packagingSeoTitle: "Дизайн пакування та етикеток на замовлення | Bogaturev Design",
+
+packagingSeoDescription: "Дизайн пакування для харчових продуктів, косметики, напоїв та інших товарів. Розробка коробок, етикеток і гнучкого пакування з підготовкою макетів до друку.",
+
+
+// PACKAGING — HERO
+
+packagingHeroTitle: "Дизайн пакування",
+
+packagingHeroDescription: "Створення виразного дизайну пакування, який допомагає виділити продукцію серед конкурентів і враховує вимоги реального виробництва.",
+
+
+// PACKAGING — CARDS
+
+packagingCartonTitle: "Дизайн картонного пакування",
+
+packagingCartonDescription: "Розробка дизайну коробок, пачок та картонного пакування з урахуванням конструкції й вимог друкарського виробництва.",
+
+
+packagingPremiumTitle: "Дизайн преміального пакування",
+
+packagingPremiumDescription: "Створення виразного дизайну пакування для косметики, парфумерії, подарунків і преміальних брендів.",
+
+
+packagingFoodTitle: "Дизайн харчового пакування",
+
+packagingFoodDescription: "Розробка дизайну пакування для харчових продуктів, солодощів, снеків та іншої харчової продукції.",
+
+
+packagingBeverageTitle: "Дизайн пакування для напоїв",
+
+packagingBeverageDescription: "Створення дизайну пакування та оформлення продукції для води, соків, безалкогольних і алкогольних напоїв.",
+
+
+packagingHouseholdTitle: "Дизайн пакування побутової хімії",
+
+packagingHouseholdDescription: "Розробка дизайну пакування для мийних засобів, засобів для чищення та іншої побутової хімії.",
+
+
+packagingLabelTitle: "Дизайн етикеток",
+
+packagingLabelDescription: "Розробка дизайну товарних етикеток з урахуванням форми пакування, особливостей матеріалів і вимог друкарського виробництва.",
+
+
+packagingFlexibleTitle: "Дизайн гнучкого пакування",
+
+packagingFlexibleDescription: "Розробка дизайну пакетів, дой-паків, саше та плівкового пакування для різних категорій продукції.",
+
+
+packagingShippingTitle: "Дизайн транспортного та поштового пакування",
+
+packagingShippingDescription: "Розробка дизайну поштових коробок, транспортного пакування, фірмових пакетів і пакувальних матеріалів для доставки товарів."
+
 
 
 
@@ -428,7 +488,67 @@ marketplaceMultipleDescription: "Design of multiple product listings in a consis
 
 marketplaceRedesignTitle: "Product Listing Redesign",
 
-marketplaceRedesignDescription: "Updating existing product listings by improving composition, infographics, typography and overall product presentation."
+
+marketplaceRedesignDescription: "Updating existing product listings by improving composition, infographics, typography and overall product presentation.",
+
+
+// =====================================================
+// PACKAGING — SEO
+// =====================================================
+
+packagingSeoTitle: "Professional Packaging and Label Design Services | Bogaturev Design",
+
+packagingSeoDescription: "Packaging design for food, cosmetics, beverages and other products. Box, label and flexible packaging design with professional print-ready artwork preparation.",
+
+
+// PACKAGING — HERO
+
+packagingHeroTitle: "Packaging Design",
+
+packagingHeroDescription: "Creation of distinctive packaging designs that help products stand out from competitors while meeting actual production requirements.",
+
+
+// PACKAGING — CARDS
+
+packagingCartonTitle: "Carton Packaging Design",
+
+packagingCartonDescription: "Design of boxes, cartons and cardboard packaging, taking into account structural specifications and print production requirements.",
+
+
+packagingPremiumTitle: "Premium Packaging Design",
+
+packagingPremiumDescription: "Creation of distinctive packaging designs for cosmetics, fragrances, gifts and premium brands.",
+
+
+packagingFoodTitle: "Food Packaging Design",
+
+packagingFoodDescription: "Packaging design for food products, confectionery, snacks and other food items.",
+
+
+packagingBeverageTitle: "Beverage Packaging Design",
+
+packagingBeverageDescription: "Packaging and product design for water, juices, soft drinks and alcoholic beverages.",
+
+
+packagingHouseholdTitle: "Household Product Packaging Design",
+
+packagingHouseholdDescription: "Packaging design for detergents, cleaning products and other household chemicals.",
+
+
+packagingLabelTitle: "Product Label Design",
+
+packagingLabelDescription: "Product label design that takes into account packaging shape, material characteristics and print production requirements.",
+
+
+packagingFlexibleTitle: "Flexible Packaging Design",
+
+packagingFlexibleDescription: "Design of bags, stand-up pouches, sachets and film packaging for various product categories.",
+
+
+packagingShippingTitle: "Shipping and Mailing Packaging Design",
+
+packagingShippingDescription: "Design of mailer boxes, shipping packaging, branded bags and packaging materials for product delivery."
+
 
 
 
@@ -645,7 +765,67 @@ marketplaceMultipleDescription: "Оформление нескольких то�
 
 marketplaceRedesignTitle: "Редизайн карточки товара",
 
-marketplaceRedesignDescription: "Обновление существующей карточки товара: улучшение композиции, инфографики, типографики и визуальной презентации продукции."
+
+marketplaceRedesignDescription: "Обновление существующей карточки товара: улучшение композиции, инфографики, типографики и визуальной презентации продукции.",
+
+
+// =====================================================
+// PACKAGING — SEO
+// =====================================================
+
+packagingSeoTitle: "Дизайн упаковки и этикеток на заказ | Bogaturev Design",
+
+packagingSeoDescription: "Дизайн упаковки для продуктов питания, косметики, напитков и других товаров. Разработка коробок, этикеток и гибкой упаковки с подготовкой макетов к печати.",
+
+
+// PACKAGING — HERO
+
+packagingHeroTitle: "Дизайн упаковки",
+
+packagingHeroDescription: "Создание выразительного дизайна упаковки, который помогает выделить продукцию среди конкурентов и учитывает требования реального производства.",
+
+
+// PACKAGING — CARDS
+
+packagingCartonTitle: "Дизайн картонной упаковки",
+
+packagingCartonDescription: "Разработка дизайна коробок, пачек и картонной упаковки с учётом конструкции и требований печатного производства.",
+
+
+packagingPremiumTitle: "Дизайн премиальной упаковки",
+
+packagingPremiumDescription: "Создание выразительного дизайна упаковки для косметики, парфюмерии, подарков и премиальных брендов.",
+
+
+packagingFoodTitle: "Дизайн пищевой упаковки",
+
+packagingFoodDescription: "Разработка дизайна упаковки для продуктов питания, сладостей, снеков и другой пищевой продукции.",
+
+
+packagingBeverageTitle: "Дизайн упаковки для напитков",
+
+packagingBeverageDescription: "Создание дизайна упаковки и оформления продукции для воды, соков, безалкогольных и алкогольных напитков.",
+
+
+packagingHouseholdTitle: "Дизайн упаковки бытовой химии",
+
+packagingHouseholdDescription: "Разработка дизайна упаковки для моющих средств, средств для чистки и другой бытовой химии.",
+
+
+packagingLabelTitle: "Дизайн этикеток",
+
+packagingLabelDescription: "Разработка дизайна товарных этикеток с учётом формы упаковки, особенностей материалов и требований печатного производства.",
+
+
+packagingFlexibleTitle: "Дизайн гибкой упаковки",
+
+packagingFlexibleDescription: "Разработка дизайна пакетов, дой-паков, саше и плёночной упаковки для различных категорий продукции.",
+
+
+packagingShippingTitle: "Дизайн транспортной и почтовой упаковки",
+
+packagingShippingDescription: "Разработка дизайна почтовых коробок, транспортной упаковки, фирменных пакетов и упаковочных материалов для доставки товаров."
+
 
 
 
