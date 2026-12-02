@@ -1685,6 +1685,70 @@ listingRedesignWhyMeText3: "При цьому зберігаю важливу і
 listingRedesignPackageAgreement: "Кількість зображень, обсяг редизайну, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
 
 listingRedesignContactText: "Надішліть наявну картку товару та розкажіть, що саме вас не влаштовує в поточному дизайні. Я оновлю візуальне оформлення й допоможу зробити картку сучаснішою, зрозумілішою та професійнішою.",
+        // COMMON — PACKAGING DESIGN
+
+commonBackToPackaging: "Назад до послуг дизайну пакування",
+
+commonPackagingDielineAdaptation: "Адаптація дизайну до конструктивної розгортки пакування",
+commonPackagingColorsFontsGraphics: "Добір кольорової палітри, шрифтів і графічних елементів",
+commonPackagingLogoInformationMarking: "Розміщення логотипа, інформації про товар і маркування",
+commonPackagingProductSeriesDesign: "Розробка єдиного оформлення для серії товарів",
+commonPackagingCutFoldPreparation: "Підготовка макетів з урахуванням ліній висікання та згину",
+commonPackagingCmykPantoneSetup: "Налаштування CMYK і додаткових фарб Pantone за потреби",
+commonPackagingFinalPrintFiles: "Підготовка фінальних файлів до друкарського виробництва",
+commonPackagingStructureAdaptedArtwork: "Макет, адаптований до конструкції пакування",
+commonPackagingCorrectElementPlacement: "Правильно розміщені текстові та графічні елементи",
+commonPackagingEditableVectorFiles: "Векторні вихідні файли для редагування — за домовленістю",
+commonPackagingSizeAdaptation: "Можливість адаптації дизайну до інших розмірів пакування",
+
+commonPackagingFoodManufacturers: "Виробники харчових продуктів",
+commonPackagingConfectioneryCompanies: "Кондитерські компанії",
+commonPackagingCosmeticsPerfumeManufacturers: "Виробники косметики та парфумерії",
+commonPackagingHouseholdChemicalBrands: "Бренди побутової хімії",
+commonPackagingElectronicsAccessoriesManufacturers: "Виробники електроніки й аксесуарів",
+commonPackagingOnlineStores: "Інтернет-магазини",
+commonPackagingGiftProductCompanies: "Компанії, що випускають подарункову продукцію",
+commonPackagingNewProductBrands: "Бренди, які запускають нові товари",
+
+commonPackagingWhyMeTechnical: "Працюю з конструктивними розгортками, кольоровою моделлю CMYK, додатковими фарбами Pantone, вильотами, безпечними зонами, лініями згину та висікання. Такий підхід допомагає уникати технічних помилок під час передавання макетів до друкарні.",
+
+commonPackagingAiEditableFile: "AI — редагований векторний вихідний файл за домовленістю",
+commonPackagingPdfFinalArtwork: "PDF — фінальний макет для друку",
+commonPackagingPdfx1a: "PDF/X-1a — відповідно до вимог друкарні",
+commonPackagingOptionalEps: "EPS — за потреби",
+commonPackagingPreviewImages: "JPG або PNG — зображення для попереднього перегляду",
+commonPackagingDielineWithDesign: "Розгортка пакування з розміщеним дизайном",
+commonPackagingTechnicalCutFoldLines: "Окремі технічні контури висікання та лінії згину",
+commonPackagingCorrectBleedsSafeZones: "Коректні вильоти й безпечні зони",
+commonPackagingPreparedColorData: "Підготовлені кольорові дані CMYK / Pantone",
+
+commonPackagingPackageAgreement: "Формати файлів, технічні параметри та склад готового комплекту узгоджуються перед початком роботи з урахуванням вимог друкарні.",
+
+
+// CARTON PACKAGING DESIGN
+
+cartonSeoTitle: "Дизайн картонного пакування та коробок | Bogaturev Design",
+
+cartonSeoDescription: "Дизайн картонного пакування, коробок і пачок на замовлення. Розробка оформлення за розгорткою, підготовка макетів до друку, CMYK, Pantone та PDF/X.",
+
+cartonHeroTitle: "Дизайн картонного пакування",
+
+cartonSubtitle: "Розробка дизайну коробок і картонного пакування з професійною підготовкою макетів до друку",
+
+cartonProblemText1: "Потрібне картонне пакування, яке привертатиме увагу покупців, підкреслюватиме переваги продукції та відповідатиме фірмовому стилю вашого бренду?",
+
+cartonProblemText2: "Я розроблю дизайн картонного пакування з урахуванням особливостей товару, конструкції коробки та вимог друкарського виробництва. Ви отримаєте привабливе оформлення й технічно підготовлений макет для подальшого виготовлення пакування.",
+
+cartonWorkConcept: "Розробка концепції дизайну картонного пакування",
+cartonWorkGraphics: "Створення графічного оформлення коробок і пачок",
+cartonWorkBoxPanels: "Оформлення передньої, бічних і задньої сторін коробки",
+
+cartonResultCustomDesign: "Індивідуальний дизайн картонного пакування",
+cartonResultBoxPanels: "Графічне оформлення всіх необхідних сторін коробки",
+
+cartonWhyMeText1: "Я спеціалізуюся на графічному дизайні та додрукарській підготовці. Під час розробки картонного пакування враховую не лише його зовнішній вигляд, а й реальні вимоги друкарського виробництва.",
+
+cartonContactText: "Розкажіть про ваш товар, розміри та конструкцію пакування. Якщо у вас уже є розгортка коробки або технічні вимоги друкарні, надішліть їх разом із завданням. Я допоможу розробити дизайн картонного пакування та підготувати макет до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3639,6 +3703,70 @@ listingRedesignWhyMeText3: "At the same time, I preserve important product infor
 listingRedesignPackageAgreement: "The number of images, scope of the redesign, file formats and contents of the final package are agreed upon before work begins.",
 
 listingRedesignContactText: "Send me your existing product listing and explain what you are dissatisfied with in the current design. I will refresh its visual appearance and help make your listing more modern, clear and professional.",
+        // COMMON — PACKAGING DESIGN
+
+commonBackToPackaging: "Back to packaging design services",
+
+commonPackagingDielineAdaptation: "Adaptation of the design to the structural packaging dieline",
+commonPackagingColorsFontsGraphics: "Selection of color palettes, fonts, and graphic elements",
+commonPackagingLogoInformationMarking: "Placement of the logo, product information, and markings",
+commonPackagingProductSeriesDesign: "Development of a consistent design for a product range",
+commonPackagingCutFoldPreparation: "Artwork preparation with consideration for die-cutting and fold lines",
+commonPackagingCmykPantoneSetup: "CMYK and additional Pantone spot color setup as required",
+commonPackagingFinalPrintFiles: "Preparation of final files for print production",
+commonPackagingStructureAdaptedArtwork: "Artwork adapted to the packaging structure",
+commonPackagingCorrectElementPlacement: "Correctly positioned text and graphic elements",
+commonPackagingEditableVectorFiles: "Editable vector source files — by agreement",
+commonPackagingSizeAdaptation: "Option to adapt the design to other packaging sizes",
+
+commonPackagingFoodManufacturers: "Food manufacturers",
+commonPackagingConfectioneryCompanies: "Confectionery companies",
+commonPackagingCosmeticsPerfumeManufacturers: "Cosmetics and perfume manufacturers",
+commonPackagingHouseholdChemicalBrands: "Household chemical brands",
+commonPackagingElectronicsAccessoriesManufacturers: "Electronics and accessories manufacturers",
+commonPackagingOnlineStores: "Online stores",
+commonPackagingGiftProductCompanies: "Gift product manufacturers",
+commonPackagingNewProductBrands: "Brands launching new products",
+
+commonPackagingWhyMeTechnical: "I work with structural dielines, CMYK color, additional Pantone spot colors, bleeds, safe zones, fold lines, and die-cutting contours. This approach helps prevent technical errors when submitting artwork to the printing company.",
+
+commonPackagingAiEditableFile: "AI — editable vector source file by agreement",
+commonPackagingPdfFinalArtwork: "PDF — final artwork for printing",
+commonPackagingPdfx1a: "PDF/X-1a — according to the printer's requirements",
+commonPackagingOptionalEps: "EPS — if required",
+commonPackagingPreviewImages: "JPG or PNG — preview images",
+commonPackagingDielineWithDesign: "Packaging dieline with the applied design",
+commonPackagingTechnicalCutFoldLines: "Separate technical die-cutting contours and fold lines",
+commonPackagingCorrectBleedsSafeZones: "Correct bleeds and safe zones",
+commonPackagingPreparedColorData: "Prepared CMYK / Pantone color data",
+
+commonPackagingPackageAgreement: "File formats, technical specifications, and the contents of the final package are agreed upon before work begins, taking the printer's requirements into account.",
+
+
+// CARTON PACKAGING DESIGN
+
+cartonSeoTitle: "Carton Packaging and Box Design | Bogaturev Design",
+
+cartonSeoDescription: "Custom carton packaging, box, and folding carton design. Artwork development based on dielines, professional prepress preparation, CMYK, Pantone, and PDF/X.",
+
+cartonHeroTitle: "Carton Packaging Design",
+
+cartonSubtitle: "Box and carton packaging design with professional print-ready artwork preparation",
+
+cartonProblemText1: "Do you need carton packaging that attracts customers, highlights your product's advantages, and reflects your brand identity?",
+
+cartonProblemText2: "I develop carton packaging designs based on product characteristics, box construction, and print production requirements. You receive an attractive design and technically prepared artwork for packaging production.",
+
+cartonWorkConcept: "Development of a carton packaging design concept",
+cartonWorkGraphics: "Creation of graphic designs for boxes and folding cartons",
+cartonWorkBoxPanels: "Design of the front, side, and back panels of the box",
+
+cartonResultCustomDesign: "Custom carton packaging design",
+cartonResultBoxPanels: "Graphic design for all required box panels",
+
+cartonWhyMeText1: "I specialize in graphic design and prepress. When developing carton packaging, I consider not only its visual appearance but also the practical requirements of print production.",
+
+cartonContactText: "Tell me about your product, packaging dimensions, and construction. If you already have a box dieline or technical requirements from your printer, please send them along with your project brief. I will help you develop your carton packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5592,6 +5720,70 @@ listingRedesignWhyMeText3: "При этом сохраняю важную инф
 listingRedesignPackageAgreement: "Количество изображений, объём редизайна, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
 
 listingRedesignContactText: "Пришлите существующую карточку товара и расскажите, что именно вас не устраивает в текущем дизайне. Я обновлю визуальное оформление и помогу сделать карточку более современной, понятной и профессиональной.",
+        // COMMON — PACKAGING DESIGN
+
+commonBackToPackaging: "Назад к услугам дизайна упаковки",
+
+commonPackagingDielineAdaptation: "Адаптация дизайна к конструктивной развёртке упаковки",
+commonPackagingColorsFontsGraphics: "Подбор цветовой палитры, шрифтов и графических элементов",
+commonPackagingLogoInformationMarking: "Размещение логотипа, информации о товаре и маркировки",
+commonPackagingProductSeriesDesign: "Разработка единого оформления для серии товаров",
+commonPackagingCutFoldPreparation: "Подготовка макетов с учётом линий высечки и сгиба",
+commonPackagingCmykPantoneSetup: "Настройка CMYK и дополнительных красок Pantone при необходимости",
+commonPackagingFinalPrintFiles: "Подготовка финальных файлов к печатному производству",
+commonPackagingStructureAdaptedArtwork: "Макет, адаптированный к конструкции упаковки",
+commonPackagingCorrectElementPlacement: "Правильно размещённые текстовые и графические элементы",
+commonPackagingEditableVectorFiles: "Векторные исходные файлы для редактирования — по договорённости",
+commonPackagingSizeAdaptation: "Возможность адаптации дизайна к другим размерам упаковки",
+
+commonPackagingFoodManufacturers: "Производители продуктов питания",
+commonPackagingConfectioneryCompanies: "Кондитерские компании",
+commonPackagingCosmeticsPerfumeManufacturers: "Производители косметики и парфюмерии",
+commonPackagingHouseholdChemicalBrands: "Бренды бытовой химии",
+commonPackagingElectronicsAccessoriesManufacturers: "Производители электроники и аксессуаров",
+commonPackagingOnlineStores: "Интернет-магазины",
+commonPackagingGiftProductCompanies: "Компании, выпускающие подарочную продукцию",
+commonPackagingNewProductBrands: "Бренды, запускающие новые товары",
+
+commonPackagingWhyMeTechnical: "Работаю с конструктивными развёртками, цветовой моделью CMYK, дополнительными красками Pantone, вылетами, безопасными зонами, линиями сгиба и высечки. Такой подход помогает избежать технических ошибок при передаче макетов в типографию.",
+
+commonPackagingAiEditableFile: "AI — редактируемый векторный исходный файл по договорённости",
+commonPackagingPdfFinalArtwork: "PDF — финальный макет для печати",
+commonPackagingPdfx1a: "PDF/X-1a — в соответствии с требованиями типографии",
+commonPackagingOptionalEps: "EPS — при необходимости",
+commonPackagingPreviewImages: "JPG или PNG — изображения для предварительного просмотра",
+commonPackagingDielineWithDesign: "Развёртка упаковки с размещённым дизайном",
+commonPackagingTechnicalCutFoldLines: "Отдельные технические контуры высечки и линии сгиба",
+commonPackagingCorrectBleedsSafeZones: "Корректные вылеты и безопасные зоны",
+commonPackagingPreparedColorData: "Подготовленные цветовые данные CMYK / Pantone",
+
+commonPackagingPackageAgreement: "Форматы файлов, технические параметры и состав готового комплекта согласовываются перед началом работы с учётом требований типографии.",
+
+
+// CARTON PACKAGING DESIGN
+
+cartonSeoTitle: "Дизайн картонной упаковки и коробок | Bogaturev Design",
+
+cartonSeoDescription: "Дизайн картонной упаковки, коробок и пачек на заказ. Разработка оформления по развёртке, подготовка макетов к печати, CMYK, Pantone и PDF/X.",
+
+cartonHeroTitle: "Дизайн картонной упаковки",
+
+cartonSubtitle: "Разработка дизайна коробок и картонной упаковки с профессиональной подготовкой макетов к печати",
+
+cartonProblemText1: "Нужна картонная упаковка, которая будет привлекать внимание покупателей, подчёркивать преимущества продукции и соответствовать фирменному стилю вашего бренда?",
+
+cartonProblemText2: "Я разработаю дизайн картонной упаковки с учётом особенностей товара, конструкции коробки и требований печатного производства. Вы получите привлекательное оформление и технически подготовленный макет для дальнейшего изготовления упаковки.",
+
+cartonWorkConcept: "Разработка концепции дизайна картонной упаковки",
+cartonWorkGraphics: "Создание графического оформления коробок и пачок",
+cartonWorkBoxPanels: "Оформление передней, боковых и задней сторон коробки",
+
+cartonResultCustomDesign: "Индивидуальный дизайн картонной упаковки",
+cartonResultBoxPanels: "Графическое оформление всех необходимых сторон коробки",
+
+cartonWhyMeText1: "Я специализируюсь на графическом дизайне и допечатной подготовке. При разработке картонной упаковки учитываю не только её внешний вид, но и реальные требования печатного производства.",
+
+cartonContactText: "Расскажите о вашем товаре, размерах и конструкции упаковки. Если у вас уже есть развёртка коробки или технические требования типографии, отправьте их вместе с заданием. Я помогу разработать дизайн картонной упаковки и подготовить макет к печати.",
         
         // GRAPHIC DESIGN — SEO
 
