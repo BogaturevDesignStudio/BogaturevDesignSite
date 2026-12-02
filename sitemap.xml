@@ -1,12 +1,145 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Главная -->
   <url>
     <loc>https://bogaturevdesign.com/</loc>
   </url>
-  <!-- Портфолио -->
   <url>
-  <loc>https://bogaturevdesign.com/portfolio/</loc>
+    <loc>https://bogaturevdesign.com/a-plus-content-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/advertising-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/beverage-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/brand-guidelines.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/brand-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/brand-implementation.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/brand-refresh.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/branding.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/business-card-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/carton-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/color-system.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/corporate-stationery.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/ecommerce-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/editorial-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/flexible-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/food-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/graphic-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/household-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/label-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/label-prepress.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/leaflet-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/logo-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/marketplace-banner-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/marketplace-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/marketplace-store-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/menu-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/multiple-product-listing-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/packaging-branding.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/packaging-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/packaging-prepress.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/premium-packaging.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/preparation-for-large-format-printing.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/prepress-designer.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/prepress.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/presentation-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/price-list.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/print-imposition.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/product-infographic-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/product-label-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/product-listing-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/product-listing-redesign.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/product-main-image-design.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/services.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/social-media-branding.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/vector-graphics.html</loc>
+  </url>
+  <url>
+    <loc>https://bogaturevdesign.com/portfolio/</loc>
   </url>
   <url>
     <loc>https://bogaturevdesign.com/portfolio/canopy-assembly-instructions.html</loc>
@@ -35,8 +168,4 @@
   <url>
     <loc>https://bogaturevdesign.com/portfolio/tent-production-logo.html</loc>
   </url>
-  <url>
-    <loc>https://bogaturevdesign.com/prepress.html</loc>
-  </url>
-
 </urlset>
