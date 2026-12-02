@@ -981,6 +981,60 @@ stationeryWhyMeText1: "Мій досвід у графічному дизайн�
 stationeryWhyMeText2: "Під час розробки враховую фірмові кольори, типографіку, особливості друку та технічні вимоги до кожного носія.",
 
 stationeryContactText: "Розкажіть, які фірмові матеріали потрібні вашій компанії. Я допоможу розробити комплект ділової поліграфії в єдиному корпоративному стилі та підготувати макети до використання.",
+        // COMMON — PACKAGING BRANDING
+
+commonBrandIdentityPackagingAdaptation: "Адаптація візуальної айдентики бренду до упаковки",
+commonBoxesBagsPackagingDesign: "Оформлення коробок, пакетів та інших видів упаковки",
+commonBrandedLabelsStickersDesign: "Дизайн етикеток і наліпок у фірмовому стилі",
+commonLogoProductMandatoryInformationPlacement: "Розміщення логотипа, інформації про товар і наданого обов'язкового маркування",
+commonPackagingDielinePrintPreparation: "Підготовка розгортки упаковки до друку",
+commonProductionTechnicalFilePreparation: "Підготовка файлів відповідно до технічних вимог виробництва",
+
+commonRecognizableProductIdentity: "Впізнаваний візуальний образ продукції",
+commonConsistentPackagingStyle: "Єдиний стиль елементів упаковки",
+commonProductionReadyArtwork: "Підготовлений макет для виробництва",
+commonPrintColorGraphicsSettings: "Налаштовані колірні параметри та графічні елементи для друку",
+commonFilesForPrinterOrProduction: "Файли для передачі до друкарні або виробництва",
+commonPackagingDesignAdaptationPossibility: "Можливість адаптації дизайну до інших видів упаковки",
+
+commonClothingAccessoriesManufacturers: "Виробники одягу та аксесуарів",
+commonStoresOnlineStores: "Магазини та інтернет-магазини",
+commonHomeGoodsManufacturers: "Виробники товарів для дому",
+commonCraftLocalBrands: "Крафтові та локальні бренди",
+commonCompaniesNeedingPackagingRefresh: "Компанії, яким потрібне оновлення дизайну упаковки",
+
+commonPdfOrPdfxProduction: "PDF або PDF/X для друку відповідно до вимог виробництва",
+commonPngJpgPreview: "PNG та JPG для попереднього перегляду",
+commonOptionalSvg: "SVG — за потреби",
+commonColorModelProfilesPrinterRequirements: "Колірна модель і профілі відповідно до вимог друкарні",
+commonArtworkOnPackagingDieline: "Макет на розгортці упаковки",
+commonOptionalFontOutlining: "Переведення шрифтів у криві — за потреби",
+
+
+// PACKAGING BRANDING — SEO
+
+packagingBrandingSeoTitle: "Брендинг упаковки та фірмовий дизайн | Bogaturev Design",
+
+packagingBrandingSeoDescription: "Брендинг упаковки товарів: адаптація фірмового стилю, логотипа, кольорів і графічних елементів для коробок, пакетів та етикеток. Підготовка макетів до друку.",
+
+
+// PACKAGING BRANDING — CONTENT
+
+packagingBrandingSubtitle: "Адаптація фірмового стилю до упаковки товарів для створення впізнаваного та цілісного візуального образу бренду",
+
+packagingBrandingProblemText1: "Упаковка товару не передає характер бренду, відрізняється за стилем від інших матеріалів компанії та губиться серед конкурентів?",
+
+packagingBrandingProblemText2: "Я допоможу адаптувати фірмовий стиль до упаковки, щоб логотип, кольори, типографіка та графічні елементи формували єдиний впізнаваний образ продукції.",
+
+packagingBrandingWorkConcept: "Розробка концепції фірмового оформлення упаковки",
+
+packagingBrandingResultDesign: "Фірмовий дизайн упаковки товару",
+
+packagingBrandingWhyMeText1: "Я поєдную графічний дизайн із досвідом додрукарської підготовки та розумію, як фірмове оформлення упаковки має працювати не лише на екрані, а й у реальному виробництві.",
+
+packagingBrandingWhyMeText2: "Під час розробки враховую особливості матеріалів, способу друку, кольоровідтворення, вильотів, розмірів і технічних вимог виробництва. Це допомагає створювати візуально узгоджені та технічно підготовлені макети.",
+
+packagingBrandingContactText: "Розкажіть про ваш товар, тип упаковки та фірмовий стиль бренду. Я допоможу адаптувати айдентику до упаковки та підготувати макети для подальшого виробництва.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2231,6 +2285,60 @@ stationeryWhyMeText1: "My experience in graphic design and prepress helps me cre
 stationeryWhyMeText2: "During the design process, I consider brand colors, typography, printing characteristics and the technical requirements of each medium.",
 
 stationeryContactText: "Tell me which branded materials your company needs. I will help develop a coordinated corporate stationery set and prepare the artwork for use.",
+        // COMMON — PACKAGING BRANDING
+
+commonBrandIdentityPackagingAdaptation: "Adaptation of the brand's visual identity to packaging",
+commonBoxesBagsPackagingDesign: "Design of boxes, bags and other types of packaging",
+commonBrandedLabelsStickersDesign: "Design of branded labels and stickers",
+commonLogoProductMandatoryInformationPlacement: "Placement of the logo, product information and supplied mandatory labeling",
+commonPackagingDielinePrintPreparation: "Preparation of packaging dieline artwork for printing",
+commonProductionTechnicalFilePreparation: "File preparation according to technical production requirements",
+
+commonRecognizableProductIdentity: "A recognizable visual product identity",
+commonConsistentPackagingStyle: "A consistent style across packaging elements",
+commonProductionReadyArtwork: "Production-ready artwork",
+commonPrintColorGraphicsSettings: "Color settings and graphic elements prepared for printing",
+commonFilesForPrinterOrProduction: "Files ready for delivery to the printer or manufacturer",
+commonPackagingDesignAdaptationPossibility: "The ability to adapt the design to other packaging types",
+
+commonClothingAccessoriesManufacturers: "Clothing and accessory manufacturers",
+commonStoresOnlineStores: "Retail and online stores",
+commonHomeGoodsManufacturers: "Home goods manufacturers",
+commonCraftLocalBrands: "Artisan and local brands",
+commonCompaniesNeedingPackagingRefresh: "Companies that need a packaging design refresh",
+
+commonPdfOrPdfxProduction: "PDF or PDF/X files according to production requirements",
+commonPngJpgPreview: "PNG and JPG files for preview",
+commonOptionalSvg: "SVG if required",
+commonColorModelProfilesPrinterRequirements: "Color model and profiles according to printer requirements",
+commonArtworkOnPackagingDieline: "Artwork placed on the packaging dieline",
+commonOptionalFontOutlining: "Fonts converted to outlines if required",
+
+
+// PACKAGING BRANDING — SEO
+
+packagingBrandingSeoTitle: "Packaging Branding and Brand Identity Design | Bogaturev Design",
+
+packagingBrandingSeoDescription: "Product packaging branding: adaptation of brand identity, logos, colors and graphic elements for boxes, bags and labels. Professional artwork preparation for printing.",
+
+
+// PACKAGING BRANDING — CONTENT
+
+packagingBrandingSubtitle: "Adaptation of brand identity to product packaging to create a recognizable and cohesive visual brand image",
+
+packagingBrandingProblemText1: "Does your product packaging fail to reflect your brand's character, look inconsistent with other company materials and get lost among competitors?",
+
+packagingBrandingProblemText2: "I will help adapt your brand identity to packaging so that the logo, colors, typography and graphic elements form a unified and recognizable product image.",
+
+packagingBrandingWorkConcept: "Development of a branded packaging design concept",
+
+packagingBrandingResultDesign: "Branded product packaging design",
+
+packagingBrandingWhyMeText1: "I combine graphic design with prepress experience and understand how branded packaging should work not only on screen but also in real production environments.",
+
+packagingBrandingWhyMeText2: "During the design process, I consider material properties, printing methods, color reproduction, bleeds, dimensions and technical production requirements. This helps create visually consistent and technically prepared artwork.",
+
+packagingBrandingContactText: "Tell me about your product, packaging type and brand identity. I will help adapt your visual identity to packaging and prepare the artwork for production.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3481,6 +3589,60 @@ stationeryWhyMeText1: "Мой опыт в графическом дизайне 
 stationeryWhyMeText2: "При разработке учитываю фирменные цвета, типографику, особенности печати и технические требования к каждому носителю.",
 
 stationeryContactText: "Расскажите, какие фирменные материалы нужны вашей компании. Я помогу разработать комплект деловой полиграфии в едином корпоративном стиле и подготовить макеты к использованию.",
+        // COMMON — PACKAGING BRANDING
+
+commonBrandIdentityPackagingAdaptation: "Адаптация визуальной айдентики бренда к упаковке",
+commonBoxesBagsPackagingDesign: "Оформление коробок, пакетов и других видов упаковки",
+commonBrandedLabelsStickersDesign: "Дизайн этикеток и наклеек в фирменном стиле",
+commonLogoProductMandatoryInformationPlacement: "Размещение логотипа, информации о товаре и предоставленной обязательной маркировки",
+commonPackagingDielinePrintPreparation: "Подготовка развёртки упаковки к печати",
+commonProductionTechnicalFilePreparation: "Подготовка файлов в соответствии с техническими требованиями производства",
+
+commonRecognizableProductIdentity: "Узнаваемый визуальный образ продукции",
+commonConsistentPackagingStyle: "Единый стиль элементов упаковки",
+commonProductionReadyArtwork: "Подготовленный макет для производства",
+commonPrintColorGraphicsSettings: "Настроенные цветовые параметры и графические элементы для печати",
+commonFilesForPrinterOrProduction: "Файлы для передачи в типографию или на производство",
+commonPackagingDesignAdaptationPossibility: "Возможность адаптации дизайна к другим видам упаковки",
+
+commonClothingAccessoriesManufacturers: "Производители одежды и аксессуаров",
+commonStoresOnlineStores: "Магазины и интернет-магазины",
+commonHomeGoodsManufacturers: "Производители товаров для дома",
+commonCraftLocalBrands: "Крафтовые и локальные бренды",
+commonCompaniesNeedingPackagingRefresh: "Компании, которым необходимо обновление дизайна упаковки",
+
+commonPdfOrPdfxProduction: "PDF или PDF/X для печати в соответствии с требованиями производства",
+commonPngJpgPreview: "PNG и JPG для предварительного просмотра",
+commonOptionalSvg: "SVG — при необходимости",
+commonColorModelProfilesPrinterRequirements: "Цветовая модель и профили в соответствии с требованиями типографии",
+commonArtworkOnPackagingDieline: "Макет на развёртке упаковки",
+commonOptionalFontOutlining: "Перевод шрифтов в кривые — при необходимости",
+
+
+// PACKAGING BRANDING — SEO
+
+packagingBrandingSeoTitle: "Брендинг упаковки и фирменный дизайн | Bogaturev Design",
+
+packagingBrandingSeoDescription: "Брендинг упаковки товаров: адаптация фирменного стиля, логотипа, цветов и графических элементов для коробок, пакетов и этикеток. Подготовка макетов к печати.",
+
+
+// PACKAGING BRANDING — CONTENT
+
+packagingBrandingSubtitle: "Адаптация фирменного стиля к упаковке товаров для создания узнаваемого и целостного визуального образа бренда",
+
+packagingBrandingProblemText1: "Упаковка товара не передаёт характер бренда, отличается по стилю от других материалов компании и теряется среди конкурентов?",
+
+packagingBrandingProblemText2: "Я помогу адаптировать фирменный стиль к упаковке, чтобы логотип, цвета, типографика и графические элементы формировали единый узнаваемый образ продукции.",
+
+packagingBrandingWorkConcept: "Разработка концепции фирменного оформления упаковки",
+
+packagingBrandingResultDesign: "Фирменный дизайн упаковки товара",
+
+packagingBrandingWhyMeText1: "Я совмещаю графический дизайн с опытом допечатной подготовки и понимаю, как фирменное оформление упаковки должно работать не только на экране, но и в реальном производстве.",
+
+packagingBrandingWhyMeText2: "При разработке учитываю особенности материалов, способа печати, цветовоспроизведения, вылетов, размеров и технических требований производства. Это помогает создавать визуально согласованные и технически подготовленные макеты.",
+
+packagingBrandingContactText: "Расскажите о вашем товаре, типе упаковки и фирменном стиле бренда. Я помогу адаптировать айдентику к упаковке и подготовить макеты для дальнейшего производства.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
