@@ -489,6 +489,54 @@ logoResultUnique: "A unique logo",
 logoWhyMeText: "I design logos with their future use in print, packaging, advertising and digital media in mind. Thanks to my experience in graphic design and prepress, you receive a logo that is both visually appealing and technically sound.",
 
 logoContactText: "Tell me about your company, and I will design a logo that becomes the foundation of your brand identity.",
+        // COMMON — PRINT PREPARATION
+
+commonLogoContactPlacement: "Placement of logos and contact information",
+commonArtworkPreparation: "Artwork preparation for printing",
+commonPdfxExport: "Export to PDF/X and other required formats",
+commonPrinterFilePreparation: "File preparation according to printing company requirements",
+commonPrintReadyArtwork: "Print-ready artwork",
+commonDigitalFiles: "Files for digital use",
+commonPrinterRequirements: "Compliance with printing company specifications",
+commonArtworkPreflight: "Preflight checks of essential artwork parameters",
+commonPdfxPrint: "Print-ready PDF/X",
+commonPdfPreview: "PDF for preview",
+commonCmykColorModel: "CMYK color mode",
+commonBleedsSafeZones: "Bleeds and safe zones",
+commonOutlinedFonts: "Fonts converted to outlines",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonEntrepreneurs: "Entrepreneurs",
+commonSmallMediumBusiness: "Small and medium-sized businesses",
+commonCorporateCompanies: "Corporate businesses",
+commonLawyers: "Lawyers",
+commonDoctors: "Doctors",
+commonPhotographers: "Photographers",
+commonDesigners: "Designers",
+
+// BUSINESS CARD DESIGN — SEO
+
+businessCardSeoTitle: "Custom Business Card Design | Professional Print Preparation",
+
+businessCardSeoDescription: "Professional business card design for businesses and entrepreneurs. Custom artwork design, PDF/X preparation, CMYK, bleeds and files prepared according to printing company requirements.",
+
+// BUSINESS CARD DESIGN — CONTENT
+
+businessCardSubtitle: "Professional business cards for businesses, companies and personal brands",
+
+businessCardProblemText1: "Need a professional business card that makes a lasting impression on clients and reflects your company's brand identity?",
+
+businessCardProblemText2: "I will design a business card that reflects your brand's individuality and is professionally prepared for high-quality printing.",
+
+businessCardWorkDesign: "Custom business card design",
+businessCardWorkSides: "Single-sided and double-sided business card design",
+
+businessCardResultDesign: "A custom business card design",
+
+businessCardWhyMeText: "Thanks to my experience in graphic design and prepress, I focus not only on the appearance of your business card but also on the technical accuracy of the artwork. I take into account color mode, bleeds, safe zones and printing company requirements to reduce the risk of printing errors.",
+
+businessCardContactText: "Tell me what style of business card you need, and I will create a professional design with print-ready artwork preparation.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -844,6 +892,54 @@ logoResultUnique: "Уникальный логотип",
 logoWhyMeText: "Я создаю логотипы с учётом дальнейшего использования в полиграфии, упаковке, рекламе и цифровой среде. Благодаря опыту в графическом дизайне и допечатной подготовке вы получаете не только красивый, но и технически грамотный логотип.",
 
 logoContactText: "Расскажите о своей компании, и я разработаю логотип, который станет основой вашего фирменного стиля.",
+        // COMMON — PRINT PREPARATION
+
+commonLogoContactPlacement: "Размещение логотипа и контактной информации",
+commonArtworkPreparation: "Подготовка макета к печати",
+commonPdfxExport: "Экспорт в PDF/X и другие необходимые форматы",
+commonPrinterFilePreparation: "Подготовка файлов в соответствии с требованиями типографии",
+commonPrintReadyArtwork: "Макет, подготовленный к печати",
+commonDigitalFiles: "Файлы для цифрового использования",
+commonPrinterRequirements: "Учёт технических требований типографии",
+commonArtworkPreflight: "Проверку основных параметров макета перед печатью",
+commonPdfxPrint: "PDF/X для печати",
+commonPdfPreview: "PDF для просмотра",
+commonCmykColorModel: "Цветовая модель CMYK",
+commonBleedsSafeZones: "Вылеты и безопасные зоны",
+commonOutlinedFonts: "Шрифты, переведённые в кривые",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonEntrepreneurs: "Предприниматели",
+commonSmallMediumBusiness: "Малый и средний бизнес",
+commonCorporateCompanies: "Корпоративные компании",
+commonLawyers: "Юристы",
+commonDoctors: "Врачи",
+commonPhotographers: "Фотографы",
+commonDesigners: "Дизайнеры",
+
+// BUSINESS CARD DESIGN — SEO
+
+businessCardSeoTitle: "Дизайн визиток на заказ | Подготовка к печати",
+
+businessCardSeoDescription: "Профессиональный дизайн визиток для бизнеса и предпринимателей. Разработка индивидуальных макетов, подготовка PDF/X, CMYK, вылетов и файлов в соответствии с требованиями типографии.",
+
+// BUSINESS CARD DESIGN — CONTENT
+
+businessCardSubtitle: "Профессиональные визитки для бизнеса, компаний и личного бренда",
+
+businessCardProblemText1: "Нужна визитка, которая будет выглядеть профессионально, запоминаться клиентам и соответствовать фирменному стилю компании?",
+
+businessCardProblemText2: "Я разработаю дизайн визитки, который подчеркнёт индивидуальность вашего бренда и будет подготовлен к качественной печати.",
+
+businessCardWorkDesign: "Разработка индивидуального дизайна визитки",
+businessCardWorkSides: "Создание односторонних и двусторонних визиток",
+
+businessCardResultDesign: "Индивидуальный дизайн визитки",
+
+businessCardWhyMeText: "Благодаря опыту в графическом дизайне и допечатной подготовке я уделяю внимание не только внешнему виду визитки, но и технической правильности макета. Учитываю цветовую модель, вылеты, безопасные зоны и требования типографии, чтобы снизить риск ошибок при печати.",
+
+businessCardContactText: "Расскажите, какой стиль визитки вам нужен, и я разработаю профессиональный дизайн с подготовкой макета к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
