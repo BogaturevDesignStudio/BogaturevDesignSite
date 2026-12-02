@@ -86,6 +86,54 @@ logoResultUnique: "Унікальний логотип",
 logoWhyMeText: "Я створюю логотипи з урахуванням подальшого використання в поліграфії, упаковці, рекламі та цифровому середовищі. Завдяки досвіду в графічному дизайні та додрукарській підготовці ви отримуєте не лише красивий, а й технічно грамотний логотип.",
 
 logoContactText: "Розкажіть про свою компанію, і я розроблю логотип, який стане основою вашого фірмового стилю.",
+        // COMMON — PRINT PREPARATION
+
+commonLogoContactPlacement: "Розміщення логотипа та контактної інформації",
+commonArtworkPreparation: "Підготовка макета до друку",
+commonPdfxExport: "Експорт у PDF/X та інші необхідні формати",
+commonPrinterFilePreparation: "Підготовка файлів відповідно до вимог друкарні",
+commonPrintReadyArtwork: "Макет, підготовлений до друку",
+commonDigitalFiles: "Файли для цифрового використання",
+commonPrinterRequirements: "Врахування технічних вимог друкарні",
+commonArtworkPreflight: "Перевірку основних параметрів макета перед друком",
+commonPdfxPrint: "PDF/X для друку",
+commonPdfPreview: "PDF для перегляду",
+commonCmykColorModel: "Колірна модель CMYK",
+commonBleedsSafeZones: "Вильоти та безпечні зони",
+commonOutlinedFonts: "Шрифти, переведені в криві",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonEntrepreneurs: "Підприємці",
+commonSmallMediumBusiness: "Малий і середній бізнес",
+commonCorporateCompanies: "Корпоративні компанії",
+commonLawyers: "Юристи",
+commonDoctors: "Лікарі",
+commonPhotographers: "Фотографи",
+commonDesigners: "Дизайнери",
+
+// BUSINESS CARD DESIGN — SEO
+
+businessCardSeoTitle: "Дизайн візиток на замовлення | Підготовка до друку",
+
+businessCardSeoDescription: "Професійний дизайн візиток для бізнесу та підприємців. Розробка індивідуальних макетів, підготовка PDF/X, CMYK, вильотів і файлів відповідно до вимог друкарні.",
+
+// BUSINESS CARD DESIGN — CONTENT
+
+businessCardSubtitle: "Професійні візитки для бізнесу, компаній та особистого бренду",
+
+businessCardProblemText1: "Потрібна візитка, яка матиме професійний вигляд, запам'ятовуватиметься клієнтам і відповідатиме фірмовому стилю компанії?",
+
+businessCardProblemText2: "Я розроблю дизайн візитки, який підкреслить індивідуальність вашого бренду та буде підготовлений до якісного друку.",
+
+businessCardWorkDesign: "Розробка індивідуального дизайну візитки",
+businessCardWorkSides: "Створення односторонніх і двосторонніх візиток",
+
+businessCardResultDesign: "Індивідуальний дизайн візитки",
+
+businessCardWhyMeText: "Завдяки досвіду в графічному дизайні та додрукарській підготовці я приділяю увагу не лише зовнішньому вигляду візитки, а й технічній правильності макета. Враховую колірну модель, вильоти, безпечні зони та вимоги друкарні, щоб зменшити ризик помилок під час друку.",
+
+businessCardContactText: "Розкажіть, який стиль візитки вам потрібен, і я розроблю професійний дизайн із підготовкою макета до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
