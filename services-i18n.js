@@ -1089,6 +1089,61 @@ socialBrandingWhyMeText1: "Я створюю оформлення соціаль
 socialBrandingWhyMeText2: "Завдяки досвіду в графічному дизайні я допомагаю створити візуальне оформлення, яке буде послідовним і впізнаваним у дописах, Stories, рекламних матеріалах та інших форматах соціальних мереж.",
 
 socialBrandingContactText: "Розкажіть про ваш бренд, соціальні мережі та бажаний стиль оформлення. Я допоможу створити єдину візуальну систему, яка зробить сторінки впізнаваними та підтримає фірмовий стиль компанії.",
+        // COMMON — BRAND REFRESH
+
+commonExistingBrandIdentityAnalysis: "Аналіз наявного фірмового стилю",
+commonOptionalLogoVisualUpdate: "Оновлення логотипа та його візуальних елементів — за потреби",
+commonColorPaletteUpdate: "Актуалізація колірної палітри",
+commonBrandTypographyUpdate: "Оновлення фірмової типографіки",
+commonModernGraphicElementsDevelopment: "Розробка сучасних графічних елементів",
+commonPatternsDecorativeGraphicsUpdate: "Оновлення патернів і декоративної графіки",
+commonCorporateStationeryMaterialsUpdate: "Оновлення корпоративної поліграфії та інших матеріалів",
+
+commonUpdatedColorSystem: "Актуалізовану колірну систему",
+commonUpdatedBrandTypography: "Оновлену фірмову типографіку",
+commonModernizedGraphicElements: "Модернізовані графічні елементи",
+commonIdentityModernMediaAdaptation: "Адаптацію фірмового стилю до сучасних носіїв",
+commonPreparedMaterialsForFurtherUse: "Підготовлені матеріали для подальшого використання",
+
+commonCompaniesOutdatedBrandIdentity: "Компанії із застарілим фірмовим стилем",
+commonRepositionedBrands: "Бренди, які змінили позиціонування",
+commonStartupsNewDevelopmentStage: "Стартапи, які перейшли на новий етап розвитку",
+
+commonOptionalUpdatedLogo: "Оновлений логотип — за потреби",
+commonUpdatedColorPalette: "Актуалізована колірна палітра",
+commonUpdatedBrandTypographyDeliverable: "Оновлена фірмова типографіка",
+commonPdfFiles: "PDF-файли",
+commonPngJpgDigitalUse: "PNG та JPG для цифрового використання",
+
+
+// BRAND REFRESH — SEO
+
+brandRefreshSeoTitle: "Оновлення фірмового стилю та редизайн бренду | Bogaturev Design",
+
+brandRefreshSeoDescription: "Оновлення фірмового стилю та редизайн айдентики бренду: модернізація логотипа, кольорів, типографіки й графічних елементів зі збереженням впізнаваності.",
+
+
+// BRAND REFRESH — CONTENT
+
+brandRefreshHeroTitle: "Оновлення фірмового стилю",
+
+brandRefreshSubtitle: "Модернізація візуального образу бренду зі збереженням його впізнаваності",
+
+brandRefreshProblemText1: "Фірмовий стиль компанії застарів, виглядає непослідовно або більше не відповідає актуальному позиціонуванню бренду?",
+
+brandRefreshProblemText2: "Я допоможу оновити візуальний стиль вашої компанії, зберігаючи впізнавані елементи бренду та адаптуючи їх до сучасних вимог дизайну й комунікації.",
+
+brandRefreshWorkConcept: "Розробка концепції оновлення айдентики",
+
+brandRefreshResultVisualStyle: "Оновлений візуальний стиль бренду",
+
+brandRefreshResultRecognition: "Збереження ключових впізнаваних особливостей бренду",
+
+brandRefreshWhyMeText1: "Під час оновлення фірмового стилю важливо не просто зробити дизайн сучаснішим, а зберегти зв'язок із уже сформованим брендом. Я аналізую наявну візуальну систему та оновлюю її з урахуванням характерних особливостей бренду.",
+
+brandRefreshWhyMeText2: "Завдяки досвіду в графічному дизайні та додрукарській підготовці враховую, як оновлений фірмовий стиль використовуватиметься в поліграфії, упаковці, рекламі, соціальних мережах та інших цифрових матеріалах.",
+
+brandRefreshContactText: "Розкажіть про вашу компанію, наявний фірмовий стиль та причини його оновлення. Я допоможу модернізувати візуальний образ бренду, зберігаючи його характерні особливості та впізнаваність.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2447,6 +2502,61 @@ socialBrandingWhyMeText1: "I approach social media design not as a collection of
 socialBrandingWhyMeText2: "With experience in graphic design, I help create a consistent and recognizable visual identity across posts, Stories, advertising materials and other social media formats.",
 
 socialBrandingContactText: "Tell me about your brand, social media platforms and preferred visual style. I will help create a unified visual system that makes your pages recognizable and reinforces your company's brand identity.",
+        // COMMON — BRAND REFRESH
+
+commonExistingBrandIdentityAnalysis: "Analysis of the existing brand identity",
+commonOptionalLogoVisualUpdate: "Updating the logo and its visual elements if required",
+commonColorPaletteUpdate: "Updating the color palette",
+commonBrandTypographyUpdate: "Updating brand typography",
+commonModernGraphicElementsDevelopment: "Development of modern graphic elements",
+commonPatternsDecorativeGraphicsUpdate: "Updating patterns and decorative graphics",
+commonCorporateStationeryMaterialsUpdate: "Updating corporate stationery and other branded materials",
+
+commonUpdatedColorSystem: "An updated color system",
+commonUpdatedBrandTypography: "Updated brand typography",
+commonModernizedGraphicElements: "Modernized graphic elements",
+commonIdentityModernMediaAdaptation: "Adaptation of the brand identity to modern media",
+commonPreparedMaterialsForFurtherUse: "Materials prepared for future use",
+
+commonCompaniesOutdatedBrandIdentity: "Companies with an outdated brand identity",
+commonRepositionedBrands: "Brands that have changed their positioning",
+commonStartupsNewDevelopmentStage: "Startups entering a new stage of development",
+
+commonOptionalUpdatedLogo: "An updated logo if required",
+commonUpdatedColorPalette: "An updated color palette",
+commonUpdatedBrandTypographyDeliverable: "Updated brand typography",
+commonPdfFiles: "PDF files",
+commonPngJpgDigitalUse: "PNG and JPG files for digital use",
+
+
+// BRAND REFRESH — SEO
+
+brandRefreshSeoTitle: "Brand Identity Refresh and Brand Redesign | Bogaturev Design",
+
+brandRefreshSeoDescription: "Brand identity refresh and redesign: modernization of logos, colors, typography and graphic elements while preserving brand recognition.",
+
+
+// BRAND REFRESH — CONTENT
+
+brandRefreshHeroTitle: "Brand Identity Refresh",
+
+brandRefreshSubtitle: "Modernization of your brand's visual identity while preserving its recognition",
+
+brandRefreshProblemText1: "Has your company's brand identity become outdated, inconsistent or no longer aligned with its current brand positioning?",
+
+brandRefreshProblemText2: "I will help refresh your company's visual identity while preserving recognizable brand elements and adapting them to modern design and communication requirements.",
+
+brandRefreshWorkConcept: "Development of a brand identity refresh concept",
+
+brandRefreshResultVisualStyle: "A refreshed visual brand identity",
+
+brandRefreshResultRecognition: "Preservation of the brand's key recognizable features",
+
+brandRefreshWhyMeText1: "When refreshing a brand identity, it is important not only to modernize the design but also to maintain its connection with the established brand. I analyze the existing visual system and update it while respecting the brand's distinctive characteristics.",
+
+brandRefreshWhyMeText2: "With experience in graphic design and prepress, I consider how the refreshed brand identity will be used in printed materials, packaging, advertising, social media and other digital materials.",
+
+brandRefreshContactText: "Tell me about your company, existing brand identity and reasons for updating it. I will help modernize your brand's visual identity while preserving its distinctive characteristics and recognition.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3805,6 +3915,61 @@ socialBrandingWhyMeText1: "Я создаю оформление социальн
 socialBrandingWhyMeText2: "Благодаря опыту в графическом дизайне я помогаю создать визуальное оформление, которое будет последовательным и узнаваемым в публикациях, Stories, рекламных материалах и других форматах социальных сетей.",
 
 socialBrandingContactText: "Расскажите о вашем бренде, социальных сетях и желаемом стиле оформления. Я помогу создать единую визуальную систему, которая сделает страницы узнаваемыми и поддержит фирменный стиль компании.",
+        // COMMON — BRAND REFRESH
+
+commonExistingBrandIdentityAnalysis: "Анализ существующего фирменного стиля",
+commonOptionalLogoVisualUpdate: "Обновление логотипа и его визуальных элементов — при необходимости",
+commonColorPaletteUpdate: "Актуализация цветовой палитры",
+commonBrandTypographyUpdate: "Обновление фирменной типографики",
+commonModernGraphicElementsDevelopment: "Разработка современных графических элементов",
+commonPatternsDecorativeGraphicsUpdate: "Обновление паттернов и декоративной графики",
+commonCorporateStationeryMaterialsUpdate: "Обновление корпоративной полиграфии и других материалов",
+
+commonUpdatedColorSystem: "Актуализированную цветовую систему",
+commonUpdatedBrandTypography: "Обновлённую фирменную типографику",
+commonModernizedGraphicElements: "Модернизированные графические элементы",
+commonIdentityModernMediaAdaptation: "Адаптацию фирменного стиля к современным носителям",
+commonPreparedMaterialsForFurtherUse: "Подготовленные материалы для дальнейшего использования",
+
+commonCompaniesOutdatedBrandIdentity: "Компании с устаревшим фирменным стилем",
+commonRepositionedBrands: "Бренды, которые изменили позиционирование",
+commonStartupsNewDevelopmentStage: "Стартапы, которые перешли на новый этап развития",
+
+commonOptionalUpdatedLogo: "Обновлённый логотип — при необходимости",
+commonUpdatedColorPalette: "Актуализированная цветовая палитра",
+commonUpdatedBrandTypographyDeliverable: "Обновлённая фирменная типографика",
+commonPdfFiles: "PDF-файлы",
+commonPngJpgDigitalUse: "PNG и JPG для цифрового использования",
+
+
+// BRAND REFRESH — SEO
+
+brandRefreshSeoTitle: "Обновление фирменного стиля и редизайн бренда | Bogaturev Design",
+
+brandRefreshSeoDescription: "Обновление фирменного стиля и редизайн айдентики бренда: модернизация логотипа, цветов, типографики и графических элементов с сохранением узнаваемости.",
+
+
+// BRAND REFRESH — CONTENT
+
+brandRefreshHeroTitle: "Обновление фирменного стиля",
+
+brandRefreshSubtitle: "Модернизация визуального образа бренда с сохранением его узнаваемости",
+
+brandRefreshProblemText1: "Фирменный стиль компании устарел, выглядит непоследовательно или больше не соответствует актуальному позиционированию бренда?",
+
+brandRefreshProblemText2: "Я помогу обновить визуальный стиль вашей компании, сохраняя узнаваемые элементы бренда и адаптируя их к современным требованиям дизайна и коммуникации.",
+
+brandRefreshWorkConcept: "Разработка концепции обновления айдентики",
+
+brandRefreshResultVisualStyle: "Обновлённый визуальный стиль бренда",
+
+brandRefreshResultRecognition: "Сохранение ключевых узнаваемых особенностей бренда",
+
+brandRefreshWhyMeText1: "При обновлении фирменного стиля важно не просто сделать дизайн современнее, а сохранить связь с уже сформированным брендом. Я анализирую существующую визуальную систему и обновляю её с учётом характерных особенностей бренда.",
+
+brandRefreshWhyMeText2: "Благодаря опыту в графическом дизайне и допечатной подготовке учитываю, как обновлённый фирменный стиль будет использоваться в полиграфии, упаковке, рекламе, социальных сетях и других цифровых материалах.",
+
+brandRefreshContactText: "Расскажите о вашей компании, существующем фирменном стиле и причинах его обновления. Я помогу модернизировать визуальный образ бренда, сохраняя его характерные особенности и узнаваемость.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
