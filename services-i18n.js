@@ -720,6 +720,69 @@ largeFormatWhyMeText2: "Під час підготовки широкоформ�
 largeFormatWhyMeText3: "Моє завдання — підготувати файл так, щоб зменшити ризик технічних помилок і зайвих витрат під час виробництва.",
 
 largeFormatContactText: "Надішліть мені макет, необхідні розміри та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його для широкоформатного друку.",
+        // COMMON — PRINT IMPOSITION
+
+commonFoldingBindingRequirements: "Врахування схеми фальцювання та способу скріплення",
+commonDimensionsOrientationPageOrder: "Перевірка розмірів, орієнтації та порядку сторінок",
+commonTechnicalMarginsSpacing: "Врахування технологічних полів і відстаней між макетами",
+commonCropProductionMarksCheck: "Перевірка розташування міток різання та інших технологічних позначок",
+
+// COMMON — IMPOSITION RESULTS
+
+commonVerifiedMultipageOrder: "Перевірений порядок сторінок для багатосторінкових видань",
+commonPrintFinishingRequirements: "Врахування технологічних вимог друку та обробки",
+
+// COMMON — PRINTED PRODUCTS
+
+commonBrochuresCatalogs: "Брошури та каталоги",
+commonBookletsMultipagePublications: "Буклети та багатосторінкові видання",
+commonBusinessCards: "Візитки",
+commonLeafletsFlyers: "Листівки та флаєри",
+commonGreetingCards: "Листівки-привітання",
+commonSmallCartonPackaging: "Невелика картонна упаковка",
+commonOtherPrintedProducts: "Інша поліграфічна продукція",
+
+// PRINT IMPOSITION — SEO
+
+impositionSeoTitle: "Спуск шпальт і розкладка макетів для друку | Bogaturev Design",
+
+impositionSeoDescription: "Професійний спуск шпальт і розкладка макетів на друкарському аркуші. Підготовка брошур, каталогів, листівок, етикеток та іншої поліграфії до друку.",
+
+// PRINT IMPOSITION — CONTENT
+
+impositionHeroTitle: "Спуск шпальт і розкладка макетів",
+
+impositionSubtitle: "Професійне розміщення сторінок і макетів на друкарському аркуші",
+
+impositionProblemText1: "Потрібно правильно розмістити кілька макетів на одному друкарському аркуші? Друкарня вимагає виконати спуск шпальт перед друком?",
+
+impositionProblemText2: "Неправильне розташування сторінок, невраховані припуски або особливості фальцювання можуть призвести до помилок під час друку та післядрукарської обробки.",
+
+impositionProblemText3: "Я підготую спуск шпальт або розкладку макетів з урахуванням формату аркуша, способу друку та технічних вимог виробництва.",
+
+impositionWorkDigitalOffset: "Спуск шпальт для цифрового та офсетного друку",
+
+impositionWorkMultipage: "Розміщення сторінок багатосторінкових видань на друкарському аркуші",
+
+impositionWorkArtworkLayout: "Розкладка окремих макетів на друкарському аркуші",
+
+impositionWorkOptimization: "Оптимізація розміщення для раціонального використання матеріалу",
+
+impositionResultLayout: "Підготовлений спуск шпальт або розкладку макетів",
+
+impositionResultPlacement: "Коректне розміщення макетів на друкарському аркуші",
+
+impositionResultSheetEfficiency: "Раціональне використання площі друкарського аркуша",
+
+impositionResultReducedErrors: "Зменшення ризику помилок під час друку та різання",
+
+impositionImportanceText1: "Правильно виконаний спуск шпальт забезпечує необхідний порядок сторінок після друку, фальцювання та скріплення видання.",
+
+impositionImportanceText2: "Раціональна розкладка окремих макетів допомагає ефективніше використовувати площу друкарського аркуша та зменшувати кількість відходів матеріалу.",
+
+impositionImportanceText3: "Врахування технологічних полів, припусків і способу післядрукарської обробки допомагає уникнути помилок під час різання та складання продукції.",
+
+impositionContactText: "Надішліть мені макети, формат готової продукції та технічні вимоги друкарні. Я перевірю файли, підготую спуск шпальт або розкладку макетів відповідно до параметрів друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1709,6 +1772,69 @@ largeFormatWhyMeText2: "When preparing large-format artwork, I take into account
 largeFormatWhyMeText3: "My goal is to prepare the file in a way that reduces the risk of technical errors and unnecessary production costs.",
 
 largeFormatContactText: "Send me your artwork, the required dimensions and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for large-format printing.",
+        // COMMON — PRINT IMPOSITION
+
+commonFoldingBindingRequirements: "Accounting for folding schemes and binding methods",
+commonDimensionsOrientationPageOrder: "Checking dimensions, orientation and page order",
+commonTechnicalMarginsSpacing: "Accounting for production margins and spacing between artwork elements",
+commonCropProductionMarksCheck: "Checking the placement of crop marks and other production marks",
+
+// COMMON — IMPOSITION RESULTS
+
+commonVerifiedMultipageOrder: "Verified page order for multipage publications",
+commonPrintFinishingRequirements: "Compliance with printing and finishing requirements",
+
+// COMMON — PRINTED PRODUCTS
+
+commonBrochuresCatalogs: "Brochures and catalogs",
+commonBookletsMultipagePublications: "Booklets and multipage publications",
+commonBusinessCards: "Business cards",
+commonLeafletsFlyers: "Leaflets and flyers",
+commonGreetingCards: "Greeting cards",
+commonSmallCartonPackaging: "Small carton packaging",
+commonOtherPrintedProducts: "Other printed products",
+
+// PRINT IMPOSITION — SEO
+
+impositionSeoTitle: "Print Imposition and Artwork Layout | Bogaturev Design",
+
+impositionSeoDescription: "Professional page imposition and artwork layout on printing sheets. Print preparation for brochures, catalogs, leaflets, labels and other printed products.",
+
+// PRINT IMPOSITION — CONTENT
+
+impositionHeroTitle: "Print Imposition and Artwork Layout",
+
+impositionSubtitle: "Professional arrangement of pages and artwork on printing sheets",
+
+impositionProblemText1: "Need to arrange multiple artwork designs correctly on a single printing sheet? Does your printing company require page imposition before printing?",
+
+impositionProblemText2: "Incorrect page placement, missing allowances or overlooked folding requirements can lead to errors during printing and post-press finishing.",
+
+impositionProblemText3: "I will prepare page imposition or artwork layout according to the sheet format, printing method and technical production requirements.",
+
+impositionWorkDigitalOffset: "Page imposition for digital and offset printing",
+
+impositionWorkMultipage: "Arrangement of multipage publication pages on printing sheets",
+
+impositionWorkArtworkLayout: "Layout of individual artwork designs on printing sheets",
+
+impositionWorkOptimization: "Layout optimization for efficient material usage",
+
+impositionResultLayout: "Prepared page imposition or artwork layout",
+
+impositionResultPlacement: "Correct artwork placement on the printing sheet",
+
+impositionResultSheetEfficiency: "Efficient use of printing sheet area",
+
+impositionResultReducedErrors: "Reduced risk of errors during printing and cutting",
+
+impositionImportanceText1: "Correct page imposition ensures the required page order after printing, folding and binding.",
+
+impositionImportanceText2: "Efficient arrangement of individual artwork designs helps maximize the use of printing sheet area and reduce material waste.",
+
+impositionImportanceText3: "Accounting for production margins, allowances and finishing methods helps prevent errors during cutting and product assembly.",
+
+impositionContactText: "Send me your artwork, finished product dimensions and the technical requirements of your printing company. I will check the files and prepare page imposition or artwork layout according to the printing specifications.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -2698,6 +2824,69 @@ largeFormatWhyMeText2: "При подготовке широкоформатно
 largeFormatWhyMeText3: "Моя задача — подготовить файл так, чтобы снизить риск технических ошибок и лишних расходов во время производства.",
 
 largeFormatContactText: "Пришлите мне макет, необходимые размеры и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его для широкоформатной печати.",
+        // COMMON — PRINT IMPOSITION
+
+commonFoldingBindingRequirements: "Учёт схемы фальцовки и способа скрепления",
+commonDimensionsOrientationPageOrder: "Проверка размеров, ориентации и порядка страниц",
+commonTechnicalMarginsSpacing: "Учёт технологических полей и расстояний между макетами",
+commonCropProductionMarksCheck: "Проверка расположения меток реза и других технологических обозначений",
+
+// COMMON — IMPOSITION RESULTS
+
+commonVerifiedMultipageOrder: "Проверенный порядок страниц для многостраничных изданий",
+commonPrintFinishingRequirements: "Учёт технологических требований печати и обработки",
+
+// COMMON — PRINTED PRODUCTS
+
+commonBrochuresCatalogs: "Брошюры и каталоги",
+commonBookletsMultipagePublications: "Буклеты и многостраничные издания",
+commonBusinessCards: "Визитки",
+commonLeafletsFlyers: "Листовки и флаеры",
+commonGreetingCards: "Поздравительные открытки",
+commonSmallCartonPackaging: "Небольшая картонная упаковка",
+commonOtherPrintedProducts: "Другая полиграфическая продукция",
+
+// PRINT IMPOSITION — SEO
+
+impositionSeoTitle: "Спуск полос и раскладка макетов для печати | Bogaturev Design",
+
+impositionSeoDescription: "Профессиональный спуск полос и раскладка макетов на печатном листе. Подготовка брошюр, каталогов, листовок, этикеток и другой полиграфии к печати.",
+
+// PRINT IMPOSITION — CONTENT
+
+impositionHeroTitle: "Спуск полос и раскладка макетов",
+
+impositionSubtitle: "Профессиональное размещение страниц и макетов на печатном листе",
+
+impositionProblemText1: "Нужно правильно разместить несколько макетов на одном печатном листе? Типография требует выполнить спуск полос перед печатью?",
+
+impositionProblemText2: "Неправильное расположение страниц, неучтённые припуски или особенности фальцовки могут привести к ошибкам во время печати и послепечатной обработки.",
+
+impositionProblemText3: "Я подготовлю спуск полос или раскладку макетов с учётом формата листа, способа печати и технических требований производства.",
+
+impositionWorkDigitalOffset: "Спуск полос для цифровой и офсетной печати",
+
+impositionWorkMultipage: "Размещение страниц многостраничных изданий на печатном листе",
+
+impositionWorkArtworkLayout: "Раскладка отдельных макетов на печатном листе",
+
+impositionWorkOptimization: "Оптимизация размещения для рационального использования материала",
+
+impositionResultLayout: "Подготовленный спуск полос или раскладку макетов",
+
+impositionResultPlacement: "Корректное размещение макетов на печатном листе",
+
+impositionResultSheetEfficiency: "Рациональное использование площади печатного листа",
+
+impositionResultReducedErrors: "Снижение риска ошибок во время печати и резки",
+
+impositionImportanceText1: "Правильно выполненный спуск полос обеспечивает необходимый порядок страниц после печати, фальцовки и скрепления издания.",
+
+impositionImportanceText2: "Рациональная раскладка отдельных макетов помогает эффективнее использовать площадь печатного листа и уменьшать количество отходов материала.",
+
+impositionImportanceText3: "Учёт технологических полей, припусков и способа послепечатной обработки помогает избежать ошибок во время резки и сборки продукции.",
+
+impositionContactText: "Пришлите мне макеты, формат готовой продукции и технические требования типографии. Я проверю файлы, подготовлю спуск полос или раскладку макетов в соответствии с параметрами печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
