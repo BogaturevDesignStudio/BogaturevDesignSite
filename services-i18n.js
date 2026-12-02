@@ -1449,6 +1449,70 @@ aplusAmazonUploadMaterials: "Графічні матеріали, підгото
 aplusPackageAgreement: "Кількість модулів, формати файлів та склад готового комплекту узгоджуються перед початком роботи. Публікація контенту й остаточне схвалення матеріалів залежать від Amazon.",
 
 aplusContactText: "Розкажіть про ваш товар і бренд на Amazon. Я розроблю дизайн A+ Content, який допоможе наочно представити переваги продукції та створити цілісну презентацію бренду.",
+        // COMMON — MARKETPLACE BANNER DESIGN
+
+commonMarketplaceBannerDesign: "Дизайн банерів для маркетплейсів",
+commonAmazonAplusBanners: "Банери для Amazon та Amazon A+ Content",
+commonRozetkaPromBanners: "Банери для Rozetka та Prom",
+commonEtsyEbayBanners: "Банери для Etsy та eBay",
+commonProductAdvertisingImagesDesign: "Дизайн рекламних зображень для товарів",
+commonAplusVisualBlocksCreation: "Створення візуальних блоків для A+ Content",
+commonPromotionalBannersCampaignDesign: "Дизайн промобанерів та оформлення акцій",
+commonStoreCategoryShowcaseBanners: "Банери для категорій і вітрин магазину",
+commonProductBenefitsInfographicPresentation: "Інфографіка та візуальна презентація переваг товару",
+commonProductImagesProcessingPreparation: "Обробка та підготовка зображень продукції",
+commonAdvertisingMaterialsVisualStyleCreation: "Створення єдиного візуального стилю рекламних матеріалів",
+
+commonConsistentAdvertisingMaterialsStyle: "Єдиний стиль рекламних матеріалів",
+commonMarketplaceSpecificDesignRequirements: "Дизайн з урахуванням вимог конкретного маркетплейсу",
+commonPlatformUploadReadyImages: "Готові зображення для завантаження на платформу",
+commonHighQualityFilesForFurtherUse: "Якісні файли для подальшого використання",
+
+commonAmazonSellers: "Продавці на Amazon",
+commonRozetkaSellers: "Продавці на Rozetka",
+commonPromStores: "Магазини на Prom",
+commonEtsySellers: "Продавці на Etsy",
+commonEbaySellers: "Продавці на eBay",
+commonProductManufacturers: "Виробники товарів",
+commonBrandsDevelopingOwnStores: "Бренди, що розвивають власні магазини",
+commonCompaniesLaunchingNewProducts: "Компанії, які запускають нові товари",
+commonSellersSeekingCompetitiveDistinction: "Продавці, які прагнуть вирізнятися серед конкурентів",
+
+commonReadyBannerDesign: "Готовий дизайн банерів",
+commonRequiredDimensionsAdaptation: "Адаптація до необхідних розмірів",
+commonProductImagesProcessing: "Обробка зображень товару",
+commonTextInformationDesign: "Оформлення текстової інформації",
+commonGraphicElementsDecorativeDetails: "Графічні елементи та декоративні деталі",
+commonOptionalInfographics: "Інфографіка — за потреби",
+commonPdfSvgByAgreement: "PDF або SVG — за домовленістю",
+
+
+// MARKETPLACE BANNER — SEO
+
+marketplaceBannerSeoTitle: "Банери для маркетплейсів на замовлення | Bogaturev Design",
+
+marketplaceBannerSeoDescription: "Дизайн банерів для маркетплейсів Amazon, Rozetka, Prom, Etsy та eBay. Рекламні й промобанери, оформлення акцій, товарів і вітрин магазинів.",
+
+
+// MARKETPLACE BANNER — CONTENT
+
+marketplaceBannerSubtitle: "Дизайн рекламних банерів, промоматеріалів і графіки для маркетплейсів та інтернет-магазинів",
+
+marketplaceBannerProblemText1: "Ваш товар представлений на маркетплейсі, але рекламні матеріали виглядають недостатньо професійно, губляться серед конкурентів або не привертають уваги потенційних покупців?",
+
+marketplaceBannerProblemText2: "Я розроблю банери та рекламну графіку, які допоможуть привабливо представити продукцію, підкреслити її переваги та створити єдиний візуальний стиль магазину.",
+
+marketplaceBannerResultProfessionalDesign: "Професійно оформлені банери",
+
+marketplaceBannerWhyMeText1: "Банер для маркетплейсу має не лише привабливо виглядати, а й швидко передавати інформацію про товар, підкреслювати його переваги та привертати увагу покупців.",
+
+marketplaceBannerWhyMeText2: "Під час розробки враховую особливості візуального сприйняття, композицію, типографіку, ієрархію інформації та вимоги обраної платформи.",
+
+marketplaceBannerWhyMeText3: "Завдяки досвіду в графічному дизайні та додрукарській підготовці створюю акуратні й технічно підготовлені матеріали, які можна використовувати в інтернет-магазинах і рекламних кампаніях.",
+
+marketplaceBannerPackageAgreement: "Кількість банерів, їхні розміри, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
+
+marketplaceBannerContactText: "Розкажіть про ваш товар, маркетплейс і необхідні банери. Я допоможу створити професійний візуальний контент, який підкреслить переваги продукції та зробить оформлення магазину привабливішим.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3167,6 +3231,70 @@ aplusAmazonUploadMaterials: "Graphic materials prepared for upload to Amazon",
 aplusPackageAgreement: "The number of modules, file formats and contents of the final package are agreed upon before work begins. Content publication and final approval of materials are subject to Amazon's requirements and review.",
 
 aplusContactText: "Tell me about your product and brand on Amazon. I will develop an A+ Content design that clearly presents your product benefits and creates a cohesive brand presentation.",
+        // COMMON — MARKETPLACE BANNER DESIGN
+
+commonMarketplaceBannerDesign: "Banner design for marketplaces",
+commonAmazonAplusBanners: "Banners for Amazon and Amazon A+ Content",
+commonRozetkaPromBanners: "Banners for Rozetka and Prom",
+commonEtsyEbayBanners: "Banners for Etsy and eBay",
+commonProductAdvertisingImagesDesign: "Design of product advertising images",
+commonAplusVisualBlocksCreation: "Creation of visual sections for A+ Content",
+commonPromotionalBannersCampaignDesign: "Promotional banner and campaign design",
+commonStoreCategoryShowcaseBanners: "Banners for store categories and storefronts",
+commonProductBenefitsInfographicPresentation: "Infographics and visual presentation of product benefits",
+commonProductImagesProcessingPreparation: "Editing and preparation of product images",
+commonAdvertisingMaterialsVisualStyleCreation: "Creation of a consistent visual style for advertising materials",
+
+commonConsistentAdvertisingMaterialsStyle: "A consistent style across advertising materials",
+commonMarketplaceSpecificDesignRequirements: "Design tailored to the requirements of the specific marketplace",
+commonPlatformUploadReadyImages: "Images ready for upload to the platform",
+commonHighQualityFilesForFurtherUse: "High-quality files for further use",
+
+commonAmazonSellers: "Amazon sellers",
+commonRozetkaSellers: "Rozetka sellers",
+commonPromStores: "Stores on Prom",
+commonEtsySellers: "Etsy sellers",
+commonEbaySellers: "eBay sellers",
+commonProductManufacturers: "Product manufacturers",
+commonBrandsDevelopingOwnStores: "Brands developing their own stores",
+commonCompaniesLaunchingNewProducts: "Companies launching new products",
+commonSellersSeekingCompetitiveDistinction: "Sellers looking to stand out from competitors",
+
+commonReadyBannerDesign: "Completed banner designs",
+commonRequiredDimensionsAdaptation: "Adaptation to required dimensions",
+commonProductImagesProcessing: "Product image editing",
+commonTextInformationDesign: "Visual presentation of text information",
+commonGraphicElementsDecorativeDetails: "Graphic elements and decorative details",
+commonOptionalInfographics: "Infographics if required",
+commonPdfSvgByAgreement: "PDF or SVG files as agreed",
+
+
+// MARKETPLACE BANNER — SEO
+
+marketplaceBannerSeoTitle: "Custom Marketplace Banner Design | Bogaturev Design",
+
+marketplaceBannerSeoDescription: "Banner design for Amazon, Rozetka, Prom, Etsy and eBay. Advertising and promotional banners, campaign graphics, product visuals and storefront design.",
+
+
+// MARKETPLACE BANNER — CONTENT
+
+marketplaceBannerSubtitle: "Advertising banner, promotional material and graphic design for marketplaces and online stores",
+
+marketplaceBannerProblemText1: "Is your product listed on a marketplace, but your advertising materials look unprofessional, get lost among competitors or fail to attract potential customers' attention?",
+
+marketplaceBannerProblemText2: "I will design banners and advertising graphics that help present your products attractively, highlight their benefits and create a consistent visual style for your store.",
+
+marketplaceBannerResultProfessionalDesign: "Professionally designed banners",
+
+marketplaceBannerWhyMeText1: "A marketplace banner should not only look attractive but also communicate product information quickly, highlight its benefits and attract customers' attention.",
+
+marketplaceBannerWhyMeText2: "During the design process, I consider visual perception, composition, typography, information hierarchy and the requirements of the selected platform.",
+
+marketplaceBannerWhyMeText3: "With experience in graphic design and prepress, I create polished and technically prepared materials suitable for online stores and advertising campaigns.",
+
+marketplaceBannerPackageAgreement: "The number of banners, their dimensions, file formats and contents of the final package are agreed upon before work begins.",
+
+marketplaceBannerContactText: "Tell me about your product, marketplace and the banners you need. I will help create professional visual content that highlights your product benefits and makes your storefront more attractive.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -4885,6 +5013,70 @@ aplusAmazonUploadMaterials: "Графические материалы, подг
 aplusPackageAgreement: "Количество модулей, форматы файлов и состав готового комплекта согласовываются перед началом работы. Публикация контента и окончательное одобрение материалов зависят от Amazon.",
 
 aplusContactText: "Расскажите о вашем товаре и бренде на Amazon. Я разработаю дизайн A+ Content, который поможет наглядно представить преимущества продукции и создать целостную презентацию бренда.",
+        // COMMON — MARKETPLACE BANNER DESIGN
+
+commonMarketplaceBannerDesign: "Дизайн баннеров для маркетплейсов",
+commonAmazonAplusBanners: "Баннеры для Amazon и Amazon A+ Content",
+commonRozetkaPromBanners: "Баннеры для Rozetka и Prom",
+commonEtsyEbayBanners: "Баннеры для Etsy и eBay",
+commonProductAdvertisingImagesDesign: "Дизайн рекламных изображений для товаров",
+commonAplusVisualBlocksCreation: "Создание визуальных блоков для A+ Content",
+commonPromotionalBannersCampaignDesign: "Дизайн промобаннеров и оформление акций",
+commonStoreCategoryShowcaseBanners: "Баннеры для категорий и витрин магазина",
+commonProductBenefitsInfographicPresentation: "Инфографика и визуальная презентация преимуществ товара",
+commonProductImagesProcessingPreparation: "Обработка и подготовка изображений продукции",
+commonAdvertisingMaterialsVisualStyleCreation: "Создание единого визуального стиля рекламных материалов",
+
+commonConsistentAdvertisingMaterialsStyle: "Единый стиль рекламных материалов",
+commonMarketplaceSpecificDesignRequirements: "Дизайн с учётом требований конкретного маркетплейса",
+commonPlatformUploadReadyImages: "Готовые изображения для загрузки на платформу",
+commonHighQualityFilesForFurtherUse: "Качественные файлы для дальнейшего использования",
+
+commonAmazonSellers: "Продавцы на Amazon",
+commonRozetkaSellers: "Продавцы на Rozetka",
+commonPromStores: "Магазины на Prom",
+commonEtsySellers: "Продавцы на Etsy",
+commonEbaySellers: "Продавцы на eBay",
+commonProductManufacturers: "Производители товаров",
+commonBrandsDevelopingOwnStores: "Бренды, развивающие собственные магазины",
+commonCompaniesLaunchingNewProducts: "Компании, запускающие новые товары",
+commonSellersSeekingCompetitiveDistinction: "Продавцы, стремящиеся выделиться среди конкурентов",
+
+commonReadyBannerDesign: "Готовый дизайн баннеров",
+commonRequiredDimensionsAdaptation: "Адаптация под необходимые размеры",
+commonProductImagesProcessing: "Обработка изображений товара",
+commonTextInformationDesign: "Оформление текстовой информации",
+commonGraphicElementsDecorativeDetails: "Графические элементы и декоративные детали",
+commonOptionalInfographics: "Инфографика — при необходимости",
+commonPdfSvgByAgreement: "PDF или SVG — по договорённости",
+
+
+// MARKETPLACE BANNER — SEO
+
+marketplaceBannerSeoTitle: "Баннеры для маркетплейсов на заказ | Bogaturev Design",
+
+marketplaceBannerSeoDescription: "Дизайн баннеров для маркетплейсов Amazon, Rozetka, Prom, Etsy и eBay. Рекламные и промобаннеры, оформление акций, товаров и витрин магазинов.",
+
+
+// MARKETPLACE BANNER — CONTENT
+
+marketplaceBannerSubtitle: "Дизайн рекламных баннеров, промоматериалов и графики для маркетплейсов и интернет-магазинов",
+
+marketplaceBannerProblemText1: "Ваш товар представлен на маркетплейсе, но рекламные материалы выглядят недостаточно профессионально, теряются среди конкурентов или не привлекают внимания потенциальных покупателей?",
+
+marketplaceBannerProblemText2: "Я разработаю баннеры и рекламную графику, которые помогут привлекательно представить продукцию, подчеркнуть её преимущества и создать единый визуальный стиль магазина.",
+
+marketplaceBannerResultProfessionalDesign: "Профессионально оформленные баннеры",
+
+marketplaceBannerWhyMeText1: "Баннер для маркетплейса должен не только привлекательно выглядеть, но и быстро передавать информацию о товаре, подчёркивать его преимущества и привлекать внимание покупателей.",
+
+marketplaceBannerWhyMeText2: "При разработке учитываю особенности визуального восприятия, композицию, типографику, иерархию информации и требования выбранной платформы.",
+
+marketplaceBannerWhyMeText3: "Благодаря опыту в графическом дизайне и допечатной подготовке создаю аккуратные и технически подготовленные материалы, которые можно использовать в интернет-магазинах и рекламных кампаниях.",
+
+marketplaceBannerPackageAgreement: "Количество баннеров, их размеры, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
+
+marketplaceBannerContactText: "Расскажите о вашем товаре, маркетплейсе и необходимых баннерах. Я помогу создать профессиональный визуальный контент, который подчеркнёт преимущества продукции и сделает оформление магазина привлекательнее.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
