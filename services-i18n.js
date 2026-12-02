@@ -7,6 +7,28 @@ const servicesTranslations = {
 
         servicesBackHome: "На головну",
         servicesViewService: "Переглянути послугу",
+        // COMMON — HEADINGS
+
+commonProblem: "Проблема клієнта",
+commonWhatIDo: "Що я роблю",
+commonWhatYouGet: "Що ви отримуєте",
+commonContact: "Зв'язатися",
+commonWhyMe: "Чому я",
+commonAudience: "Для кого підходить",
+commonDeliverables: "Що входить до готового комплекту",
+commonFileFormats: "Формати файлів і технічна підготовка",
+commonAcceptedFiles: "Які файли приймаю",
+commonWhyImportant: "Чому це важливо",
+commonMarketplaces: "Для яких маркетплейсів",
+commonProductTypes: "Для яких товарів підходить",
+commonArtworkTypes: "Для яких макетів підходить",
+commonProductionTypes: "Для якої продукції підходить",
+
+// COMMON — CONTACT BUTTONS
+
+commonTelegram: "📨 Написати в Telegram",
+commonEmail: "✉️ Написати на Email",
+commonPhone: "📞 Зателефонувати",
 
         // GRAPHIC DESIGN — SEO
 
@@ -284,7 +306,28 @@ packagingShippingDescription: "Розробка дизайну поштових 
 
         servicesBackHome: "Back to homepage",
         servicesViewService: "View service",
+// COMMON — HEADINGS
 
+commonProblem: "Client's Problem",
+commonWhatIDo: "What I Do",
+commonWhatYouGet: "What You Get",
+commonContact: "Get in Touch",
+commonWhyMe: "Why Choose Me",
+commonAudience: "Who This Service Is For",
+commonDeliverables: "What's Included in the Final Package",
+commonFileFormats: "File Formats and Technical Preparation",
+commonAcceptedFiles: "Accepted File Formats",
+commonWhyImportant: "Why It Matters",
+commonMarketplaces: "Supported Marketplaces",
+commonProductTypes: "Suitable Product Categories",
+commonArtworkTypes: "Suitable Artwork Types",
+commonProductionTypes: "Suitable Product Types",
+
+// COMMON — CONTACT BUTTONS
+
+commonTelegram: "📨 Message on Telegram",
+commonEmail: "✉️ Send an Email",
+commonPhone: "📞 Call Me",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -561,7 +604,28 @@ packagingShippingDescription: "Design of mailer boxes, shipping packaging, brand
 
         servicesBackHome: "На главную",
         servicesViewService: "Посмотреть услугу",
+// COMMON — HEADINGS
 
+commonProblem: "Проблема клиента",
+commonWhatIDo: "Что я делаю",
+commonWhatYouGet: "Что вы получаете",
+commonContact: "Связаться",
+commonWhyMe: "Почему я",
+commonAudience: "Для кого подходит",
+commonDeliverables: "Что входит в готовый комплект",
+commonFileFormats: "Форматы файлов и техническая подготовка",
+commonAcceptedFiles: "Какие файлы принимаю",
+commonWhyImportant: "Почему это важно",
+commonMarketplaces: "Для каких маркетплейсов",
+commonProductTypes: "Для каких товаров подходит",
+commonArtworkTypes: "Для каких макетов подходит",
+commonProductionTypes: "Для какой продукции подходит",
+
+// COMMON — CONTACT BUTTONS
+
+commonTelegram: "📨 Написать в Telegram",
+commonEmail: "✉️ Написать на Email",
+commonPhone: "📞 Позвонить",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
