@@ -1317,6 +1317,64 @@ infographicWhyMeText2: "Під час розробки враховую особ
 infographicWhyMeText3: "Завдяки досвіду в графічному дизайні та підготовці матеріалів до публікації можу створити інфографіку, яка матиме професійний вигляд і буде належним чином підготовлена для використання в картці товару.",
 
 infographicContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я розроблю інфографіку, яка допоможе зрозуміло представити характеристики та переваги вашої продукції.",
+        // COMMON — PRODUCT MAIN IMAGE DESIGN
+
+commonProductPhotoProcessingPreparation: "Обробка та підготовка фотографії продукції",
+commonBackgroundRemovalReplacement: "Видалення або заміна фону",
+commonColorLightingCorrection: "Корекція кольору та освітлення",
+commonProductRetouchAppearanceImprovement: "Ретуш і покращення зовнішнього вигляду товару",
+commonProductCompositionScaleCorrection: "Корекція композиції та масштабу продукції",
+commonRequiredBackgroundImagePreparation: "Підготовка зображення на білому або іншому необхідному фоні",
+commonProductShapeDetailsHighlighting: "Акцентування форми та ключових деталей товару",
+commonCleanProductPresentationCreation: "Створення візуально чистої презентації продукції",
+commonMarketplaceImageAdaptation: "Адаптація зображення до вимог конкретного маркетплейсу",
+
+commonClearAttractiveProductPresentation: "Чітку та привабливу презентацію продукції",
+commonProductScaleComposition: "Продуманий масштаб і композицію товару",
+commonCleanBackground: "Чистий та акуратний фон",
+commonCorrectedColorLighting: "Корекцію кольору й освітлення",
+commonOptionalImageRetouch: "Ретуш зображення — за потреби",
+commonMarketplaceUploadReadyImage: "Зображення, підготовлене для завантаження на маркетплейс",
+
+commonAccessoriesOtherConsumerGoods: "Аксесуари та інші споживчі товари",
+
+commonProductPhotoProcessing: "Обробка фотографії продукції",
+commonBackgroundRemovalPreparation: "Видалення або підготовка фону",
+commonImageCroppingScaling: "Кадрування та масштабування",
+commonPngJpgPlatformRequirements: "Файли PNG або JPG залежно від вимог платформи",
+commonAgreedImageResolution: "Зображення у погодженій роздільній здатності",
+commonMarketplaceImageDimensions: "Розміри зображення відповідно до вимог маркетплейсу",
+commonListingUploadReadyFile: "Готовий файл для завантаження в картку товару",
+
+commonMaterialFormatDimensionsAgreement: "Формат, розміри та склад готових матеріалів узгоджуються перед початком роботи.",
+
+
+// PRODUCT MAIN IMAGE — SEO
+
+mainImageSeoTitle: "Головне зображення товару для маркетплейсів | Bogaturev Design",
+
+mainImageSeoDescription: "Дизайн головного зображення товару для Amazon, Etsy, eBay, Rozetka та Prom. Обробка фото, ретуш, корекція фону, композиції та підготовка зображень для маркетплейсів.",
+
+
+// PRODUCT MAIN IMAGE — CONTENT
+
+mainImageSubtitle: "Професійна обробка та оформлення головного зображення товару для маркетплейсів з урахуванням особливостей продукції та вимог торговельних платформ",
+
+mainImageProblemText1: "Головне зображення — перше, що бачить покупець у результатах пошуку та в картці товару. Якщо продукт представлений невиразно, виглядає надто дрібним або зображення має недостатню якість, товар може залишитися непомітним серед конкурентів.",
+
+mainImageProblemText2: "Я підготую головне зображення товару, яке чітко демонструватиме продукт, матиме професійний вигляд і враховуватиме вимоги обраного маркетплейсу.",
+
+mainImageResultProfessionalDesign: "Професійно оформлене головне зображення товару",
+
+mainImageResultCatalogPresentation: "Якісну візуальну подачу товару в каталозі та результатах пошуку",
+
+mainImageWhyMeText1: "Я розумію, що головне зображення товару має не лише привабливо виглядати, а й чітко демонструвати продукт в умовах високої конкуренції на маркетплейсах.",
+
+mainImageWhyMeText2: "Під час роботи враховую композицію, масштаб продукції, якість зображення, кольори, фон, візуальну читабельність і технічні вимоги конкретної платформи.",
+
+mainImageWhyMeText3: "Завдяки досвіду в графічному дизайні та додрукарській підготовці можу професійно обробити й підготувати зображення для використання в картці товару та каталозі маркетплейсу.",
+
+mainImageContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я підготую головне зображення, яке чітко представить продукцію та допоможе привернути увагу покупців.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2903,6 +2961,64 @@ infographicWhyMeText2: "During the design process, I consider product characteri
 infographicWhyMeText3: "With experience in graphic design and preparing materials for publication, I can create professional-looking infographics that are properly prepared for use in product listings.",
 
 infographicContactText: "Tell me about your product and the marketplace where you plan to sell it. I will develop infographics that clearly present your product's features and benefits.",
+        // COMMON — PRODUCT MAIN IMAGE DESIGN
+
+commonProductPhotoProcessingPreparation: "Product photo editing and preparation",
+commonBackgroundRemovalReplacement: "Background removal or replacement",
+commonColorLightingCorrection: "Color and lighting correction",
+commonProductRetouchAppearanceImprovement: "Retouching and enhancement of product appearance",
+commonProductCompositionScaleCorrection: "Adjustment of product composition and scale",
+commonRequiredBackgroundImagePreparation: "Image preparation with a white or other required background",
+commonProductShapeDetailsHighlighting: "Highlighting product shape and key details",
+commonCleanProductPresentationCreation: "Creation of a clean visual product presentation",
+commonMarketplaceImageAdaptation: "Image adaptation to specific marketplace requirements",
+
+commonClearAttractiveProductPresentation: "A clear and attractive product presentation",
+commonProductScaleComposition: "Carefully planned product scale and composition",
+commonCleanBackground: "A clean and neat background",
+commonCorrectedColorLighting: "Color and lighting correction",
+commonOptionalImageRetouch: "Image retouching if required",
+commonMarketplaceUploadReadyImage: "An image ready for marketplace upload",
+
+commonAccessoriesOtherConsumerGoods: "Accessories and other consumer goods",
+
+commonProductPhotoProcessing: "Product photo editing",
+commonBackgroundRemovalPreparation: "Background removal or preparation",
+commonImageCroppingScaling: "Image cropping and scaling",
+commonPngJpgPlatformRequirements: "PNG or JPG files according to platform requirements",
+commonAgreedImageResolution: "An image at the agreed resolution",
+commonMarketplaceImageDimensions: "Image dimensions according to marketplace requirements",
+commonListingUploadReadyFile: "A file ready for upload to the product listing",
+
+commonMaterialFormatDimensionsAgreement: "The format, dimensions and contents of the final materials are agreed upon before work begins.",
+
+
+// PRODUCT MAIN IMAGE — SEO
+
+mainImageSeoTitle: "Main Product Image Design for Marketplaces | Bogaturev Design",
+
+mainImageSeoDescription: "Main product image design for Amazon, Etsy, eBay, Rozetka and Prom. Photo editing, retouching, background and composition correction, and image preparation for marketplaces.",
+
+
+// PRODUCT MAIN IMAGE — CONTENT
+
+mainImageSubtitle: "Professional editing and design of main product images for marketplaces, taking into account product characteristics and platform requirements",
+
+mainImageProblemText1: "The main image is the first thing customers see in search results and product listings. If the product is poorly presented, appears too small or the image quality is insufficient, it may go unnoticed among competing products.",
+
+mainImageProblemText2: "I will prepare a main product image that clearly showcases your product, looks professional and meets the requirements of your chosen marketplace.",
+
+mainImageResultProfessionalDesign: "A professionally designed main product image",
+
+mainImageResultCatalogPresentation: "High-quality visual presentation of your product in catalogs and search results",
+
+mainImageWhyMeText1: "I understand that a main product image must not only look attractive but also clearly showcase the product in the highly competitive marketplace environment.",
+
+mainImageWhyMeText2: "During the design process, I consider composition, product scale, image quality, colors, background, visual clarity and the technical requirements of the specific platform.",
+
+mainImageWhyMeText3: "With experience in graphic design and prepress, I can professionally edit and prepare images for use in product listings and marketplace catalogs.",
+
+mainImageContactText: "Tell me about your product and the marketplace where you plan to sell it. I will prepare a main image that clearly presents your product and helps attract customers' attention.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -4489,6 +4605,64 @@ infographicWhyMeText2: "При разработке учитываю особе�
 infographicWhyMeText3: "Благодаря опыту в графическом дизайне и подготовке материалов к публикации могу создать инфографику, которая будет выглядеть профессионально и будет надлежащим образом подготовлена для использования в карточке товара.",
 
 infographicContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я разработаю инфографику, которая поможет понятно представить характеристики и преимущества вашей продукции.",
+        // COMMON — PRODUCT MAIN IMAGE DESIGN
+
+commonProductPhotoProcessingPreparation: "Обработка и подготовка фотографии продукции",
+commonBackgroundRemovalReplacement: "Удаление или замена фона",
+commonColorLightingCorrection: "Коррекция цвета и освещения",
+commonProductRetouchAppearanceImprovement: "Ретушь и улучшение внешнего вида товара",
+commonProductCompositionScaleCorrection: "Коррекция композиции и масштаба продукции",
+commonRequiredBackgroundImagePreparation: "Подготовка изображения на белом или другом необходимом фоне",
+commonProductShapeDetailsHighlighting: "Акцентирование формы и ключевых деталей товара",
+commonCleanProductPresentationCreation: "Создание визуально чистой презентации продукции",
+commonMarketplaceImageAdaptation: "Адаптация изображения к требованиям конкретного маркетплейса",
+
+commonClearAttractiveProductPresentation: "Чёткую и привлекательную презентацию продукции",
+commonProductScaleComposition: "Продуманный масштаб и композицию товара",
+commonCleanBackground: "Чистый и аккуратный фон",
+commonCorrectedColorLighting: "Коррекцию цвета и освещения",
+commonOptionalImageRetouch: "Ретушь изображения — при необходимости",
+commonMarketplaceUploadReadyImage: "Изображение, подготовленное для загрузки на маркетплейс",
+
+commonAccessoriesOtherConsumerGoods: "Аксессуары и другие потребительские товары",
+
+commonProductPhotoProcessing: "Обработка фотографии продукции",
+commonBackgroundRemovalPreparation: "Удаление или подготовка фона",
+commonImageCroppingScaling: "Кадрирование и масштабирование",
+commonPngJpgPlatformRequirements: "Файлы PNG или JPG в зависимости от требований платформы",
+commonAgreedImageResolution: "Изображение в согласованном разрешении",
+commonMarketplaceImageDimensions: "Размеры изображения в соответствии с требованиями маркетплейса",
+commonListingUploadReadyFile: "Готовый файл для загрузки в карточку товара",
+
+commonMaterialFormatDimensionsAgreement: "Формат, размеры и состав готовых материалов согласовываются перед началом работы.",
+
+
+// PRODUCT MAIN IMAGE — SEO
+
+mainImageSeoTitle: "Главное изображение товара для маркетплейсов | Bogaturev Design",
+
+mainImageSeoDescription: "Дизайн главного изображения товара для Amazon, Etsy, eBay, Rozetka и Prom. Обработка фото, ретушь, коррекция фона, композиции и подготовка изображений для маркетплейсов.",
+
+
+// PRODUCT MAIN IMAGE — CONTENT
+
+mainImageSubtitle: "Профессиональная обработка и оформление главного изображения товара для маркетплейсов с учётом особенностей продукции и требований торговых платформ",
+
+mainImageProblemText1: "Главное изображение — первое, что видит покупатель в результатах поиска и в карточке товара. Если продукт представлен невыразительно, выглядит слишком мелким или изображение имеет недостаточное качество, товар может остаться незаметным среди конкурентов.",
+
+mainImageProblemText2: "Я подготовлю главное изображение товара, которое будет чётко демонстрировать продукт, выглядеть профессионально и учитывать требования выбранного маркетплейса.",
+
+mainImageResultProfessionalDesign: "Профессионально оформленное главное изображение товара",
+
+mainImageResultCatalogPresentation: "Качественную визуальную подачу товара в каталоге и результатах поиска",
+
+mainImageWhyMeText1: "Я понимаю, что главное изображение товара должно не только привлекательно выглядеть, но и чётко демонстрировать продукт в условиях высокой конкуренции на маркетплейсах.",
+
+mainImageWhyMeText2: "Во время работы учитываю композицию, масштаб продукции, качество изображения, цвета, фон, визуальную читаемость и технические требования конкретной платформы.",
+
+mainImageWhyMeText3: "Благодаря опыту в графическом дизайне и допечатной подготовке могу профессионально обработать и подготовить изображение для использования в карточке товара и каталоге маркетплейса.",
+
+mainImageContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я подготовлю главное изображение, которое чётко представит продукцию и поможет привлечь внимание покупателей.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
