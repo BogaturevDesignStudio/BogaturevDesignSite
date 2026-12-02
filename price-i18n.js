@@ -349,3 +349,48 @@ const priceTranslations = {
   }
 
 };
+// =====================================================
+// ПЕРЕКЛЮЧЕНИЕ ЯЗЫКА
+// =====================================================
+
+function setPriceLanguage(lang) {
+
+  if (!Object.hasOwn(priceTranslations, lang)) {
+    lang = "uk";
+  }
+
+  const dictionary = priceTranslations[lang];
+
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+
+    const key = element.dataset.i18n;
+    const translation = dictionary[key];
+
+    if (typeof translation !== "string") return;
+
+    if (element.tagName === "META") {
+
+      element.setAttribute("content", translation);
+
+    } else {
+
+      element.textContent = translation;
+
+    }
+
+  });
+
+  localStorage.setItem("lang", lang);
+
+}
+
+
+// =====================================================
+// ЗАГРУЗКА СОХРАНЁННОГО ЯЗЫКА
+// =====================================================
+
+const savedPriceLang = localStorage.getItem("lang") || "uk";
+
+setPriceLanguage(savedPriceLang);
