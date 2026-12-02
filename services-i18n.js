@@ -152,7 +152,67 @@ brandingRefreshDescription: "Модернізація наявного фірм�
 
 brandingImplementationTitle: "Впровадження фірмового стилю",
 
-brandingImplementationDescription: "Адаптація айдентики для друкованої продукції, зовнішньої реклами, сувенірної продукції та цифрових носіїв."
+
+brandingImplementationDescription: "Адаптація айдентики для друкованої продукції, зовнішньої реклами, сувенірної продукції та цифрових носіїв.",
+
+
+// =====================================================
+// MARKETPLACE — SEO
+// =====================================================
+
+marketplaceSeoTitle: "Дизайн для маркетплейсів та карток товарів | Bogaturev Design",
+
+marketplaceSeoDescription: "Дизайн для маркетплейсів: картки товарів, інфографіка, головні зображення, A+ Content, банери та оформлення магазинів для Amazon, Etsy, Rozetka, Prom і eBay.",
+
+
+// MARKETPLACE — HERO
+
+marketplaceHeroTitle: "Дизайн для маркетплейсів",
+
+marketplaceHeroDescription: "Дизайн карток товарів, інфографіки, банерів і візуального контенту для Amazon, Etsy, eBay, Rozetka, Prom та інших маркетплейсів.",
+
+
+// MARKETPLACE — CARDS
+
+marketplaceListingTitle: "Дизайн картки товару",
+
+marketplaceListingDescription: "Створення візуального оформлення картки товару з акцентом на перевагах продукції, зрозумілій подачі інформації та зручності для покупця.",
+
+
+marketplaceInfographicTitle: "Інфографіка для товарів",
+
+marketplaceInfographicDescription: "Розробка інформативної інфографіки, яка наочно демонструє характеристики, переваги та особливості товару.",
+
+
+marketplaceMainImageTitle: "Головне зображення товару",
+
+marketplaceMainImageDescription: "Створення першого зображення товару з урахуванням вимог маркетплейсу, особливостей продукції та візуальної подачі.",
+
+
+marketplaceAplusTitle: "Дизайн A+ Content",
+
+marketplaceAplusDescription: "Розробка розширеного візуального контенту для товарів на Amazon: банери, блоки переваг, характеристики та фірмові графічні елементи.",
+
+
+marketplaceBannerTitle: "Банери для маркетплейсів",
+
+marketplaceBannerDescription: "Дизайн рекламних і промобанерів для презентації товарів, акцій, колекцій та спеціальних пропозицій.",
+
+
+marketplaceStoreTitle: "Візуальне оформлення магазину",
+
+marketplaceStoreDescription: "Створення єдиного візуального стилю магазину на маркетплейсі: банери, оформлення категорій, обкладинки та інші графічні елементи.",
+
+
+marketplaceMultipleTitle: "Дизайн серії карток товарів",
+
+marketplaceMultipleDescription: "Оформлення кількох товарів у єдиному стилі для створення цілісного та впізнаваного візуального образу бренду.",
+
+
+marketplaceRedesignTitle: "Редизайн картки товару",
+
+marketplaceRedesignDescription: "Оновлення наявної картки товару: покращення композиції, інфографіки, типографіки та візуальної презентації продукції."
+
 
 
 
@@ -309,7 +369,67 @@ brandingRefreshDescription: "Modernization of an existing brand identity while p
 
 brandingImplementationTitle: "Brand Identity Implementation",
 
-brandingImplementationDescription: "Adaptation of brand identity for printed materials, outdoor advertising, promotional merchandise and digital media."
+
+brandingImplementationDescription: "Adaptation of brand identity for printed materials, outdoor advertising, promotional merchandise and digital media.",
+
+
+// =====================================================
+// MARKETPLACE — SEO
+// =====================================================
+
+marketplaceSeoTitle: "Marketplace and Product Listing Design Services | Bogaturev Design",
+
+marketplaceSeoDescription: "Marketplace design services: product listings, infographics, main images, A+ Content, banners and storefront design for Amazon, Etsy, Rozetka, Prom and eBay.",
+
+
+// MARKETPLACE — HERO
+
+marketplaceHeroTitle: "Marketplace Design Services",
+
+marketplaceHeroDescription: "Product listing design, infographics, banners and visual content for Amazon, Etsy, eBay, Rozetka, Prom and other marketplaces.",
+
+
+// MARKETPLACE — CARDS
+
+marketplaceListingTitle: "Product Listing Design",
+
+marketplaceListingDescription: "Visual design of product listings with a focus on product benefits, clear presentation of information and a convenient shopping experience.",
+
+
+marketplaceInfographicTitle: "Product Infographic Design",
+
+marketplaceInfographicDescription: "Creation of informative infographics that clearly demonstrate product specifications, benefits and features.",
+
+
+marketplaceMainImageTitle: "Product Main Image Design",
+
+marketplaceMainImageDescription: "Creation of primary product images based on marketplace requirements, product features and visual presentation.",
+
+
+marketplaceAplusTitle: "Amazon A+ Content Design",
+
+marketplaceAplusDescription: "Development of enhanced visual content for Amazon products, including banners, product benefit sections, specifications and branded graphic elements.",
+
+
+marketplaceBannerTitle: "Marketplace Banner Design",
+
+marketplaceBannerDescription: "Design of advertising and promotional banners to showcase products, promotions, collections and special offers.",
+
+
+marketplaceStoreTitle: "Marketplace Storefront Design",
+
+marketplaceStoreDescription: "Creation of a consistent visual identity for marketplace stores, including banners, category graphics, cover images and other visual elements.",
+
+
+marketplaceMultipleTitle: "Multiple Product Listing Design",
+
+marketplaceMultipleDescription: "Design of multiple product listings in a consistent style to create a cohesive and recognizable brand image.",
+
+
+marketplaceRedesignTitle: "Product Listing Redesign",
+
+marketplaceRedesignDescription: "Updating existing product listings by improving composition, infographics, typography and overall product presentation."
+
 
 
 
@@ -466,7 +586,67 @@ brandingRefreshDescription: "Модернизация существующего
 
 brandingImplementationTitle: "Внедрение фирменного стиля",
 
-brandingImplementationDescription: "Адаптация айдентики для печатной продукции, наружной рекламы, сувенирной продукции и цифровых носителей."
+
+brandingImplementationDescription: "Адаптация айдентики для печатной продукции, наружной рекламы, сувенирной продукции и цифровых носителей.",
+
+
+// =====================================================
+// MARKETPLACE — SEO
+// =====================================================
+
+marketplaceSeoTitle: "Дизайн для маркетплейсов и карточек товаров | Bogaturev Design",
+
+marketplaceSeoDescription: "Дизайн для маркетплейсов: карточки товаров, инфографика, главные изображения, A+ Content, баннеры и оформление магазинов для Amazon, Etsy, Rozetka, Prom и eBay.",
+
+
+// MARKETPLACE — HERO
+
+marketplaceHeroTitle: "Дизайн для маркетплейсов",
+
+marketplaceHeroDescription: "Дизайн карточек товаров, инфографики, баннеров и визуального контента для Amazon, Etsy, eBay, Rozetka, Prom и других маркетплейсов.",
+
+
+// MARKETPLACE — CARDS
+
+marketplaceListingTitle: "Дизайн карточки товара",
+
+marketplaceListingDescription: "Создание визуального оформления карточки товара с акцентом на преимуществах продукции, понятной подаче информации и удобстве для покупателя.",
+
+
+marketplaceInfographicTitle: "Инфографика для товаров",
+
+marketplaceInfographicDescription: "Разработка информативной инфографики, которая наглядно демонстрирует характеристики, преимущества и особенности товара.",
+
+
+marketplaceMainImageTitle: "Главное изображение товара",
+
+marketplaceMainImageDescription: "Создание первого изображения товара с учётом требований маркетплейса, особенностей продукции и визуальной подачи.",
+
+
+marketplaceAplusTitle: "Дизайн A+ Content",
+
+marketplaceAplusDescription: "Разработка расширенного визуального контента для товаров на Amazon: баннеры, блоки преимуществ, характеристики и фирменные графические элементы.",
+
+
+marketplaceBannerTitle: "Баннеры для маркетплейсов",
+
+marketplaceBannerDescription: "Дизайн рекламных и промобаннеров для презентации товаров, акций, коллекций и специальных предложений.",
+
+
+marketplaceStoreTitle: "Визуальное оформление магазина",
+
+marketplaceStoreDescription: "Создание единого визуального стиля магазина на маркетплейсе: баннеры, оформление категорий, обложки и другие графические элементы.",
+
+
+marketplaceMultipleTitle: "Дизайн серии карточек товаров",
+
+marketplaceMultipleDescription: "Оформление нескольких товаров в едином стиле для создания целостного и узнаваемого визуального образа бренда.",
+
+
+marketplaceRedesignTitle: "Редизайн карточки товара",
+
+marketplaceRedesignDescription: "Обновление существующей карточки товара: улучшение композиции, инфографики, типографики и визуальной презентации продукции."
+
 
 
 
