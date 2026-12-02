@@ -541,6 +541,58 @@ vectorImportanceText2: "Векторні файли використовують
 vectorImportanceText3: "Якісна векторизація допомагає зберегти впізнаваність логотипа та спрощує його подальше використання в різних форматах.",
 
 vectorContactText: "Надішліть мені логотип або зображення, яке потрібно перевести у вектор. Я оціню якість оригіналу, складність роботи та підготую файл у необхідному форматі.",
+        // COMMON — PACKAGING PREPRESS
+
+commonDielineCreasingCheck: "Перевірка контурів висікання та ліній бігування",
+commonBleedsSafeZonesCheck: "Перевірка вильотів і безпечних зон",
+commonStructuralDielineCheck: "Перевірка відповідності макета конструктивній розгортці",
+commonFontsSmallElementsCheck: "Перевірка шрифтів і дрібних графічних елементів",
+commonPdfxPreparationPrinterRequirements: "Підготовка PDF/X відповідно до вимог друкарні",
+
+// COMMON — PACKAGING PREPRESS RESULTS
+
+commonPrintReadyPackaging: "Макет упаковки, підготовлений до друку",
+commonCheckedDielinesCreasing: "Перевірені контури висікання та бігування",
+commonCorrectBleedsSafeZones: "Коректно налаштовані вильоти та безпечні зони",
+commonCheckedColorParameters: "Перевірені колірні параметри",
+commonReducedProductionErrorRisk: "Зменшення ризику помилок під час виробництва",
+
+// COMMON — PACKAGING TYPES
+
+commonPackagingTypes: "Для яких видів упаковки підходить",
+commonCartonBoxes: "Картонні коробки",
+commonComplexCartonPackaging: "Складна картонна упаковка",
+commonGiftPackaging: "Подарункова упаковка",
+commonFoodPackaging: "Упаковка для харчових продуктів",
+commonCosmeticPackaging: "Упаковка для косметики",
+commonHouseholdProductsPackaging: "Упаковка для побутових товарів",
+commonOtherPrintedPackaging: "Інші види друкованої упаковки за домовленістю",
+
+// PACKAGING PREPRESS — SEO
+
+packagingPrepressSeoTitle: "Підготовка упаковки до друку | Bogaturev Design",
+
+packagingPrepressSeoDescription: "Професійна додрукарська підготовка упаковки: перевірка макетів, ліній висікання та бігування, CMYK, Pantone, вильотів, оверпринту й підготовка PDF/X до друку.",
+
+// PACKAGING PREPRESS — CONTENT
+
+packagingPrepressHeroTitle: "Підготовка упаковки до друку",
+
+packagingPrepressSubtitle: "Перевірка та професійна підготовка макетів упаковки відповідно до вимог друкарні",
+
+packagingPrepressProblemText1: "Друкарня відхилила макет упаковки? Є помилки в лініях висікання, бігування, кольорах або припусках під обріз?",
+
+packagingPrepressProblemText2: "Неправильно підготовлений макет може спричинити проблеми під час друку, висікання та складання упаковки.",
+
+packagingPrepressProblemText3: "Я перевірю макет, виявлю технічні помилки та підготую файл відповідно до вимог друкарського виробництва.",
+
+packagingPrepressWorkPreflight: "Технічна перевірка макетів упаковки (Preflight)",
+
+packagingPrepressWhyMeText2: "Під час перевірки упаковки приділяю увагу конструктивній розгортці, лініям висікання та бігування, кольороподілу, оверпринту, шрифтам і технічним параметрам PDF.",
+
+packagingPrepressWhyMeText3: "Моє завдання — підготувати файл так, щоб мінімізувати ризик технічних помилок під час друку та подальшої обробки упаковки.",
+
+packagingPrepressContactText: "Надішліть мені макет упаковки, конструктивну розгортку та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1351,6 +1403,58 @@ vectorImportanceText2: "Vector files are used in print production, outdoor adver
 vectorImportanceText3: "High-quality vectorization helps preserve logo recognition and makes it easier to use the logo across different formats.",
 
 vectorContactText: "Send me the logo or image you need to convert into vector format. I will assess the quality of the original, evaluate the complexity of the work and prepare the file in the required format.",
+        // COMMON — PACKAGING PREPRESS
+
+commonDielineCreasingCheck: "Checking die-cutting and creasing lines",
+commonBleedsSafeZonesCheck: "Checking bleeds and safe zones",
+commonStructuralDielineCheck: "Checking artwork alignment with the structural dieline",
+commonFontsSmallElementsCheck: "Checking fonts and small graphic elements",
+commonPdfxPreparationPrinterRequirements: "PDF/X preparation according to printing company requirements",
+
+// COMMON — PACKAGING PREPRESS RESULTS
+
+commonPrintReadyPackaging: "Print-ready packaging artwork",
+commonCheckedDielinesCreasing: "Verified die-cutting and creasing lines",
+commonCorrectBleedsSafeZones: "Correctly configured bleeds and safe zones",
+commonCheckedColorParameters: "Verified color settings",
+commonReducedProductionErrorRisk: "Reduced risk of production errors",
+
+// COMMON — PACKAGING TYPES
+
+commonPackagingTypes: "Suitable Packaging Types",
+commonCartonBoxes: "Carton boxes",
+commonComplexCartonPackaging: "Complex carton packaging",
+commonGiftPackaging: "Gift packaging",
+commonFoodPackaging: "Food packaging",
+commonCosmeticPackaging: "Cosmetic packaging",
+commonHouseholdProductsPackaging: "Packaging for household products",
+commonOtherPrintedPackaging: "Other types of printed packaging as agreed",
+
+// PACKAGING PREPRESS — SEO
+
+packagingPrepressSeoTitle: "Packaging Prepress and Print Preparation | Bogaturev Design",
+
+packagingPrepressSeoDescription: "Professional packaging prepress: artwork checks, die-cutting and creasing lines, CMYK, Pantone, bleeds, overprint and PDF/X preparation for printing.",
+
+// PACKAGING PREPRESS — CONTENT
+
+packagingPrepressHeroTitle: "Packaging Prepress and Print Preparation",
+
+packagingPrepressSubtitle: "Professional checking and preparation of packaging artwork according to printing company requirements",
+
+packagingPrepressProblemText1: "Has your printing company rejected your packaging artwork? Are there errors in die-cutting lines, creasing lines, colors or bleeds?",
+
+packagingPrepressProblemText2: "Incorrectly prepared artwork can cause problems during printing, die-cutting and packaging assembly.",
+
+packagingPrepressProblemText3: "I will check your artwork, identify technical errors and prepare the file according to print production requirements.",
+
+packagingPrepressWorkPreflight: "Technical preflight checks of packaging artwork",
+
+packagingPrepressWhyMeText2: "When checking packaging artwork, I pay particular attention to structural dielines, die-cutting and creasing lines, color separation, overprint settings, fonts and technical PDF parameters.",
+
+packagingPrepressWhyMeText3: "My goal is to prepare the file in a way that minimizes the risk of technical errors during printing and subsequent packaging finishing operations.",
+
+packagingPrepressContactText: "Send me your packaging artwork, structural dieline and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -2161,6 +2265,58 @@ vectorImportanceText2: "Векторные файлы используют в п
 vectorImportanceText3: "Качественная векторизация помогает сохранить узнаваемость логотипа и упрощает его дальнейшее использование в различных форматах.",
 
 vectorContactText: "Пришлите мне логотип или изображение, которое необходимо перевести в вектор. Я оценю качество оригинала, сложность работы и подготовлю файл в необходимом формате.",
+        // COMMON — PACKAGING PREPRESS
+
+commonDielineCreasingCheck: "Проверка контуров высечки и линий биговки",
+commonBleedsSafeZonesCheck: "Проверка вылетов и безопасных зон",
+commonStructuralDielineCheck: "Проверка соответствия макета конструктивной развёртке",
+commonFontsSmallElementsCheck: "Проверка шрифтов и мелких графических элементов",
+commonPdfxPreparationPrinterRequirements: "Подготовка PDF/X в соответствии с требованиями типографии",
+
+// COMMON — PACKAGING PREPRESS RESULTS
+
+commonPrintReadyPackaging: "Макет упаковки, подготовленный к печати",
+commonCheckedDielinesCreasing: "Проверенные контуры высечки и биговки",
+commonCorrectBleedsSafeZones: "Корректно настроенные вылеты и безопасные зоны",
+commonCheckedColorParameters: "Проверенные цветовые параметры",
+commonReducedProductionErrorRisk: "Снижение риска ошибок во время производства",
+
+// COMMON — PACKAGING TYPES
+
+commonPackagingTypes: "Для каких видов упаковки подходит",
+commonCartonBoxes: "Картонные коробки",
+commonComplexCartonPackaging: "Сложная картонная упаковка",
+commonGiftPackaging: "Подарочная упаковка",
+commonFoodPackaging: "Упаковка для пищевых продуктов",
+commonCosmeticPackaging: "Упаковка для косметики",
+commonHouseholdProductsPackaging: "Упаковка для бытовых товаров",
+commonOtherPrintedPackaging: "Другие виды печатной упаковки по договорённости",
+
+// PACKAGING PREPRESS — SEO
+
+packagingPrepressSeoTitle: "Подготовка упаковки к печати | Bogaturev Design",
+
+packagingPrepressSeoDescription: "Профессиональная допечатная подготовка упаковки: проверка макетов, линий высечки и биговки, CMYK, Pantone, вылетов, оверпринта и подготовка PDF/X к печати.",
+
+// PACKAGING PREPRESS — CONTENT
+
+packagingPrepressHeroTitle: "Подготовка упаковки к печати",
+
+packagingPrepressSubtitle: "Проверка и профессиональная подготовка макетов упаковки в соответствии с требованиями типографии",
+
+packagingPrepressProblemText1: "Типография отклонила макет упаковки? Есть ошибки в линиях высечки, биговки, цветах или припусках под обрез?",
+
+packagingPrepressProblemText2: "Неправильно подготовленный макет может вызвать проблемы во время печати, высечки и сборки упаковки.",
+
+packagingPrepressProblemText3: "Я проверю макет, выявлю технические ошибки и подготовлю файл в соответствии с требованиями печатного производства.",
+
+packagingPrepressWorkPreflight: "Техническая проверка макетов упаковки (Preflight)",
+
+packagingPrepressWhyMeText2: "При проверке упаковки уделяю внимание конструктивной развёртке, линиям высечки и биговки, цветоделению, оверпринту, шрифтам и техническим параметрам PDF.",
+
+packagingPrepressWhyMeText3: "Моя задача — подготовить файл так, чтобы минимизировать риск технических ошибок во время печати и последующей обработки упаковки.",
+
+packagingPrepressContactText: "Пришлите мне макет упаковки, конструктивную развёртку и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
