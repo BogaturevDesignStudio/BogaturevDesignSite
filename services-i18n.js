@@ -936,6 +936,51 @@ guidelinesWhyMeText2: "Правила використання логотипа,
 guidelinesDeliverablePdf: "Брендбук у форматі PDF",
 
 guidelinesContactText: "Розкажіть про вашу компанію та наявний фірмовий стиль. Надішліть логотип, графічні матеріали й побажання щодо структури документа. Я допоможу створити брендбук, який систематизує правила використання візуальної айдентики.",
+        // COMMON — CORPORATE STATIONERY
+
+commonLetterheadDesign: "Розробка фірмових бланків",
+commonCorporateEnvelopeDesign: "Дизайн корпоративних конвертів",
+commonBrandedFolderDesign: "Оформлення фірмових папок",
+commonCertificateBusinessMaterialsDesign: "Дизайн сертифікатів і ділових матеріалів",
+commonCommercialProposalDesign: "Оформлення комерційних пропозицій",
+commonCorporateDocumentTemplateCreation: "Створення шаблонів корпоративних документів",
+commonContractInvoiceDesign: "Оформлення договорів і рахунків",
+commonLogoBrandColorsTypographyUsage: "Використання логотипа, фірмових кольорів і типографіки",
+commonPrintDigitalArtworkPreparation: "Підготовка макетів до друку та цифрового використання",
+commonPreparedPrintFiles: "Підготовлені файли для друку",
+commonEditableDocumentTemplatesByAgreement: "Редаговані шаблони документів за домовленістю",
+commonArtworkSourceFilesByAgreement: "Вихідні файли розроблених макетів відповідно до домовленості",
+commonLegalConsultingCompanies: "Юридичні та консалтингові компанії",
+commonFinancialOrganizations: "Фінансові організації",
+commonEntrepreneursPersonalBrands: "Підприємці та особисті бренди",
+commonPdfPrintFiles: "PDF-файли для друку",
+commonPdfReviewApprovalFiles: "PDF-файли для перегляду та погодження",
+commonCmykSpotColorPrintParameters: "Колірні параметри CMYK і додаткових фарб відповідно до вимог друку",
+commonPrintBleedsSafeZones: "Вильоти та безпечні зони для друкованих матеріалів",
+commonApprovedBrandColorsFonts: "Узгоджені параметри фірмових кольорів і шрифтів",
+
+// CORPORATE STATIONERY
+
+stationerySeoTitle: "Дизайн фірмової ділової поліграфії | Bogaturev Design",
+
+stationerySeoDescription: "Дизайн фірмової ділової поліграфії: візитки, бланки, конверти, папки, комерційні пропозиції, сертифікати та корпоративні матеріали в єдиному стилі.",
+
+stationerySubtitle: "Розробка ділових і друкованих матеріалів у єдиному фірмовому стилі компанії",
+
+stationeryProblemText1: "Візитки, документи, папки та інші матеріали компанії мають виглядати як єдина візуальна система. Різне оформлення знижує впізнаваність бренду та може створювати непрофесійне враження.",
+
+stationeryProblemText2: "Я розроблю комплект фірмових ділових матеріалів, який підкреслить індивідуальність компанії та забезпечить послідовне використання фірмового стилю в комунікації з клієнтами.",
+
+stationeryResultVisualStyle: "Єдиний візуальний стиль ділової поліграфії",
+stationeryResultProfessionalMaterials: "Професійне оформлення корпоративних матеріалів",
+stationeryResultConsistentSet: "Узгоджений комплект фірмових носіїв",
+stationeryResultExpansion: "Можливість подальшого розширення комплекту",
+
+stationeryWhyMeText1: "Мій досвід у графічному дизайні та додрукарській підготовці допомагає створювати не лише візуально узгоджені фірмові матеріали, а й технічно підготовлені макети для виробництва.",
+
+stationeryWhyMeText2: "Під час розробки враховую фірмові кольори, типографіку, особливості друку та технічні вимоги до кожного носія.",
+
+stationeryContactText: "Розкажіть, які фірмові матеріали потрібні вашій компанії. Я допоможу розробити комплект ділової поліграфії в єдиному корпоративному стилі та підготувати макети до використання.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2141,6 +2186,51 @@ guidelinesWhyMeText2: "I present logo, color, font and graphic element usage gui
 guidelinesDeliverablePdf: "Brand book in PDF format",
 
 guidelinesContactText: "Tell me about your company and existing brand identity. Send me your logo, graphic materials and preferences regarding the document structure. I will help create a brand book that establishes clear guidelines for using your visual identity.",
+        // COMMON — CORPORATE STATIONERY
+
+commonLetterheadDesign: "Branded letterhead design",
+commonCorporateEnvelopeDesign: "Corporate envelope design",
+commonBrandedFolderDesign: "Branded folder design",
+commonCertificateBusinessMaterialsDesign: "Certificate and business material design",
+commonCommercialProposalDesign: "Business proposal design",
+commonCorporateDocumentTemplateCreation: "Creation of corporate document templates",
+commonContractInvoiceDesign: "Contract and invoice design",
+commonLogoBrandColorsTypographyUsage: "Use of logos, brand colors and typography",
+commonPrintDigitalArtworkPreparation: "Artwork preparation for print and digital use",
+commonPreparedPrintFiles: "Print-ready files",
+commonEditableDocumentTemplatesByAgreement: "Editable document templates as agreed",
+commonArtworkSourceFilesByAgreement: "Source files of the developed artwork as agreed",
+commonLegalConsultingCompanies: "Legal and consulting firms",
+commonFinancialOrganizations: "Financial organizations",
+commonEntrepreneursPersonalBrands: "Entrepreneurs and personal brands",
+commonPdfPrintFiles: "PDF files for printing",
+commonPdfReviewApprovalFiles: "PDF files for review and approval",
+commonCmykSpotColorPrintParameters: "CMYK and spot color settings according to printing requirements",
+commonPrintBleedsSafeZones: "Bleeds and safe zones for printed materials",
+commonApprovedBrandColorsFonts: "Approved brand color and font specifications",
+
+// CORPORATE STATIONERY
+
+stationerySeoTitle: "Corporate Stationery Design | Bogaturev Design",
+
+stationerySeoDescription: "Corporate stationery design: business cards, letterheads, envelopes, folders, business proposals, certificates and corporate materials with a consistent visual identity.",
+
+stationerySubtitle: "Design of business and printed materials with a consistent corporate visual identity",
+
+stationeryProblemText1: "Business cards, documents, folders and other company materials should form a unified visual system. Inconsistent design reduces brand recognition and can create an unprofessional impression.",
+
+stationeryProblemText2: "I will develop a set of branded business materials that highlights your company's individuality and ensures consistent use of its visual identity when communicating with clients.",
+
+stationeryResultVisualStyle: "A consistent visual style across corporate stationery",
+stationeryResultProfessionalMaterials: "Professional design of corporate materials",
+stationeryResultConsistentSet: "A coordinated set of branded materials",
+stationeryResultExpansion: "The ability to expand the stationery set in the future",
+
+stationeryWhyMeText1: "My experience in graphic design and prepress helps me create not only visually consistent branded materials but also technically prepared artwork for production.",
+
+stationeryWhyMeText2: "During the design process, I consider brand colors, typography, printing characteristics and the technical requirements of each medium.",
+
+stationeryContactText: "Tell me which branded materials your company needs. I will help develop a coordinated corporate stationery set and prepare the artwork for use.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -3346,6 +3436,51 @@ guidelinesWhyMeText2: "Правила использования логотип�
 guidelinesDeliverablePdf: "Брендбук в формате PDF",
 
 guidelinesContactText: "Расскажите о вашей компании и существующем фирменном стиле. Пришлите логотип, графические материалы и пожелания относительно структуры документа. Я помогу создать брендбук, который систематизирует правила использования визуальной айдентики.",
+        // COMMON — CORPORATE STATIONERY
+
+commonLetterheadDesign: "Разработка фирменных бланков",
+commonCorporateEnvelopeDesign: "Дизайн корпоративных конвертов",
+commonBrandedFolderDesign: "Оформление фирменных папок",
+commonCertificateBusinessMaterialsDesign: "Дизайн сертификатов и деловых материалов",
+commonCommercialProposalDesign: "Оформление коммерческих предложений",
+commonCorporateDocumentTemplateCreation: "Создание шаблонов корпоративных документов",
+commonContractInvoiceDesign: "Оформление договоров и счетов",
+commonLogoBrandColorsTypographyUsage: "Использование логотипа, фирменных цветов и типографики",
+commonPrintDigitalArtworkPreparation: "Подготовка макетов к печати и цифровому использованию",
+commonPreparedPrintFiles: "Подготовленные файлы для печати",
+commonEditableDocumentTemplatesByAgreement: "Редактируемые шаблоны документов по договорённости",
+commonArtworkSourceFilesByAgreement: "Исходные файлы разработанных макетов в соответствии с договорённостью",
+commonLegalConsultingCompanies: "Юридические и консалтинговые компании",
+commonFinancialOrganizations: "Финансовые организации",
+commonEntrepreneursPersonalBrands: "Предприниматели и личные бренды",
+commonPdfPrintFiles: "PDF-файлы для печати",
+commonPdfReviewApprovalFiles: "PDF-файлы для просмотра и согласования",
+commonCmykSpotColorPrintParameters: "Цветовые параметры CMYK и дополнительных красок в соответствии с требованиями печати",
+commonPrintBleedsSafeZones: "Вылеты и безопасные зоны для печатных материалов",
+commonApprovedBrandColorsFonts: "Согласованные параметры фирменных цветов и шрифтов",
+
+// CORPORATE STATIONERY
+
+stationerySeoTitle: "Дизайн фирменной деловой полиграфии | Bogaturev Design",
+
+stationerySeoDescription: "Дизайн фирменной деловой полиграфии: визитки, бланки, конверты, папки, коммерческие предложения, сертификаты и корпоративные материалы в едином стиле.",
+
+stationerySubtitle: "Разработка деловых и печатных материалов в едином фирменном стиле компании",
+
+stationeryProblemText1: "Визитки, документы, папки и другие материалы компании должны выглядеть как единая визуальная система. Разное оформление снижает узнаваемость бренда и может создавать непрофессиональное впечатление.",
+
+stationeryProblemText2: "Я разработаю комплект фирменных деловых материалов, который подчеркнёт индивидуальность компании и обеспечит последовательное использование фирменного стиля в коммуникации с клиентами.",
+
+stationeryResultVisualStyle: "Единый визуальный стиль деловой полиграфии",
+stationeryResultProfessionalMaterials: "Профессиональное оформление корпоративных материалов",
+stationeryResultConsistentSet: "Согласованный комплект фирменных носителей",
+stationeryResultExpansion: "Возможность дальнейшего расширения комплекта",
+
+stationeryWhyMeText1: "Мой опыт в графическом дизайне и допечатной подготовке помогает создавать не только визуально согласованные фирменные материалы, но и технически подготовленные макеты для производства.",
+
+stationeryWhyMeText2: "При разработке учитываю фирменные цвета, типографику, особенности печати и технические требования к каждому носителю.",
+
+stationeryContactText: "Расскажите, какие фирменные материалы нужны вашей компании. Я помогу разработать комплект деловой полиграфии в едином корпоративном стиле и подготовить макеты к использованию.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
