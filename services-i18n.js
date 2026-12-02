@@ -1749,6 +1749,76 @@ cartonResultBoxPanels: "Графічне оформлення всіх необ�
 cartonWhyMeText1: "Я спеціалізуюся на графічному дизайні та додрукарській підготовці. Під час розробки картонного пакування враховую не лише його зовнішній вигляд, а й реальні вимоги друкарського виробництва.",
 
 cartonContactText: "Розкажіть про ваш товар, розміри та конструкцію пакування. Якщо у вас уже є розгортка коробки або технічні вимоги друкарні, надішліть їх разом із завданням. Я допоможу розробити дизайн картонного пакування та підготувати макет до друку.",
+        // COMMON — PREMIUM PACKAGING DESIGN
+
+commonPackagingMaterialsFinishingRequirements: "Під час розробки враховую особливості матеріалів, декоративного оздоблення та вимоги друкарського виробництва.",
+
+commonPackagingGiftPresentationBoxesDesign: "Створення дизайну подарункових і презентаційних коробок",
+commonPackagingCosmeticsPerfumeDesign: "Розробка оформлення пакування для косметики та парфумерії",
+commonPackagingBrandColorsTypography: "Добір кольорової палітри й типографіки відповідно до характеру бренду",
+commonPackagingFoilEmbossingPreparation: "Підготовка макетів для тиснення фольгою та конгревного тиснення за потреби",
+commonPackagingSpotVarnishPreparation: "Підготовка елементів для вибіркового лакування та інших видів оздоблення",
+commonPackagingCmykPantoneWork: "Робота з CMYK і додатковими фарбами Pantone",
+commonPackagingPrintFinishingFiles: "Підготовка фінальних файлів до друку та післядрукарської обробки",
+
+commonPackagingBrandPositioningDesign: "Візуальне оформлення відповідно до позиціювання бренду",
+commonPackagingColorsFontsGraphicsCombination: "Продумане поєднання кольорів, шрифтів і графічних елементів",
+commonPackagingShapeStructureAdaptedDesign: "Дизайн, адаптований до форми та конструкції пакування",
+commonPackagingFinishingReadyArtwork: "Підготовлені макети для обраних технологій оздоблення",
+commonPackagingEditableSourceFiles: "Редаговані вихідні файли для подальшого використання — за домовленістю",
+commonPackagingProductRangeAdaptation: "Можливість адаптації дизайну до інших товарів лінійки",
+
+commonPackagingPremiumCosmeticsBrands: "Преміальні бренди косметики",
+commonPackagingPerfumeManufacturers: "Виробники парфумерії",
+commonPackagingJewelryBrands: "Ювелірні бренди",
+commonPackagingPremiumConfectioneryBrands: "Бренди преміальних кондитерських виробів",
+commonPackagingLuxuryAccessoriesManufacturers: "Виробники дорогих аксесуарів",
+commonPackagingNaturalCosmeticsBrands: "Бренди натуральної косметики та засобів догляду",
+commonPackagingBoutiquesSpecialtyStores: "Бутики та спеціалізовані магазини",
+commonPackagingLimitedCollectionCompanies: "Компанії, які випускають лімітовані колекції",
+commonPackagingPremiumSegmentBusinesses: "Бізнес, що планує вихід у преміальний сегмент",
+
+commonPackagingWhyMeFinishing: "Враховую особливості кольоровідтворення, використання додаткових фарб Pantone, вильоти, безпечні зони, конструктивні розгортки та технічні вимоги до декоративного оздоблення.",
+
+commonPackagingWhyMeProduction: "Це допомагає створювати дизайн, який можна коректно підготувати до реалізації в друкарському виробництві.",
+
+commonPackagingOptionalCutFoldLines: "Технічні контури висікання та лінії згину — за потреби",
+commonPackagingSeparateFinishingElements: "Окремі елементи для тиснення, лакування та інших видів оздоблення",
+commonPackagingPrinterRequirementsColors: "Підготовка кольорів у CMYK та Pantone відповідно до вимог друкарні",
+
+commonPackagingFinishingPackageAgreement: "Формати файлів, технології оздоблення, технічні параметри та склад готового комплекту узгоджуються перед початком роботи з урахуванням вимог виробництва.",
+
+commonPackagingContactBrief: "Розкажіть про ваш товар, бренд і бажаний стиль пакування. Якщо у вас є фірмовий стиль, приклади оформлення, розгортка або технічні вимоги друкарні, надішліть їх разом із завданням.",
+
+
+// PREMIUM PACKAGING DESIGN — SEO
+
+premiumSeoTitle: "Дизайн преміального пакування на замовлення | Bogaturev Design",
+
+premiumSeoDescription: "Дизайн преміального пакування для косметики, парфумерії, подарунків і брендів. Розробка коробок, підготовка макетів до друку, тиснення фольгою та лакування.",
+
+
+// PREMIUM PACKAGING DESIGN — CONTENT
+
+premiumHeroTitle: "Дизайн преміального пакування",
+
+premiumSubtitle: "Виразний дизайн пакування для косметики, парфумерії, подарункової продукції та преміальних брендів",
+
+premiumProblemText1: "Ваш товар належить до преміального сегмента, але наявне пакування не передає його цінності, індивідуальності та високого рівня якості?",
+
+premiumProblemText2: "Я розроблю дизайн преміального пакування, який підкреслить характер бренду, створить виразний візуальний образ і допоможе вирізнити продукцію серед конкурентів.",
+
+premiumWorkConcept: "Розробка візуальної концепції преміального пакування",
+
+premiumWorkElegantGraphics: "Створення мінімалістичного та елегантного графічного оформлення",
+
+premiumWorkProductSeries: "Розробка дизайну для серій преміальної продукції",
+
+premiumResultCustomDesign: "Індивідуальний дизайн преміального пакування",
+
+premiumWhyMeText1: "Преміальне пакування потребує уваги не лише до візуального оформлення, а й до якості його відтворення під час виробництва. Я поєдную графічний дизайн із професійними знаннями додрукарської підготовки.",
+
+premiumContactText: "Я допоможу розробити виразний дизайн преміального пакування з урахуванням його подальшого виробництва.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3767,6 +3837,76 @@ cartonResultBoxPanels: "Graphic design for all required box panels",
 cartonWhyMeText1: "I specialize in graphic design and prepress. When developing carton packaging, I consider not only its visual appearance but also the practical requirements of print production.",
 
 cartonContactText: "Tell me about your product, packaging dimensions, and construction. If you already have a box dieline or technical requirements from your printer, please send them along with your project brief. I will help you develop your carton packaging design and prepare the artwork for printing.",
+        // COMMON — PREMIUM PACKAGING DESIGN
+
+commonPackagingMaterialsFinishingRequirements: "During the design process, I consider material characteristics, decorative finishes, and print production requirements.",
+
+commonPackagingGiftPresentationBoxesDesign: "Design of gift and presentation boxes",
+commonPackagingCosmeticsPerfumeDesign: "Packaging design for cosmetics and perfumes",
+commonPackagingBrandColorsTypography: "Selection of color palettes and typography that reflect the brand's character",
+commonPackagingFoilEmbossingPreparation: "Artwork preparation for foil stamping and embossing as required",
+commonPackagingSpotVarnishPreparation: "Preparation of elements for spot varnishing and other finishing techniques",
+commonPackagingCmykPantoneWork: "Working with CMYK and additional Pantone spot colors",
+commonPackagingPrintFinishingFiles: "Preparation of final files for printing and post-press finishing",
+
+commonPackagingBrandPositioningDesign: "Visual design aligned with brand positioning",
+commonPackagingColorsFontsGraphicsCombination: "A carefully considered combination of colors, fonts, and graphic elements",
+commonPackagingShapeStructureAdaptedDesign: "Design adapted to the shape and structure of the packaging",
+commonPackagingFinishingReadyArtwork: "Artwork prepared for the selected finishing techniques",
+commonPackagingEditableSourceFiles: "Editable source files for further use — by agreement",
+commonPackagingProductRangeAdaptation: "Option to adapt the design to other products within the range",
+
+commonPackagingPremiumCosmeticsBrands: "Premium cosmetics brands",
+commonPackagingPerfumeManufacturers: "Perfume manufacturers",
+commonPackagingJewelryBrands: "Jewelry brands",
+commonPackagingPremiumConfectioneryBrands: "Premium confectionery brands",
+commonPackagingLuxuryAccessoriesManufacturers: "Luxury accessories manufacturers",
+commonPackagingNaturalCosmeticsBrands: "Natural cosmetics and personal care brands",
+commonPackagingBoutiquesSpecialtyStores: "Boutiques and specialty stores",
+commonPackagingLimitedCollectionCompanies: "Companies releasing limited-edition collections",
+commonPackagingPremiumSegmentBusinesses: "Businesses planning to enter the premium market segment",
+
+commonPackagingWhyMeFinishing: "I consider color reproduction, the use of additional Pantone spot colors, bleeds, safe zones, structural dielines, and the technical requirements of decorative finishing.",
+
+commonPackagingWhyMeProduction: "This approach helps create designs that can be properly prepared for print production.",
+
+commonPackagingOptionalCutFoldLines: "Technical die-cutting contours and fold lines — if required",
+commonPackagingSeparateFinishingElements: "Separate artwork elements for stamping, varnishing, and other finishing techniques",
+commonPackagingPrinterRequirementsColors: "CMYK and Pantone color preparation according to the printer's requirements",
+
+commonPackagingFinishingPackageAgreement: "File formats, finishing techniques, technical specifications, and the contents of the final package are agreed upon before work begins, taking production requirements into account.",
+
+commonPackagingContactBrief: "Tell me about your product, brand, and preferred packaging style. If you have existing brand guidelines, design references, a dieline, or technical requirements from your printer, please send them along with your project brief.",
+
+
+// PREMIUM PACKAGING DESIGN — SEO
+
+premiumSeoTitle: "Custom Premium Packaging Design | Bogaturev Design",
+
+premiumSeoDescription: "Premium packaging design for cosmetics, perfumes, gifts, and brands. Box design, print-ready artwork preparation, foil stamping, and varnishing.",
+
+
+// PREMIUM PACKAGING DESIGN — CONTENT
+
+premiumHeroTitle: "Premium Packaging Design",
+
+premiumSubtitle: "Distinctive packaging design for cosmetics, perfumes, gift products, and premium brands",
+
+premiumProblemText1: "Does your product belong to the premium market segment, but its existing packaging fails to communicate its value, individuality, and high quality?",
+
+premiumProblemText2: "I will develop a premium packaging design that reflects your brand's character, creates a distinctive visual identity, and helps your products stand out from competitors.",
+
+premiumWorkConcept: "Development of a visual concept for premium packaging",
+
+premiumWorkElegantGraphics: "Creation of minimalist and elegant graphic designs",
+
+premiumWorkProductSeries: "Design development for premium product ranges",
+
+premiumResultCustomDesign: "Custom premium packaging design",
+
+premiumWhyMeText1: "Premium packaging requires attention not only to visual design but also to the quality of its reproduction during production. I combine graphic design with professional prepress expertise.",
+
+premiumContactText: "I will help you develop a distinctive premium packaging design with its subsequent production requirements in mind.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5784,6 +5924,76 @@ cartonResultBoxPanels: "Графическое оформление всех н�
 cartonWhyMeText1: "Я специализируюсь на графическом дизайне и допечатной подготовке. При разработке картонной упаковки учитываю не только её внешний вид, но и реальные требования печатного производства.",
 
 cartonContactText: "Расскажите о вашем товаре, размерах и конструкции упаковки. Если у вас уже есть развёртка коробки или технические требования типографии, отправьте их вместе с заданием. Я помогу разработать дизайн картонной упаковки и подготовить макет к печати.",
+        // COMMON — PREMIUM PACKAGING DESIGN
+
+commonPackagingMaterialsFinishingRequirements: "При разработке учитываю особенности материалов, декоративной отделки и требования печатного производства.",
+
+commonPackagingGiftPresentationBoxesDesign: "Создание дизайна подарочных и презентационных коробок",
+commonPackagingCosmeticsPerfumeDesign: "Разработка оформления упаковки для косметики и парфюмерии",
+commonPackagingBrandColorsTypography: "Подбор цветовой палитры и типографики в соответствии с характером бренда",
+commonPackagingFoilEmbossingPreparation: "Подготовка макетов для тиснения фольгой и конгревного тиснения при необходимости",
+commonPackagingSpotVarnishPreparation: "Подготовка элементов для выборочного лакирования и других видов отделки",
+commonPackagingCmykPantoneWork: "Работа с CMYK и дополнительными красками Pantone",
+commonPackagingPrintFinishingFiles: "Подготовка финальных файлов к печати и послепечатной обработке",
+
+commonPackagingBrandPositioningDesign: "Визуальное оформление в соответствии с позиционированием бренда",
+commonPackagingColorsFontsGraphicsCombination: "Продуманное сочетание цветов, шрифтов и графических элементов",
+commonPackagingShapeStructureAdaptedDesign: "Дизайн, адаптированный к форме и конструкции упаковки",
+commonPackagingFinishingReadyArtwork: "Подготовленные макеты для выбранных технологий отделки",
+commonPackagingEditableSourceFiles: "Редактируемые исходные файлы для дальнейшего использования — по договорённости",
+commonPackagingProductRangeAdaptation: "Возможность адаптации дизайна к другим товарам линейки",
+
+commonPackagingPremiumCosmeticsBrands: "Премиальные бренды косметики",
+commonPackagingPerfumeManufacturers: "Производители парфюмерии",
+commonPackagingJewelryBrands: "Ювелирные бренды",
+commonPackagingPremiumConfectioneryBrands: "Бренды премиальных кондитерских изделий",
+commonPackagingLuxuryAccessoriesManufacturers: "Производители дорогих аксессуаров",
+commonPackagingNaturalCosmeticsBrands: "Бренды натуральной косметики и средств ухода",
+commonPackagingBoutiquesSpecialtyStores: "Бутики и специализированные магазины",
+commonPackagingLimitedCollectionCompanies: "Компании, выпускающие лимитированные коллекции",
+commonPackagingPremiumSegmentBusinesses: "Бизнес, планирующий выход в премиальный сегмент",
+
+commonPackagingWhyMeFinishing: "Учитываю особенности цветовоспроизведения, использование дополнительных красок Pantone, вылеты, безопасные зоны, конструктивные развёртки и технические требования к декоративной отделке.",
+
+commonPackagingWhyMeProduction: "Это помогает создавать дизайн, который можно корректно подготовить к реализации в печатном производстве.",
+
+commonPackagingOptionalCutFoldLines: "Технические контуры высечки и линии сгиба — при необходимости",
+commonPackagingSeparateFinishingElements: "Отдельные элементы для тиснения, лакирования и других видов отделки",
+commonPackagingPrinterRequirementsColors: "Подготовка цветов в CMYK и Pantone в соответствии с требованиями типографии",
+
+commonPackagingFinishingPackageAgreement: "Форматы файлов, технологии отделки, технические параметры и состав готового комплекта согласовываются перед началом работы с учётом требований производства.",
+
+commonPackagingContactBrief: "Расскажите о вашем товаре, бренде и желаемом стиле упаковки. Если у вас есть фирменный стиль, примеры оформления, развёртка или технические требования типографии, отправьте их вместе с заданием.",
+
+
+// PREMIUM PACKAGING DESIGN — SEO
+
+premiumSeoTitle: "Дизайн премиальной упаковки на заказ | Bogaturev Design",
+
+premiumSeoDescription: "Дизайн премиальной упаковки для косметики, парфюмерии, подарков и брендов. Разработка коробок, подготовка макетов к печати, тиснение фольгой и лакирование.",
+
+
+// PREMIUM PACKAGING DESIGN — CONTENT
+
+premiumHeroTitle: "Дизайн премиальной упаковки",
+
+premiumSubtitle: "Выразительный дизайн упаковки для косметики, парфюмерии, подарочной продукции и премиальных брендов",
+
+premiumProblemText1: "Ваш товар относится к премиальному сегменту, но существующая упаковка не передаёт его ценность, индивидуальность и высокий уровень качества?",
+
+premiumProblemText2: "Я разработаю дизайн премиальной упаковки, который подчеркнёт характер бренда, создаст выразительный визуальный образ и поможет выделить продукцию среди конкурентов.",
+
+premiumWorkConcept: "Разработка визуальной концепции премиальной упаковки",
+
+premiumWorkElegantGraphics: "Создание минималистичного и элегантного графического оформления",
+
+premiumWorkProductSeries: "Разработка дизайна для серий премиальной продукции",
+
+premiumResultCustomDesign: "Индивидуальный дизайн премиальной упаковки",
+
+premiumWhyMeText1: "Премиальная упаковка требует внимания не только к визуальному оформлению, но и к качеству его воспроизведения во время производства. Я совмещаю графический дизайн с профессиональными знаниями допечатной подготовки.",
+
+premiumContactText: "Я помогу разработать выразительный дизайн премиальной упаковки с учётом её дальнейшего производства.",
         
         // GRAPHIC DESIGN — SEO
 
