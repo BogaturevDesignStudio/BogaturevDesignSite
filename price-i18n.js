@@ -116,11 +116,235 @@ const priceTranslations = {
 
   },
 
-  en: {
+   en: {
+
+    // SEO
+
+    priceSeoTitle: "Graphic Design and Prepress Pricing | Bogaturev Design",
+
+    priceSeoDescription: "Pricing for graphic design, prepress, branding, packaging design and marketplace product design. Explore service rates at Bogaturev Design.",
+
+
+    // NAVIGATION
+
+    priceNavigation: "NAVIGATION",
+    priceNavHome: "Home",
+    priceNavPortfolio: "Portfolio",
+    priceNavSkills: "Skills",
+    priceNavPrice: "Pricing",
+    priceNavContacts: "Contact",
+
+    priceNavGraphic: "Graphic Design",
+    priceNavPrepress: "Prepress",
+    priceNavBranding: "Branding",
+    priceNavMarketplace: "Marketplace Design",
+    priceNavPackaging: "Packaging Design",
+    priceNavDiscuss: "DISCUSS YOUR PROJECT",
+
+
+    // HEADER
+
+    priceLabel: "SERVICES / 2026",
+    priceHeading: "PRICING",
+
+    priceIntro: "Pricing depends on the requirements, scope and complexity of the project. Below are estimated prices for the main services.",
+
+
+    // MAIN SERVICES
+
+    priceMainServices: "Main Services",
+
+    priceGraphicTitle: "Graphic Design",
+    priceGraphicDescription: "Advertising materials, banners, catalogs, presentations, print materials and other graphic design solutions.",
+    priceGraphicValue: "from 1,000 UAH",
+
+    pricePrepressTitle: "Prepress",
+    pricePrepressDescription: "File checking and preparation for offset, digital and other printing methods according to technical requirements.",
+    pricePrepressValue: "from 500 UAH",
+
+    pricePackagingTitle: "Packaging Design",
+    pricePackagingDescription: "Design of packaging, labels, boxes and other product packaging elements.",
+    pricePackagingValue: "from 3,000 UAH",
+
+    priceBrandingTitle: "Branding",
+    priceBrandingDescription: "Logo design, brand identity, color palette, typography and visual brand systems.",
+    priceBrandingValue: "from 5,000 UAH",
+
+    priceMarketplaceTitle: "Marketplace Design",
+    priceMarketplaceDescription: "Infographics, product listings, advertising images and visual content for online marketplaces.",
+    priceMarketplaceValue: "from 700 UAH",
+
+    priceWebTitle: "Website Development",
+    priceWebDescription: "Modern responsive websites with custom designs, animations and essential functionality.",
+    priceWebValue: "from 8,000 UAH",
+
+
+    // ADDITIONAL SERVICES
+
+    priceAdditionalTitle: "Additional Services",
+
+    priceVectorization: "Image Vectorization",
+    priceVectorizationValue: "from 500 UAH",
+
+    priceLogoRestoration: "Logo Restoration and Refinement",
+    priceLogoRestorationValue: "from 500 UAH",
+
+    pricePdfPreparation: "PDF / PDF/X File Preparation",
+    pricePdfPreparationValue: "from 500 UAH",
+
+    priceCmykConversion: "RGB to CMYK Conversion",
+    priceCmykConversionValue: "from 300 UAH",
+
+    priceSpecialPrinting: "Artwork Preparation for Specialized Printing Methods",
+    priceSpecialPrintingValue: "Custom Quote",
+
+
+    // WORK PROCESS
+
+    priceProcessTitle: "How It Works",
+
+    priceProcessTaskTitle: "Project Brief",
+    priceProcessTaskDescription: "We discuss the task, format, deadlines and project requirements.",
+
+    priceProcessDevelopmentTitle: "Development",
+    priceProcessDevelopmentDescription: "I create the design and coordinate key decisions with the client.",
+
+    priceProcessResultTitle: "Final Delivery",
+    priceProcessResultDescription: "I deliver final files prepared according to the project requirements.",
+
+
+    // PRICING POLICY
+
+    priceNoteTitle: "How Is Pricing Determined?",
+
+    priceNoteDescription: "Every project differs in scope, complexity and technical requirements. Therefore, the listed prices are estimates. After discussing your requirements, I determine the exact cost before starting the project.",
+
+
+    // CONTACT SECTION
+
+    priceContactLabel: "HAVE A PROJECT?",
+    priceContactHeadingFirst: "Let's",
+    priceContactHeadingSecond: "talk.",
+
+    priceContactDescription: "Tell me about your project. I will assess the scope of work, suggest a solution and provide an exact quote.",
+
+    priceContactButton: "DISCUSS YOUR PROJECT"
 
   },
 
-  ru: {
+    ru: {
+
+    // SEO
+
+    priceSeoTitle: "Цены на дизайн и допечатную подготовку | Bogaturev Design",
+
+    priceSeoDescription: "Цены на графический дизайн, допечатную подготовку, брендинг, дизайн упаковки и оформление товаров для маркетплейсов. Стоимость услуг Bogaturev Design.",
+
+
+    // НАВИГАЦИЯ
+
+    priceNavigation: "НАВИГАЦИЯ",
+    priceNavHome: "Главная",
+    priceNavPortfolio: "Портфолио",
+    priceNavSkills: "Навыки",
+    priceNavPrice: "Прайс",
+    priceNavContacts: "Контакты",
+
+    priceNavGraphic: "Графический дизайн",
+    priceNavPrepress: "Допечатная подготовка",
+    priceNavBranding: "Брендинг",
+    priceNavMarketplace: "Маркетплейсы",
+    priceNavPackaging: "Дизайн упаковки",
+    priceNavDiscuss: "ОБСУДИТЬ ПРОЕКТ",
+
+
+    // ШАПКА
+
+    priceLabel: "УСЛУГИ / 2026",
+    priceHeading: "ПРАЙС",
+
+    priceIntro: "Стоимость зависит от задачи, объёма работы и сложности проекта. Ниже приведены ориентировочные цены на основные услуги.",
+
+
+    // ОСНОВНЫЕ УСЛУГИ
+
+    priceMainServices: "Основные услуги",
+
+    priceGraphicTitle: "Графический дизайн",
+    priceGraphicDescription: "Рекламные материалы, баннеры, каталоги, презентации, полиграфия и другие графические решения.",
+    priceGraphicValue: "от 1 000 грн",
+
+    pricePrepressTitle: "Допечатная подготовка",
+    pricePrepressDescription: "Проверка и подготовка файлов к офсетной, цифровой и другим видам печати с учётом технических требований.",
+    pricePrepressValue: "от 500 грн",
+
+    pricePackagingTitle: "Дизайн упаковки",
+    pricePackagingDescription: "Разработка дизайна упаковки, этикеток, коробок и других элементов оформления продукции.",
+    pricePackagingValue: "от 3 000 грн",
+
+    priceBrandingTitle: "Брендинг",
+    priceBrandingDescription: "Логотип, фирменный стиль, цветовая палитра, типографика и визуальная система бренда.",
+    priceBrandingValue: "от 5 000 грн",
+
+    priceMarketplaceTitle: "Маркетплейсы",
+    priceMarketplaceDescription: "Инфографика, карточки товаров, рекламные изображения и визуальное оформление товаров.",
+    priceMarketplaceValue: "от 700 грн",
+
+    priceWebTitle: "Создание сайтов",
+    priceWebDescription: "Современные адаптивные сайты с уникальным дизайном, анимациями и необходимым функционалом.",
+    priceWebValue: "от 8 000 грн",
+
+
+    // ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ
+
+    priceAdditionalTitle: "Дополнительные работы",
+
+    priceVectorization: "Векторизация изображений",
+    priceVectorizationValue: "от 500 грн",
+
+    priceLogoRestoration: "Восстановление и доработка логотипа",
+    priceLogoRestorationValue: "от 500 грн",
+
+    pricePdfPreparation: "Подготовка файлов PDF / PDF/X",
+    pricePdfPreparationValue: "от 500 грн",
+
+    priceCmykConversion: "Конвертация RGB → CMYK",
+    priceCmykConversionValue: "от 300 грн",
+
+    priceSpecialPrinting: "Подготовка макета к нестандартным видам печати",
+    priceSpecialPrintingValue: "рассчитывается индивидуально",
+
+
+    // ЭТАПЫ РАБОТЫ
+
+    priceProcessTitle: "Как проходит работа",
+
+    priceProcessTaskTitle: "Задача",
+    priceProcessTaskDescription: "Обсуждаем задачу, формат, сроки и требования к проекту.",
+
+    priceProcessDevelopmentTitle: "Разработка",
+    priceProcessDevelopmentDescription: "Создаю дизайн и согласовываю основные решения с заказчиком.",
+
+    priceProcessResultTitle: "Результат",
+    priceProcessResultDescription: "Передаю готовые файлы, подготовленные в соответствии с требованиями проекта.",
+
+
+    // ФОРМИРОВАНИЕ СТОИМОСТИ
+
+    priceNoteTitle: "Как формируется стоимость?",
+
+    priceNoteDescription: "Каждый проект отличается объёмом, сложностью и техническими требованиями. Поэтому указанные цены являются ориентировочными. После обсуждения задачи я определяю точную стоимость работы до начала реализации проекта.",
+
+
+    // КОНТАКТНЫЙ БЛОК
+
+    priceContactLabel: "ЕСТЬ ПРОЕКТ?",
+    priceContactHeadingFirst: "Давайте",
+    priceContactHeadingSecond: "обсудим.",
+
+    priceContactDescription: "Расскажите о задаче — я оценю объём работы, предложу решение и назову точную стоимость.",
+
+    priceContactButton: "ОБСУДИТЬ ПРОЕКТ"
 
   }
 
