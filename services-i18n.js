@@ -480,6 +480,67 @@ colorSystemImportanceText2: "Правильне керування кольор�
 colorSystemImportanceText3: "Для точнішого прогнозування результату можуть використовуватися кольоропроби та відповідні ICC-профілі.",
 
 colorSystemContactText: "Надішліть мені ваш макет і технічні вимоги друкарні. Я перевірю колірні параметри, визначу необхідні виправлення та допоможу підготувати файл до друку.",
+        // COMMON — VECTOR GRAPHICS
+
+commonManualContourRecreation: "Ручне відтворення контурів і графічних елементів",
+commonOriginalColorReproduction: "Підбір і відтворення кольорів відповідно до оригіналу",
+commonVectorPrintBranding: "Підготовка векторних файлів для друку та брендування",
+commonVectorFormatsExport: "Експорт у SVG, AI, EPS та PDF",
+commonContourTechnicalCheck: "Перевірка контурів і технічних параметрів макета",
+
+// COMMON — VECTOR RESULTS
+
+commonScalingWithoutPixelation: "Можливість масштабування без пікселізації",
+commonPrintDigitalFiles: "Файли для поліграфії та цифрового використання",
+commonOriginalShapeStyle: "Збереження форми та стилю оригіналу",
+commonPreparedContours: "Підготовлені контури для подальшої роботи",
+commonRequiredFormatsByAgreement: "Необхідні формати файлів за домовленістю",
+
+// COMMON — TASK TYPES
+
+commonTaskTypes: "Для яких завдань підходить",
+commonCompanyBrandLogos: "Логотипи компаній і брендів",
+commonBusinessCardsBrandedPrint: "Візитки та фірмова поліграфія",
+commonSignsAdvertisingBanners: "Вивіски та рекламні банери",
+commonStickersPrintedProducts: "Наліпки та друкована продукція",
+commonClothingSouvenirBranding: "Брендування одягу й сувенірів",
+commonWebsiteGraphics: "Графічні елементи для сайтів",
+
+// COMMON — ACCEPTED FILES
+
+commonScannedImages: "Скановані зображення",
+
+// VECTOR GRAPHICS — SEO
+
+vectorSeoTitle: "Векторизація логотипів і зображень | Bogaturev Design",
+
+vectorSeoDescription: "Професійна векторизація логотипів і зображень. Переведення растрової графіки у вектор, відтворення контурів, підготовка SVG, AI, EPS для друку та масштабування.",
+
+// VECTOR GRAPHICS — CONTENT
+
+vectorHeroTitle: "Векторизація логотипів і зображень",
+
+vectorSubtitle: "Перетворення растрової графіки на масштабовані векторні макети",
+
+vectorProblemText1: "Маєте логотип або зображення, яке стає розмитим під час збільшення? Потрібно підготувати графіку для друку, вивіски, упаковки або брендованої продукції?",
+
+vectorProblemText2: "Растрові зображення складаються з пікселів, тому їх збільшення понад початкову роздільну здатність може призводити до втрати чіткості.",
+
+vectorProblemText3: "Я відтворю логотип або графічний елемент у векторному форматі, щоб його можна було масштабувати без пікселізації.",
+
+vectorWorkLogo: "Векторизація логотипів із растрових зображень",
+vectorWorkRasterConversion: "Перетворення JPG, PNG та інших растрових форматів у вектор",
+vectorWorkGeometry: "Відновлення геометрії, пропорцій і деталей логотипа",
+
+vectorResultArtwork: "Векторний логотип або графічний макет",
+
+vectorImportanceText1: "Векторна графіка складається з геометричних контурів, тому її можна масштабувати без втрати чіткості ліній.",
+
+vectorImportanceText2: "Векторні файли використовують у поліграфії, зовнішній рекламі, виготовленні наліпок, брендованої продукції та цифровому дизайні.",
+
+vectorImportanceText3: "Якісна векторизація допомагає зберегти впізнаваність логотипа та спрощує його подальше використання в різних форматах.",
+
+vectorContactText: "Надішліть мені логотип або зображення, яке потрібно перевести у вектор. Я оціню якість оригіналу, складність роботи та підготую файл у необхідному форматі.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1229,6 +1290,67 @@ colorSystemImportanceText2: "Proper color management helps account for the capab
 colorSystemImportanceText3: "Color proofs and appropriate ICC profiles can be used to predict printing results more accurately.",
 
 colorSystemContactText: "Send me your artwork and the technical requirements of your printing company. I will check the color settings, identify the necessary corrections and help prepare the file for printing.",
+        // COMMON — VECTOR GRAPHICS
+
+commonManualContourRecreation: "Manual recreation of outlines and graphic elements",
+commonOriginalColorReproduction: "Color matching and reproduction according to the original",
+commonVectorPrintBranding: "Vector file preparation for printing and branding",
+commonVectorFormatsExport: "Export to SVG, AI, EPS and PDF",
+commonContourTechnicalCheck: "Checking outlines and technical artwork parameters",
+
+// COMMON — VECTOR RESULTS
+
+commonScalingWithoutPixelation: "Scalability without pixelation",
+commonPrintDigitalFiles: "Files for print production and digital use",
+commonOriginalShapeStyle: "Preservation of the original shape and style",
+commonPreparedContours: "Prepared outlines for further use",
+commonRequiredFormatsByAgreement: "Required file formats as agreed",
+
+// COMMON — TASK TYPES
+
+commonTaskTypes: "Suitable Applications",
+commonCompanyBrandLogos: "Company and brand logos",
+commonBusinessCardsBrandedPrint: "Business cards and branded print materials",
+commonSignsAdvertisingBanners: "Signage and advertising banners",
+commonStickersPrintedProducts: "Stickers and printed products",
+commonClothingSouvenirBranding: "Clothing and souvenir branding",
+commonWebsiteGraphics: "Graphic elements for websites",
+
+// COMMON — ACCEPTED FILES
+
+commonScannedImages: "Scanned images",
+
+// VECTOR GRAPHICS — SEO
+
+vectorSeoTitle: "Logo and Image Vectorization | Bogaturev Design",
+
+vectorSeoDescription: "Professional logo and image vectorization. Raster-to-vector conversion, outline recreation and preparation of SVG, AI and EPS files for printing and scaling.",
+
+// VECTOR GRAPHICS — CONTENT
+
+vectorHeroTitle: "Logo and Image Vectorization",
+
+vectorSubtitle: "Conversion of raster graphics into scalable vector artwork",
+
+vectorProblemText1: "Have a logo or image that becomes blurry when enlarged? Need to prepare graphics for printing, signage, packaging or branded products?",
+
+vectorProblemText2: "Raster images consist of pixels, so enlarging them beyond their original resolution can result in a loss of sharpness.",
+
+vectorProblemText3: "I will recreate your logo or graphic element in vector format so that it can be scaled without pixelation.",
+
+vectorWorkLogo: "Logo vectorization from raster images",
+vectorWorkRasterConversion: "Conversion of JPG, PNG and other raster formats into vector graphics",
+vectorWorkGeometry: "Restoration of logo geometry, proportions and details",
+
+vectorResultArtwork: "A vector logo or graphic artwork",
+
+vectorImportanceText1: "Vector graphics consist of geometric paths, allowing them to be scaled without losing line sharpness.",
+
+vectorImportanceText2: "Vector files are used in print production, outdoor advertising, sticker manufacturing, branded merchandise and digital design.",
+
+vectorImportanceText3: "High-quality vectorization helps preserve logo recognition and makes it easier to use the logo across different formats.",
+
+vectorContactText: "Send me the logo or image you need to convert into vector format. I will assess the quality of the original, evaluate the complexity of the work and prepare the file in the required format.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1978,6 +2100,67 @@ colorSystemImportanceText2: "Правильное управление цвет�
 colorSystemImportanceText3: "Для более точного прогнозирования результата могут использоваться цветопробы и соответствующие ICC-профили.",
 
 colorSystemContactText: "Пришлите мне ваш макет и технические требования типографии. Я проверю цветовые параметры, определю необходимые исправления и помогу подготовить файл к печати.",
+        // COMMON — VECTOR GRAPHICS
+
+commonManualContourRecreation: "Ручное воссоздание контуров и графических элементов",
+commonOriginalColorReproduction: "Подбор и воспроизведение цветов в соответствии с оригиналом",
+commonVectorPrintBranding: "Подготовка векторных файлов для печати и брендирования",
+commonVectorFormatsExport: "Экспорт в SVG, AI, EPS и PDF",
+commonContourTechnicalCheck: "Проверка контуров и технических параметров макета",
+
+// COMMON — VECTOR RESULTS
+
+commonScalingWithoutPixelation: "Возможность масштабирования без пикселизации",
+commonPrintDigitalFiles: "Файлы для полиграфии и цифрового использования",
+commonOriginalShapeStyle: "Сохранение формы и стиля оригинала",
+commonPreparedContours: "Подготовленные контуры для дальнейшей работы",
+commonRequiredFormatsByAgreement: "Необходимые форматы файлов по договорённости",
+
+// COMMON — TASK TYPES
+
+commonTaskTypes: "Для каких задач подходит",
+commonCompanyBrandLogos: "Логотипы компаний и брендов",
+commonBusinessCardsBrandedPrint: "Визитки и фирменная полиграфия",
+commonSignsAdvertisingBanners: "Вывески и рекламные баннеры",
+commonStickersPrintedProducts: "Наклейки и печатная продукция",
+commonClothingSouvenirBranding: "Брендирование одежды и сувениров",
+commonWebsiteGraphics: "Графические элементы для сайтов",
+
+// COMMON — ACCEPTED FILES
+
+commonScannedImages: "Отсканированные изображения",
+
+// VECTOR GRAPHICS — SEO
+
+vectorSeoTitle: "Векторизация логотипов и изображений | Bogaturev Design",
+
+vectorSeoDescription: "Профессиональная векторизация логотипов и изображений. Перевод растровой графики в вектор, воссоздание контуров, подготовка SVG, AI, EPS для печати и масштабирования.",
+
+// VECTOR GRAPHICS — CONTENT
+
+vectorHeroTitle: "Векторизация логотипов и изображений",
+
+vectorSubtitle: "Преобразование растровой графики в масштабируемые векторные макеты",
+
+vectorProblemText1: "У вас есть логотип или изображение, которое становится размытым при увеличении? Нужно подготовить графику для печати, вывески, упаковки или брендированной продукции?",
+
+vectorProblemText2: "Растровые изображения состоят из пикселей, поэтому их увеличение сверх исходного разрешения может приводить к потере чёткости.",
+
+vectorProblemText3: "Я воссоздам логотип или графический элемент в векторном формате, чтобы его можно было масштабировать без пикселизации.",
+
+vectorWorkLogo: "Векторизация логотипов из растровых изображений",
+vectorWorkRasterConversion: "Преобразование JPG, PNG и других растровых форматов в вектор",
+vectorWorkGeometry: "Восстановление геометрии, пропорций и деталей логотипа",
+
+vectorResultArtwork: "Векторный логотип или графический макет",
+
+vectorImportanceText1: "Векторная графика состоит из геометрических контуров, поэтому её можно масштабировать без потери чёткости линий.",
+
+vectorImportanceText2: "Векторные файлы используют в полиграфии, наружной рекламе, изготовлении наклеек, брендированной продукции и цифровом дизайне.",
+
+vectorImportanceText3: "Качественная векторизация помогает сохранить узнаваемость логотипа и упрощает его дальнейшее использование в различных форматах.",
+
+vectorContactText: "Пришлите мне логотип или изображение, которое необходимо перевести в вектор. Я оценю качество оригинала, сложность работы и подготовлю файл в необходимом формате.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
