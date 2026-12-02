@@ -433,6 +433,53 @@ pdfPrepressWhyMeText2: "Враховую технічні вимоги друк�
 pdfPrepressWhyMeText3: "Моє завдання — підготувати макет так, щоб мінімізувати ризик технічних проблем під час виведення форм і друку.",
 
 pdfPrepressContactText: "Надішліть мені ваш макет і технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
+        // COMMON — COLOR MANAGEMENT
+
+commonRgbToCmykConversion: "Конвертація зображень із RGB у CMYK",
+commonIccProfileCheck: "Перевірка та налаштування колірних профілів ICC",
+commonColorSeparation: "Кольороподіл для поліграфічного виробництва",
+commonPrintColorCorrection: "Корекція кольорів з урахуванням умов друку",
+commonPantoneCheck: "Перевірка плашкових кольорів Pantone",
+commonTacCheck: "Контроль сумарного фарбового покриття (TAC)",
+commonColorSpaceCheck: "Перевірка колірних просторів у макеті",
+commonPrinterColorPreparation: "Підготовка колірних параметрів відповідно до вимог друкарні",
+
+// COMMON — COLOR MANAGEMENT RESULTS
+
+commonCheckedColorFile: "Файл із перевіреними колірними параметрами",
+commonCorrectRgbCmykConversion: "Коректне перетворення RGB у CMYK",
+commonPrinterColorProfile: "Врахування колірного профілю друкарні",
+commonReducedColorChangeRisk: "Зменшення ризику небажаних змін кольору",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeafletsBooklets: "Візитки, листівки та буклети",
+commonCatalogsBrochures: "Каталоги та брошури",
+commonLabelsPackaging: "Етикетки та упаковка",
+
+// COLOR SYSTEM — SEO
+
+colorSystemSeoTitle: "Кольороподіл і конвертація RGB у CMYK | Bogaturev Design",
+
+colorSystemSeoDescription: "Професійна конвертація RGB у CMYK, кольороподіл і корекція кольорів для друку. Робота з ICC-профілями, Pantone та підготовка макетів до друкарні.",
+
+// COLOR SYSTEM — CONTENT
+
+colorSystemSubtitle: "Конвертація RGB у CMYK та підготовка кольорів до друку",
+
+colorSystemProblemText1: "Після друку кольори виглядають тьмяними, змінюють відтінок або відрізняються від зображення на екрані?",
+
+colorSystemProblemText2: "Причиною можуть бути неправильне перетворення RGB у CMYK, невідповідний колірний профіль або особливості друкарського процесу.",
+
+colorSystemProblemText3: "Я перевірю колірні параметри макета та підготую файл з урахуванням вимог друкарні й технології друку.",
+
+colorSystemImportanceText1: "RGB і CMYK використовують різні способи відтворення кольору. Не всі відтінки, які можна побачити на екрані, можливо точно відтворити друкарськими фарбами.",
+
+colorSystemImportanceText2: "Правильне керування кольором допомагає врахувати можливості друкарського обладнання, характеристики паперу та особливості вибраної технології друку.",
+
+colorSystemImportanceText3: "Для точнішого прогнозування результату можуть використовуватися кольоропроби та відповідні ICC-профілі.",
+
+colorSystemContactText: "Надішліть мені ваш макет і технічні вимоги друкарні. Я перевірю колірні параметри, визначу необхідні виправлення та допоможу підготувати файл до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1135,6 +1182,53 @@ pdfPrepressWhyMeText2: "I take into account printing company requirements, color
 pdfPrepressWhyMeText3: "My goal is to prepare artwork in a way that minimizes the risk of technical problems during plate production and printing.",
 
 pdfPrepressContactText: "Send me your artwork and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
+        // COMMON — COLOR MANAGEMENT
+
+commonRgbToCmykConversion: "Image conversion from RGB to CMYK",
+commonIccProfileCheck: "Checking and configuring ICC color profiles",
+commonColorSeparation: "Color separation for print production",
+commonPrintColorCorrection: "Color correction according to printing conditions",
+commonPantoneCheck: "Checking Pantone spot colors",
+commonTacCheck: "Total area coverage (TAC) control",
+commonColorSpaceCheck: "Checking color spaces in artwork",
+commonPrinterColorPreparation: "Color settings preparation according to printing company requirements",
+
+// COMMON — COLOR MANAGEMENT RESULTS
+
+commonCheckedColorFile: "A file with verified color settings",
+commonCorrectRgbCmykConversion: "Correct RGB to CMYK conversion",
+commonPrinterColorProfile: "Consideration of the printing company's color profile",
+commonReducedColorChangeRisk: "Reduced risk of unwanted color shifts",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeafletsBooklets: "Business cards, leaflets and booklets",
+commonCatalogsBrochures: "Catalogs and brochures",
+commonLabelsPackaging: "Labels and packaging",
+
+// COLOR SYSTEM — SEO
+
+colorSystemSeoTitle: "Color Separation and RGB to CMYK Conversion | Bogaturev Design",
+
+colorSystemSeoDescription: "Professional RGB to CMYK conversion, color separation and color correction for printing. ICC color profiles, Pantone spot colors and artwork preparation for print production.",
+
+// COLOR SYSTEM — CONTENT
+
+colorSystemSubtitle: "RGB to CMYK conversion and color preparation for printing",
+
+colorSystemProblemText1: "Do colors appear dull after printing, shift in hue or look different from the image on your screen?",
+
+colorSystemProblemText2: "This may be caused by incorrect RGB to CMYK conversion, an unsuitable color profile or the characteristics of the printing process.",
+
+colorSystemProblemText3: "I will check your artwork's color settings and prepare the file according to the printing company's requirements and printing technology.",
+
+colorSystemImportanceText1: "RGB and CMYK use different methods of reproducing colors. Not all colors visible on a screen can be accurately reproduced using printing inks.",
+
+colorSystemImportanceText2: "Proper color management helps account for the capabilities of printing equipment, paper characteristics and the specific printing technology used.",
+
+colorSystemImportanceText3: "Color proofs and appropriate ICC profiles can be used to predict printing results more accurately.",
+
+colorSystemContactText: "Send me your artwork and the technical requirements of your printing company. I will check the color settings, identify the necessary corrections and help prepare the file for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1837,6 +1931,53 @@ pdfPrepressWhyMeText2: "Учитываю технические требован
 pdfPrepressWhyMeText3: "Моя задача — подготовить макет так, чтобы минимизировать риск технических проблем при выводе печатных форм и печати.",
 
 pdfPrepressContactText: "Пришлите мне ваш макет и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
+        // COMMON — COLOR MANAGEMENT
+
+commonRgbToCmykConversion: "Конвертация изображений из RGB в CMYK",
+commonIccProfileCheck: "Проверка и настройка цветовых профилей ICC",
+commonColorSeparation: "Цветоделение для полиграфического производства",
+commonPrintColorCorrection: "Цветокоррекция с учётом условий печати",
+commonPantoneCheck: "Проверка плашечных цветов Pantone",
+commonTacCheck: "Контроль суммарного красочного покрытия (TAC)",
+commonColorSpaceCheck: "Проверка цветовых пространств в макете",
+commonPrinterColorPreparation: "Подготовка цветовых параметров в соответствии с требованиями типографии",
+
+// COMMON — COLOR MANAGEMENT RESULTS
+
+commonCheckedColorFile: "Файл с проверенными цветовыми параметрами",
+commonCorrectRgbCmykConversion: "Корректное преобразование RGB в CMYK",
+commonPrinterColorProfile: "Учёт цветового профиля типографии",
+commonReducedColorChangeRisk: "Снижение риска нежелательных изменений цвета",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeafletsBooklets: "Визитки, листовки и буклеты",
+commonCatalogsBrochures: "Каталоги и брошюры",
+commonLabelsPackaging: "Этикетки и упаковка",
+
+// COLOR SYSTEM — SEO
+
+colorSystemSeoTitle: "Цветоделение и конвертация RGB в CMYK | Bogaturev Design",
+
+colorSystemSeoDescription: "Профессиональная конвертация RGB в CMYK, цветоделение и цветокоррекция для печати. Работа с ICC-профилями, Pantone и подготовка макетов для типографии.",
+
+// COLOR SYSTEM — CONTENT
+
+colorSystemSubtitle: "Конвертация RGB в CMYK и подготовка цветов к печати",
+
+colorSystemProblemText1: "После печати цвета выглядят тусклыми, меняют оттенок или отличаются от изображения на экране?",
+
+colorSystemProblemText2: "Причиной могут быть неправильное преобразование RGB в CMYK, неподходящий цветовой профиль или особенности печатного процесса.",
+
+colorSystemProblemText3: "Я проверю цветовые параметры макета и подготовлю файл с учётом требований типографии и технологии печати.",
+
+colorSystemImportanceText1: "RGB и CMYK используют разные способы воспроизведения цвета. Не все оттенки, которые можно увидеть на экране, возможно точно воспроизвести печатными красками.",
+
+colorSystemImportanceText2: "Правильное управление цветом помогает учитывать возможности печатного оборудования, характеристики бумаги и особенности выбранной технологии печати.",
+
+colorSystemImportanceText3: "Для более точного прогнозирования результата могут использоваться цветопробы и соответствующие ICC-профили.",
+
+colorSystemContactText: "Пришлите мне ваш макет и технические требования типографии. Я проверю цветовые параметры, определю необходимые исправления и помогу подготовить файл к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
