@@ -1889,6 +1889,74 @@ foodPackagingWhyMeText1: "Дизайн харчового пакування м�
 foodPackagingMandatoryInformationResponsibility: "Інформацію про склад, алергени, харчову цінність, терміни придатності та інші обов'язкові дані надає й затверджує замовник.",
 
 foodPackagingContactText: "Я допоможу розробити дизайн харчового пакування та підготувати макет до друку.",
+        // COMMON — BEVERAGE PACKAGING DESIGN
+
+commonPackagingContainerMaterialRequirements: "Під час розробки враховую форму тари, особливості пакувальних матеріалів і вимоги друкарського виробництва.",
+
+commonPackagingBottleCanGraphics: "Створення графічного оформлення пляшок і банок",
+commonPackagingFrontBackLabelDesign: "Розробка дизайну етикеток і контретикеток",
+commonPackagingFlavorVolumeSeriesDesign: "Створення єдиного оформлення для лінійки смаків і об'ємів",
+commonPackagingDimensionsShapeAdaptation: "Адаптація дизайну до розмірів і форми пакування",
+
+commonPackagingAttractiveContainerDesign: "Привабливе оформлення пляшок, банок або іншої тари",
+commonPackagingShapeDimensionsAdaptedDesign: "Дизайн, адаптований до форми й розмірів пакування",
+commonPackagingConsistentFlavorVariantStyle: "Єдиний стиль для різних смаків і варіантів продукції",
+
+commonPackagingWaterManufacturers: "Виробники питної та мінеральної води",
+commonPackagingJuiceNectarManufacturers: "Виробники соків і нектарів",
+commonPackagingSoftDrinkBrands: "Бренди лимонадів і газованих напоїв",
+commonPackagingEnergyDrinkManufacturers: "Виробники енергетичних напоїв",
+commonPackagingColdTeaCoffeeManufacturers: "Виробники холодного чаю та кави",
+commonPackagingBreweries: "Пивоварні компанії",
+commonPackagingWineSpiritsManufacturers: "Виробники вина та міцних алкогольних напоїв",
+commonPackagingLocalBeverageManufacturers: "Локальні виробники напоїв",
+
+commonPackagingWhyMeLabelPrinting: "Я поєдную графічний дизайн із професійним досвідом додрукарської підготовки. Під час розробки враховую особливості друку етикеток, роботу з CMYK і Pantone, вильоти, безпечні зони, технічні вимоги друкарні та характеристики пакувальних матеріалів.",
+
+commonPackagingOptionalFrontBackLabelArtwork: "Макети етикеток і контретикеток — за потреби",
+commonPackagingDielineTemplateWithDesign: "Розгортка або шаблон пакування з розміщеним дизайном",
+
+
+// BEVERAGE PACKAGING DESIGN — SEO
+
+beveragePackagingSeoTitle: "Дизайн пакування для напоїв на замовлення | Bogaturev Design",
+
+beveragePackagingSeoDescription: "Дизайн пакування для води, соків, лимонадів та інших напоїв. Оформлення пляшок, банок, етикеток і контретикеток із підготовкою макетів до друку.",
+
+
+// BEVERAGE PACKAGING DESIGN — CONTENT
+
+beveragePackagingHeroTitle: "Дизайн пакування для напоїв",
+
+beveragePackagingSubtitle: "Розробка дизайну пляшок, банок, етикеток і пакування для різних категорій напоїв",
+
+beveragePackagingProblemText1: "Ваш напій має якісний склад і цікаву концепцію, але його пакування недостатньо вирізняється на полиці магазину або не передає характеру бренду?",
+
+beveragePackagingProblemText2: "Я розроблю виразний дизайн пакування для напоїв, який допоможе привернути увагу покупців, підкреслити особливості продукту та створити впізнаваний візуальний образ.",
+
+beveragePackagingWorkConcept: "Розробка візуальної концепції пакування для напоїв",
+
+beveragePackagingWorkWater: "Розробка дизайну пакування питної та мінеральної води",
+
+beveragePackagingWorkJuices: "Створення оформлення для соків, нектарів і лимонадів",
+
+beveragePackagingWorkEnergyDrinks: "Розробка дизайну пакування енергетичних напоїв",
+
+beveragePackagingWorkAlcohol: "Створення графічного оформлення алкогольної продукції",
+
+beveragePackagingResultCustomDesign: "Індивідуальний дизайн пакування для напоїв",
+
+beveragePackagingResultRangeExpansion: "Можливість подальшого розширення лінійки напоїв",
+
+beveragePackagingAudienceNewProducts: "Компанії, які запускають нові напої",
+
+beveragePackagingWhyMeText1: "Пакування для напоїв потребує особливої уваги до кольоровідтворення, читабельності інформації та точності розміщення графіки на обраному форматі тари.",
+
+beveragePackagingMandatoryInformationResponsibility: "Інформацію про склад, харчову цінність, терміни придатності та інші дані для обов'язкового маркування надає й затверджує замовник.",
+
+beveragePackagingContactBrief: "Розкажіть про ваш напій, тип тари, об'єм і бажаний візуальний стиль. Якщо у вас є логотип, фотографії, розміри етикеток, технічні вимоги друкарні або інформація для маркування, надішліть їх разом із завданням.",
+
+beveragePackagingContactText: "Я допоможу розробити дизайн пакування для напоїв та підготувати макети до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4047,6 +4115,74 @@ foodPackagingWhyMeText1: "Food packaging design must not only attract customers 
 foodPackagingMandatoryInformationResponsibility: "Information about ingredients, allergens, nutritional values, shelf life, and other mandatory labeling details must be provided and approved by the client.",
 
 foodPackagingContactText: "I will help you develop your food packaging design and prepare the artwork for printing.",
+        // COMMON — BEVERAGE PACKAGING DESIGN
+
+commonPackagingContainerMaterialRequirements: "During the design process, I consider the container shape, packaging material characteristics, and print production requirements.",
+
+commonPackagingBottleCanGraphics: "Graphic design for bottles and cans",
+commonPackagingFrontBackLabelDesign: "Front and back label design",
+commonPackagingFlavorVolumeSeriesDesign: "Development of a consistent design for a range of flavors and volumes",
+commonPackagingDimensionsShapeAdaptation: "Adaptation of the design to packaging dimensions and shape",
+
+commonPackagingAttractiveContainerDesign: "Attractive design for bottles, cans, or other containers",
+commonPackagingShapeDimensionsAdaptedDesign: "Design adapted to the shape and dimensions of the packaging",
+commonPackagingConsistentFlavorVariantStyle: "A consistent visual style across different flavors and product variants",
+
+commonPackagingWaterManufacturers: "Drinking and mineral water manufacturers",
+commonPackagingJuiceNectarManufacturers: "Juice and nectar manufacturers",
+commonPackagingSoftDrinkBrands: "Lemonade and carbonated soft drink brands",
+commonPackagingEnergyDrinkManufacturers: "Energy drink manufacturers",
+commonPackagingColdTeaCoffeeManufacturers: "Iced tea and cold coffee manufacturers",
+commonPackagingBreweries: "Breweries",
+commonPackagingWineSpiritsManufacturers: "Wine and spirits producers",
+commonPackagingLocalBeverageManufacturers: "Local beverage manufacturers",
+
+commonPackagingWhyMeLabelPrinting: "I combine graphic design with professional prepress experience. During the design process, I consider label printing characteristics, CMYK and Pantone colors, bleeds, safe zones, the printer's technical requirements, and packaging material properties.",
+
+commonPackagingOptionalFrontBackLabelArtwork: "Front and back label artwork — if required",
+commonPackagingDielineTemplateWithDesign: "Packaging dieline or template with the applied design",
+
+
+// BEVERAGE PACKAGING DESIGN — SEO
+
+beveragePackagingSeoTitle: "Custom Beverage Packaging Design | Bogaturev Design",
+
+beveragePackagingSeoDescription: "Packaging design for water, juices, lemonades, and other beverages. Bottle, can, front and back label design with professional print-ready artwork preparation.",
+
+
+// BEVERAGE PACKAGING DESIGN — CONTENT
+
+beveragePackagingHeroTitle: "Beverage Packaging Design",
+
+beveragePackagingSubtitle: "Bottle, can, label, and packaging design for different beverage categories",
+
+beveragePackagingProblemText1: "Does your beverage have high-quality ingredients and an interesting concept, but its packaging fails to stand out on store shelves or reflect your brand's character?",
+
+beveragePackagingProblemText2: "I will develop a distinctive beverage packaging design that helps attract customers, highlight your product's characteristics, and create a recognizable visual identity.",
+
+beveragePackagingWorkConcept: "Development of a visual concept for beverage packaging",
+
+beveragePackagingWorkWater: "Packaging design for drinking and mineral water",
+
+beveragePackagingWorkJuices: "Packaging design for juices, nectars, and lemonades",
+
+beveragePackagingWorkEnergyDrinks: "Packaging design for energy drinks",
+
+beveragePackagingWorkAlcohol: "Graphic design for alcoholic beverages",
+
+beveragePackagingResultCustomDesign: "Custom beverage packaging design",
+
+beveragePackagingResultRangeExpansion: "Option to expand the beverage product range in the future",
+
+beveragePackagingAudienceNewProducts: "Companies launching new beverages",
+
+beveragePackagingWhyMeText1: "Beverage packaging requires particular attention to color reproduction, information readability, and accurate graphic placement on the selected container format.",
+
+beveragePackagingMandatoryInformationResponsibility: "Information about ingredients, nutritional values, shelf life, and other mandatory labeling details must be provided and approved by the client.",
+
+beveragePackagingContactBrief: "Tell me about your beverage, container type, volume, and preferred visual style. If you have a logo, photographs, label dimensions, technical requirements from your printer, or labeling information, please send them along with your project brief.",
+
+beveragePackagingContactText: "I will help you develop your beverage packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -6204,6 +6340,74 @@ foodPackagingWhyMeText1: "Дизайн пищевой упаковки долж�
 foodPackagingMandatoryInformationResponsibility: "Информацию о составе, аллергенах, пищевой ценности, сроках годности и другие обязательные данные предоставляет и утверждает заказчик.",
 
 foodPackagingContactText: "Я помогу разработать дизайн пищевой упаковки и подготовить макет к печати.",
+        // COMMON — BEVERAGE PACKAGING DESIGN
+
+commonPackagingContainerMaterialRequirements: "При разработке учитываю форму тары, особенности упаковочных материалов и требования печатного производства.",
+
+commonPackagingBottleCanGraphics: "Создание графического оформления бутылок и банок",
+commonPackagingFrontBackLabelDesign: "Разработка дизайна этикеток и контрэтикеток",
+commonPackagingFlavorVolumeSeriesDesign: "Создание единого оформления для линейки вкусов и объёмов",
+commonPackagingDimensionsShapeAdaptation: "Адаптация дизайна к размерам и форме упаковки",
+
+commonPackagingAttractiveContainerDesign: "Привлекательное оформление бутылок, банок или другой тары",
+commonPackagingShapeDimensionsAdaptedDesign: "Дизайн, адаптированный к форме и размерам упаковки",
+commonPackagingConsistentFlavorVariantStyle: "Единый стиль для разных вкусов и вариантов продукции",
+
+commonPackagingWaterManufacturers: "Производители питьевой и минеральной воды",
+commonPackagingJuiceNectarManufacturers: "Производители соков и нектаров",
+commonPackagingSoftDrinkBrands: "Бренды лимонадов и газированных напитков",
+commonPackagingEnergyDrinkManufacturers: "Производители энергетических напитков",
+commonPackagingColdTeaCoffeeManufacturers: "Производители холодного чая и кофе",
+commonPackagingBreweries: "Пивоваренные компании",
+commonPackagingWineSpiritsManufacturers: "Производители вина и крепких алкогольных напитков",
+commonPackagingLocalBeverageManufacturers: "Локальные производители напитков",
+
+commonPackagingWhyMeLabelPrinting: "Я совмещаю графический дизайн с профессиональным опытом допечатной подготовки. При разработке учитываю особенности печати этикеток, работу с CMYK и Pantone, вылеты, безопасные зоны, технические требования типографии и характеристики упаковочных материалов.",
+
+commonPackagingOptionalFrontBackLabelArtwork: "Макеты этикеток и контрэтикеток — при необходимости",
+commonPackagingDielineTemplateWithDesign: "Развёртка или шаблон упаковки с размещённым дизайном",
+
+
+// BEVERAGE PACKAGING DESIGN — SEO
+
+beveragePackagingSeoTitle: "Дизайн упаковки для напитков на заказ | Bogaturev Design",
+
+beveragePackagingSeoDescription: "Дизайн упаковки для воды, соков, лимонадов и других напитков. Оформление бутылок, банок, этикеток и контрэтикеток с подготовкой макетов к печати.",
+
+
+// BEVERAGE PACKAGING DESIGN — CONTENT
+
+beveragePackagingHeroTitle: "Дизайн упаковки для напитков",
+
+beveragePackagingSubtitle: "Разработка дизайна бутылок, банок, этикеток и упаковки для различных категорий напитков",
+
+beveragePackagingProblemText1: "Ваш напиток имеет качественный состав и интересную концепцию, но его упаковка недостаточно выделяется на полке магазина или не передаёт характер бренда?",
+
+beveragePackagingProblemText2: "Я разработаю выразительный дизайн упаковки для напитков, который поможет привлечь внимание покупателей, подчеркнуть особенности продукта и создать узнаваемый визуальный образ.",
+
+beveragePackagingWorkConcept: "Разработка визуальной концепции упаковки для напитков",
+
+beveragePackagingWorkWater: "Разработка дизайна упаковки питьевой и минеральной воды",
+
+beveragePackagingWorkJuices: "Создание оформления для соков, нектаров и лимонадов",
+
+beveragePackagingWorkEnergyDrinks: "Разработка дизайна упаковки энергетических напитков",
+
+beveragePackagingWorkAlcohol: "Создание графического оформления алкогольной продукции",
+
+beveragePackagingResultCustomDesign: "Индивидуальный дизайн упаковки для напитков",
+
+beveragePackagingResultRangeExpansion: "Возможность дальнейшего расширения линейки напитков",
+
+beveragePackagingAudienceNewProducts: "Компании, запускающие новые напитки",
+
+beveragePackagingWhyMeText1: "Упаковка для напитков требует особого внимания к цветовоспроизведению, читаемости информации и точности размещения графики на выбранном формате тары.",
+
+beveragePackagingMandatoryInformationResponsibility: "Информацию о составе, пищевой ценности, сроках годности и другие данные для обязательной маркировки предоставляет и утверждает заказчик.",
+
+beveragePackagingContactBrief: "Расскажите о вашем напитке, типе тары, объёме и желаемом визуальном стиле. Если у вас есть логотип, фотографии, размеры этикеток, технические требования типографии или информация для маркировки, отправьте их вместе с заданием.",
+
+beveragePackagingContactText: "Я помогу разработать дизайн упаковки для напитков и подготовить макеты к печати.",
         
         // GRAPHIC DESIGN — SEO
 
