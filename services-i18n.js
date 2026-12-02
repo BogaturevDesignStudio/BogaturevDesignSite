@@ -2158,6 +2158,76 @@ flexiblePackagingMandatoryInformationResponsibility: "Інформацію пр�
 flexiblePackagingContactBrief: "Розкажіть про ваш продукт, тип гнучкого пакування, розміри та бажаний візуальний стиль. Якщо у вас є логотип, фотографії пакування, конструктивна розгортка, інформація для маркування або технічні вимоги друкарні, надішліть їх разом із завданням.",
 
 flexiblePackagingContactText: "Я допоможу розробити дизайн гнучкого пакування та підготувати макети до друку.",
+        // COMMON — ECOMMERCE PACKAGING DESIGN
+
+commonPackagingShippingBoxDesign: "Створення дизайну поштових і транспортних коробок",
+commonPackagingCorrugatedCardboardDesign: "Розробка графічного оформлення пакування з гофрокартону",
+commonPackagingBrandedShippingBagDesign: "Створення дизайну фірмових пакетів для відправлення товарів",
+commonPackagingOnlineStoreDesign: "Розробка оформлення пакування для інтернет-магазинів",
+commonPackagingBrandedTapeDesign: "Створення дизайну брендованої пакувальної стрічки",
+commonPackagingInsertsThankYouCardsDesign: "Розробка оформлення пакувальних вкладок і карток подяки",
+commonPackagingBrandedStickerDesign: "Створення дизайну фірмових наліпок для пакування",
+commonPackagingLogoContactsBrandElements: "Розміщення логотипа, контактної інформації та фірмових елементів",
+commonPackagingConsistentDifferentSizesDesign: "Створення єдиного оформлення для різних розмірів пакування",
+commonPackagingBoxDielineAdaptation: "Адаптація дизайну до конструктивних розгорток коробок",
+commonPackagingKraftCorrugatedPrintingConsideration: "Урахування особливостей друку на крафт-картоні та гофрокартоні",
+
+commonPackagingBrandedBoxesBagsMaterials: "Фірмове оформлення коробок, пакетів і пакувальних матеріалів",
+commonPackagingRecognizableBrandVisualStyle: "Впізнаваний візуальний стиль відповідно до бренду",
+commonPackagingThoughtfulLogoGraphicPlacement: "Продумане розміщення логотипа та графічних елементів",
+commonPackagingConsistentShippingFormatsStyle: "Єдиний стиль для різних форматів відправлень",
+
+commonPackagingMarketplaceSellers: "Продавці маркетплейсів",
+commonPackagingElectronicsAccessoriesSellers: "Компанії, що продають електроніку й аксесуари",
+commonPackagingCompaniesOwnDelivery: "Компанії з власною службою доставки",
+commonPackagingBrandsDevelopingOnlineSales: "Бренди, що розвивають онлайн-продажі",
+commonPackagingCompaniesNeedingBrandedShipping: "Компанії, яким потрібне брендоване пакування для відправлень",
+
+commonPackagingGraphicDesignPrepressExperience: "Я поєдную графічний дизайн із професійним досвідом додрукарської підготовки.",
+
+commonPackagingOptionalBrandedAccessoriesArtwork: "Макети фірмових наліпок, стрічки або вкладок — за умови їх замовлення",
+commonPackagingOptionalCutFoldContours: "Окремі технічні контури висікання та лінії згину — за потреби",
+commonPackagingAdditionalSizesByAgreement: "Додаткові розміри пакування за умови узгодження серії",
+
+
+// ECOMMERCE PACKAGING DESIGN — SEO
+
+ecommercePackagingSeoTitle: "Дизайн поштового та транспортного пакування | Bogaturev Design",
+
+ecommercePackagingSeoDescription: "Дизайн поштового та транспортного пакування для інтернет-магазинів. Брендування коробок, пакетів, наліпок і пакувальних матеріалів із підготовкою до друку.",
+
+
+// ECOMMERCE PACKAGING DESIGN — CONTENT
+
+ecommercePackagingHeroTitle: "Дизайн транспортного та поштового пакування",
+
+ecommercePackagingSubtitle: "Розробка дизайну коробок, фірмових пакетів і пакувальних матеріалів для доставки товарів",
+
+ecommercePackagingProblemText1: "Ваш інтернет-магазин або компанія надсилає товари покупцям, але пакування виглядає стандартно, не містить фірмових елементів і не допомагає підвищувати впізнаваність бренду?",
+
+ecommercePackagingProblemText2: "Я розроблю дизайн транспортного та поштового пакування, який підкреслить індивідуальність компанії, створить єдиний візуальний стиль і зробить отримання замовлення більш незабутнім.",
+
+ecommercePackagingProblemText3: "Під час розробки враховую особливості пакувальних матеріалів, конструкцію коробок і вимоги друкарського виробництва.",
+
+ecommercePackagingWorkConcept: "Розробка візуальної концепції фірмового пакування для доставки",
+
+ecommercePackagingResultCustomDesign: "Індивідуальний дизайн транспортного та поштового пакування",
+
+ecommercePackagingResultRangeExpansion: "Можливість подальшого розширення лінійки фірмового пакування",
+
+ecommercePackagingWhyMeText1: "Транспортне та поштове пакування має не лише представляти бренд, а й враховувати особливості матеріалів і друкарського виробництва.",
+
+ecommercePackagingWhyMeText2: "Під час розробки враховую особливості друку на гофрокартоні, крафт-картоні та інших пакувальних матеріалах, роботу з CMYK і Pantone, вильоти, безпечні зони, лінії згину та конструктивні розгортки.",
+
+ecommercePackagingWhyMeText3: "Такий підхід дозволяє підготувати графічне оформлення до виробництва та зменшити ризик технічних помилок під час друку.",
+
+ecommercePackagingStructuralResponsibility: "Водночас конструктивну міцність пакування та його відповідність умовам транспортування визначає виробник пакування.",
+
+ecommercePackagingContactBrief: "Розкажіть про ваш бізнес, товари, тип пакування, розміри коробок і бажаний візуальний стиль.",
+
+ecommercePackagingContactMaterials: "Якщо у вас є логотип, фірмовий стиль, конструктивні розгортки, фотографії пакування або технічні вимоги друкарні, надішліть їх разом із завданням.",
+
+ecommercePackagingContactText: "Я допоможу розробити дизайн транспортного та поштового пакування й підготувати макети до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4585,6 +4655,76 @@ flexiblePackagingMandatoryInformationResponsibility: "Information about ingredie
 flexiblePackagingContactBrief: "Tell me about your product, flexible packaging type, dimensions, and preferred visual style. If you have a logo, packaging photographs, a structural dieline, labeling information, or technical requirements from your printer, please send them along with your project brief.",
 
 flexiblePackagingContactText: "I will help you develop your flexible packaging design and prepare the artwork for printing.",
+        // COMMON — ECOMMERCE PACKAGING DESIGN
+
+commonPackagingShippingBoxDesign: "Design of mailing and shipping boxes",
+commonPackagingCorrugatedCardboardDesign: "Graphic design for corrugated cardboard packaging",
+commonPackagingBrandedShippingBagDesign: "Design of branded shipping bags",
+commonPackagingOnlineStoreDesign: "Packaging design for online stores",
+commonPackagingBrandedTapeDesign: "Branded packaging tape design",
+commonPackagingInsertsThankYouCardsDesign: "Design of packaging inserts and thank-you cards",
+commonPackagingBrandedStickerDesign: "Design of branded packaging stickers",
+commonPackagingLogoContactsBrandElements: "Placement of logos, contact information, and brand elements",
+commonPackagingConsistentDifferentSizesDesign: "Creation of a consistent design across different packaging sizes",
+commonPackagingBoxDielineAdaptation: "Adaptation of the design to structural box dielines",
+commonPackagingKraftCorrugatedPrintingConsideration: "Consideration of printing characteristics on kraft and corrugated cardboard",
+
+commonPackagingBrandedBoxesBagsMaterials: "Branded design for boxes, bags, and packaging materials",
+commonPackagingRecognizableBrandVisualStyle: "A recognizable visual style consistent with the brand",
+commonPackagingThoughtfulLogoGraphicPlacement: "Carefully planned placement of logos and graphic elements",
+commonPackagingConsistentShippingFormatsStyle: "A consistent visual style across different shipping formats",
+
+commonPackagingMarketplaceSellers: "Marketplace sellers",
+commonPackagingElectronicsAccessoriesSellers: "Companies selling electronics and accessories",
+commonPackagingCompaniesOwnDelivery: "Companies with their own delivery services",
+commonPackagingBrandsDevelopingOnlineSales: "Brands developing their online sales",
+commonPackagingCompaniesNeedingBrandedShipping: "Companies requiring branded shipping packaging",
+
+commonPackagingGraphicDesignPrepressExperience: "I combine graphic design with professional prepress experience.",
+
+commonPackagingOptionalBrandedAccessoriesArtwork: "Artwork for branded stickers, tape, or inserts — when included in the order",
+commonPackagingOptionalCutFoldContours: "Separate technical die-cutting contours and fold lines — if required",
+commonPackagingAdditionalSizesByAgreement: "Additional packaging sizes when a packaging series is included in the agreed scope",
+
+
+// ECOMMERCE PACKAGING DESIGN — SEO
+
+ecommercePackagingSeoTitle: "Mailing and Shipping Packaging Design | Bogaturev Design",
+
+ecommercePackagingSeoDescription: "Mailing and shipping packaging design for online stores. Branded boxes, bags, stickers, and packaging materials with professional print-ready artwork preparation.",
+
+
+// ECOMMERCE PACKAGING DESIGN — CONTENT
+
+ecommercePackagingHeroTitle: "Shipping and Mailing Packaging Design",
+
+ecommercePackagingSubtitle: "Custom design for boxes, branded bags, and packaging materials used for product delivery",
+
+ecommercePackagingProblemText1: "Does your online store or company ship products to customers, but your packaging looks generic, lacks branded elements, and does little to increase brand recognition?",
+
+ecommercePackagingProblemText2: "I will develop a shipping and mailing packaging design that reflects your company's individuality, creates a consistent visual style, and makes receiving an order a more memorable experience.",
+
+ecommercePackagingProblemText3: "During the design process, I consider packaging material characteristics, box structures, and print production requirements.",
+
+ecommercePackagingWorkConcept: "Development of a visual concept for branded shipping packaging",
+
+ecommercePackagingResultCustomDesign: "Custom shipping and mailing packaging design",
+
+ecommercePackagingResultRangeExpansion: "Option to expand the range of branded packaging in the future",
+
+ecommercePackagingWhyMeText1: "Shipping and mailing packaging must not only represent the brand but also account for material characteristics and print production requirements.",
+
+ecommercePackagingWhyMeText2: "During the design process, I consider printing characteristics on corrugated cardboard, kraft cardboard, and other packaging materials, as well as CMYK and Pantone colors, bleeds, safe zones, fold lines, and structural dielines.",
+
+ecommercePackagingWhyMeText3: "This approach helps prepare graphic artwork for production and reduce the risk of technical errors during printing.",
+
+ecommercePackagingStructuralResponsibility: "The structural strength of the packaging and its suitability for transportation conditions are determined by the packaging manufacturer.",
+
+ecommercePackagingContactBrief: "Tell me about your business, products, packaging type, box dimensions, and preferred visual style.",
+
+ecommercePackagingContactMaterials: "If you have a logo, brand identity, structural dielines, packaging photographs, or technical requirements from your printer, please send them along with your project brief.",
+
+ecommercePackagingContactText: "I will help you develop your shipping and mailing packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -7011,6 +7151,76 @@ flexiblePackagingMandatoryInformationResponsibility: "Информацию о с
 flexiblePackagingContactBrief: "Расскажите о вашем продукте, типе гибкой упаковки, размерах и желаемом визуальном стиле. Если у вас есть логотип, фотографии упаковки, конструктивная развёртка, информация для маркировки или технические требования типографии, отправьте их вместе с заданием.",
 
 flexiblePackagingContactText: "Я помогу разработать дизайн гибкой упаковки и подготовить макеты к печати.",
+        // COMMON — ECOMMERCE PACKAGING DESIGN
+
+commonPackagingShippingBoxDesign: "Создание дизайна почтовых и транспортных коробок",
+commonPackagingCorrugatedCardboardDesign: "Разработка графического оформления упаковки из гофрокартона",
+commonPackagingBrandedShippingBagDesign: "Создание дизайна фирменных пакетов для отправки товаров",
+commonPackagingOnlineStoreDesign: "Разработка оформления упаковки для интернет-магазинов",
+commonPackagingBrandedTapeDesign: "Создание дизайна брендированной упаковочной ленты",
+commonPackagingInsertsThankYouCardsDesign: "Разработка оформления упаковочных вкладышей и карточек благодарности",
+commonPackagingBrandedStickerDesign: "Создание дизайна фирменных наклеек для упаковки",
+commonPackagingLogoContactsBrandElements: "Размещение логотипа, контактной информации и фирменных элементов",
+commonPackagingConsistentDifferentSizesDesign: "Создание единого оформления для различных размеров упаковки",
+commonPackagingBoxDielineAdaptation: "Адаптация дизайна к конструктивным развёрткам коробок",
+commonPackagingKraftCorrugatedPrintingConsideration: "Учёт особенностей печати на крафт-картоне и гофрокартоне",
+
+commonPackagingBrandedBoxesBagsMaterials: "Фирменное оформление коробок, пакетов и упаковочных материалов",
+commonPackagingRecognizableBrandVisualStyle: "Узнаваемый визуальный стиль в соответствии с брендом",
+commonPackagingThoughtfulLogoGraphicPlacement: "Продуманное размещение логотипа и графических элементов",
+commonPackagingConsistentShippingFormatsStyle: "Единый стиль для различных форматов отправлений",
+
+commonPackagingMarketplaceSellers: "Продавцы маркетплейсов",
+commonPackagingElectronicsAccessoriesSellers: "Компании, продающие электронику и аксессуары",
+commonPackagingCompaniesOwnDelivery: "Компании с собственной службой доставки",
+commonPackagingBrandsDevelopingOnlineSales: "Бренды, развивающие онлайн-продажи",
+commonPackagingCompaniesNeedingBrandedShipping: "Компании, которым необходима брендированная упаковка для отправлений",
+
+commonPackagingGraphicDesignPrepressExperience: "Я совмещаю графический дизайн с профессиональным опытом допечатной подготовки.",
+
+commonPackagingOptionalBrandedAccessoriesArtwork: "Макеты фирменных наклеек, ленты или вкладышей — при условии их заказа",
+commonPackagingOptionalCutFoldContours: "Отдельные технические контуры высечки и линии сгиба — при необходимости",
+commonPackagingAdditionalSizesByAgreement: "Дополнительные размеры упаковки при условии согласования серии",
+
+
+// ECOMMERCE PACKAGING DESIGN — SEO
+
+ecommercePackagingSeoTitle: "Дизайн почтовой и транспортной упаковки | Bogaturev Design",
+
+ecommercePackagingSeoDescription: "Дизайн почтовой и транспортной упаковки для интернет-магазинов. Брендирование коробок, пакетов, наклеек и упаковочных материалов с подготовкой к печати.",
+
+
+// ECOMMERCE PACKAGING DESIGN — CONTENT
+
+ecommercePackagingHeroTitle: "Дизайн транспортной и почтовой упаковки",
+
+ecommercePackagingSubtitle: "Разработка дизайна коробок, фирменных пакетов и упаковочных материалов для доставки товаров",
+
+ecommercePackagingProblemText1: "Ваш интернет-магазин или компания отправляет товары покупателям, но упаковка выглядит стандартно, не содержит фирменных элементов и не помогает повышать узнаваемость бренда?",
+
+ecommercePackagingProblemText2: "Я разработаю дизайн транспортной и почтовой упаковки, который подчеркнёт индивидуальность компании, создаст единый визуальный стиль и сделает получение заказа более запоминающимся.",
+
+ecommercePackagingProblemText3: "При разработке учитываю особенности упаковочных материалов, конструкцию коробок и требования печатного производства.",
+
+ecommercePackagingWorkConcept: "Разработка визуальной концепции фирменной упаковки для доставки",
+
+ecommercePackagingResultCustomDesign: "Индивидуальный дизайн транспортной и почтовой упаковки",
+
+ecommercePackagingResultRangeExpansion: "Возможность дальнейшего расширения линейки фирменной упаковки",
+
+ecommercePackagingWhyMeText1: "Транспортная и почтовая упаковка должна не только представлять бренд, но и учитывать особенности материалов и печатного производства.",
+
+ecommercePackagingWhyMeText2: "При разработке учитываю особенности печати на гофрокартоне, крафт-картоне и других упаковочных материалах, работу с CMYK и Pantone, вылеты, безопасные зоны, линии сгиба и конструктивные развёртки.",
+
+ecommercePackagingWhyMeText3: "Такой подход позволяет подготовить графическое оформление к производству и снизить риск технических ошибок при печати.",
+
+ecommercePackagingStructuralResponsibility: "При этом конструктивную прочность упаковки и её соответствие условиям транспортировки определяет производитель упаковки.",
+
+ecommercePackagingContactBrief: "Расскажите о вашем бизнесе, товарах, типе упаковки, размерах коробок и желаемом визуальном стиле.",
+
+ecommercePackagingContactMaterials: "Если у вас есть логотип, фирменный стиль, конструктивные развёртки, фотографии упаковки или технические требования типографии, отправьте их вместе с заданием.",
+
+ecommercePackagingContactText: "Я помогу разработать дизайн транспортной и почтовой упаковки и подготовить макеты к печати.",
         
         // GRAPHIC DESIGN — SEO
 
