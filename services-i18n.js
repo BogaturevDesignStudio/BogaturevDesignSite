@@ -1191,6 +1191,79 @@ implementationWhyMeText1: "Я не просто переношу логотип 
 implementationWhyMeText2: "Завдяки досвіду в графічному дизайні та додрукарській підготовці можу адаптувати фірмовий стиль для поліграфії, упаковки, реклами, корпоративної документації та цифрового середовища.",
 
 implementationContactText: "Розкажіть, які матеріали потрібно оформити у фірмовому стилі. Надішліть логотип, брендбук або наявні елементи айдентики. Я допоможу адаптувати фірмовий стиль для практичного використання в друці, рекламі та цифровому середовищі.",
+        // COMMON — MARKETPLACE DESIGN
+
+commonBackToMarketplace: "Назад до послуг дизайну для маркетплейсів",
+
+commonProductListingCreation: "Створення Product Listing Design",
+commonProductMainImageDevelopment: "Розробка головного зображення товару",
+commonProductInfographicCreation: "Створення товарної інфографіки",
+commonProductBenefitsFeaturesVisualization: "Візуалізація переваг і характеристик продукції",
+commonAdditionalProductImagesDevelopment: "Розробка додаткових зображень товару",
+commonProductKeyFeaturesHighlighting: "Виділення ключових особливостей продукту",
+commonTypographyColorsGraphicsSelection: "Добір типографіки, кольорів і графічних елементів",
+commonListingConsistentVisualStyleCreation: "Створення єдиного візуального стилю картки",
+commonMarketplaceDesignAdaptation: "Адаптація дизайну до вимог маркетплейсу",
+commonImagesPreparationForUpload: "Підготовка зображень для завантаження",
+
+commonAttractiveProductPresentation: "Привабливу візуальну презентацію продукції",
+commonClearInformationStructure: "Зрозумілу структуру інформації",
+commonBenefitsFeaturesInfographics: "Інфографіку з перевагами та характеристиками",
+commonAdditionalProductImages: "Додаткові зображення товару",
+commonConsistentImageVisualStyle: "Єдиний візуальний стиль усіх зображень",
+commonMarketplaceRequirementsDesign: "Дизайн з урахуванням вимог маркетплейсу",
+commonReadyPublicationFiles: "Готові файли для публікації",
+
+commonOtherMarketplaces: "Інші міжнародні та локальні маркетплейси",
+
+commonProductElectronicsAccessories: "Електроніка та аксесуари",
+commonProductCosmeticsCare: "Косметика та засоби догляду",
+commonProductClothingAccessories: "Одяг та аксесуари",
+commonProductHomeGoods: "Товари для дому",
+commonProductToolsEquipment: "Інструменти та обладнання",
+commonProductSportsGoods: "Спортивні товари",
+commonProductChildrenGoods: "Дитячі товари",
+commonProductFood: "Продукти харчування",
+commonProductPetGoods: "Товари для тварин",
+commonOtherProductCategories: "Інші категорії товарів",
+
+commonInfographics: "Інфографіка",
+commonProductBenefitsImages: "Зображення з перевагами продукції",
+commonProductFeaturesImages: "Зображення з характеристиками товару",
+commonOptionalBrandGraphicElements: "Фірмові графічні елементи — за потреби",
+commonMarketplaceUploadReadyFiles: "Файли, підготовлені для завантаження на маркетплейс",
+
+commonImagePackageAgreement: "Кількість зображень, їхні формати та склад готового комплекту узгоджуються перед початком роботи.",
+
+
+// PRODUCT LISTING — SEO
+
+listingSeoTitle: "Дизайн карток товарів для маркетплейсів | Bogaturev Design",
+
+listingSeoDescription: "Дизайн карток товарів для Amazon, Etsy, eBay, Rozetka та Prom. Головні й додаткові зображення, інфографіка, оформлення переваг товару та підготовка файлів.",
+
+
+// PRODUCT LISTING — CONTENT
+
+listingSubtitle: "Розробка візуального оформлення карток товарів для маркетплейсів з урахуванням особливостей продукції та вимог торговельних платформ",
+
+listingProblemText1: "Картка товару виглядає недостатньо професійно, інформація складно сприймається, а візуальне оформлення не вирізняє продукт серед конкурентів?",
+
+listingProblemText2: "Я розроблю дизайн картки товару з продуманою композицією, візуальною ієрархією та акцентом на ключових перевагах продукції.",
+
+listingProblemText3: "Дизайн буде адаптований до вимог конкретного маркетплейсу та особливостей вашого товару.",
+
+listingWorkConcept: "Розробка концепції дизайну картки товару",
+
+listingResultProfessionalDesign: "Професійно оформлену картку товару",
+
+listingWhyMeText1: "Я створюю дизайн картки товару не просто як набір привабливих зображень, а як цілісну візуальну систему, яка допомагає покупцеві швидко зрозуміти особливості та переваги продукції.",
+
+listingWhyMeText2: "Під час розробки враховую композицію, візуальну ієрархію, типографіку, кольори, особливості товару та вимоги конкретного маркетплейсу.",
+
+listingWhyMeText3: "Завдяки досвіду в графічному дизайні та підготовці матеріалів до публікації можу створити не лише привабливе оформлення, а й правильно підготовлені файли для подальшого використання.",
+
+listingContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я розроблю дизайн картки товару, який допоможе представити продукцію зрозуміло, сучасно та привабливо.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2651,6 +2724,79 @@ implementationWhyMeText1: "I do more than simply apply a logo and brand colors t
 implementationWhyMeText2: "With experience in graphic design and prepress, I can adapt your brand identity for printed materials, packaging, advertising, corporate documentation and digital environments.",
 
 implementationContactText: "Tell me which materials need to be designed in your brand's visual style. Send me your logo, brand guidelines or existing visual identity elements. I will help adapt your brand identity for practical use in print, advertising and digital environments.",
+        // COMMON — MARKETPLACE DESIGN
+
+commonBackToMarketplace: "Back to marketplace design services",
+
+commonProductListingCreation: "Product listing design creation",
+commonProductMainImageDevelopment: "Development of the main product image",
+commonProductInfographicCreation: "Creation of product infographics",
+commonProductBenefitsFeaturesVisualization: "Visualization of product benefits and features",
+commonAdditionalProductImagesDevelopment: "Development of additional product images",
+commonProductKeyFeaturesHighlighting: "Highlighting key product features",
+commonTypographyColorsGraphicsSelection: "Selection of typography, colors and graphic elements",
+commonListingConsistentVisualStyleCreation: "Creation of a consistent visual style for the product listing",
+commonMarketplaceDesignAdaptation: "Design adaptation to marketplace requirements",
+commonImagesPreparationForUpload: "Preparation of images for upload",
+
+commonAttractiveProductPresentation: "An attractive visual product presentation",
+commonClearInformationStructure: "A clear information structure",
+commonBenefitsFeaturesInfographics: "Infographics highlighting product benefits and features",
+commonAdditionalProductImages: "Additional product images",
+commonConsistentImageVisualStyle: "A consistent visual style across all images",
+commonMarketplaceRequirementsDesign: "Design tailored to marketplace requirements",
+commonReadyPublicationFiles: "Files ready for publication",
+
+commonOtherMarketplaces: "Other international and local marketplaces",
+
+commonProductElectronicsAccessories: "Electronics and accessories",
+commonProductCosmeticsCare: "Cosmetics and personal care products",
+commonProductClothingAccessories: "Clothing and accessories",
+commonProductHomeGoods: "Home goods",
+commonProductToolsEquipment: "Tools and equipment",
+commonProductSportsGoods: "Sporting goods",
+commonProductChildrenGoods: "Children's products",
+commonProductFood: "Food products",
+commonProductPetGoods: "Pet products",
+commonOtherProductCategories: "Other product categories",
+
+commonInfographics: "Infographics",
+commonProductBenefitsImages: "Images highlighting product benefits",
+commonProductFeaturesImages: "Images highlighting product features",
+commonOptionalBrandGraphicElements: "Branded graphic elements if required",
+commonMarketplaceUploadReadyFiles: "Files prepared for marketplace upload",
+
+commonImagePackageAgreement: "The number of images, their formats and the contents of the final package are agreed upon before work begins.",
+
+
+// PRODUCT LISTING — SEO
+
+listingSeoTitle: "Product Listing Design for Marketplaces | Bogaturev Design",
+
+listingSeoDescription: "Product listing design for Amazon, Etsy, eBay, Rozetka and Prom. Main and additional product images, infographics, product benefit presentation and file preparation.",
+
+
+// PRODUCT LISTING — CONTENT
+
+listingSubtitle: "Visual design of product listings for marketplaces, taking into account product characteristics and marketplace requirements",
+
+listingProblemText1: "Does your product listing look unprofessional, present information that is difficult to understand or fail to distinguish your product from competitors?",
+
+listingProblemText2: "I will develop a product listing design with a carefully planned composition, clear visual hierarchy and emphasis on the key benefits of your product.",
+
+listingProblemText3: "The design will be adapted to the requirements of the specific marketplace and the characteristics of your product.",
+
+listingWorkConcept: "Development of a product listing design concept",
+
+listingResultProfessionalDesign: "A professionally designed product listing",
+
+listingWhyMeText1: "I approach product listing design not simply as a collection of attractive images but as a cohesive visual system that helps customers quickly understand product features and benefits.",
+
+listingWhyMeText2: "During the design process, I consider composition, visual hierarchy, typography, colors, product characteristics and the requirements of the specific marketplace.",
+
+listingWhyMeText3: "With experience in graphic design and preparing materials for publication, I can create attractive visuals and properly prepared files for future use.",
+
+listingContactText: "Tell me about your product and the marketplace where you plan to sell it. I will develop a product listing design that presents your product in a clear, modern and attractive way.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -4111,6 +4257,79 @@ implementationWhyMeText1: "Я не просто переношу логотип 
 implementationWhyMeText2: "Благодаря опыту в графическом дизайне и допечатной подготовке могу адаптировать фирменный стиль для полиграфии, упаковки, рекламы, корпоративной документации и цифровой среды.",
 
 implementationContactText: "Расскажите, какие материалы необходимо оформить в фирменном стиле. Пришлите логотип, брендбук или существующие элементы айдентики. Я помогу адаптировать фирменный стиль для практического использования в печати, рекламе и цифровой среде.",
+        // COMMON — MARKETPLACE DESIGN
+
+commonBackToMarketplace: "Назад к услугам дизайна для маркетплейсов",
+
+commonProductListingCreation: "Создание Product Listing Design",
+commonProductMainImageDevelopment: "Разработка главного изображения товара",
+commonProductInfographicCreation: "Создание товарной инфографики",
+commonProductBenefitsFeaturesVisualization: "Визуализация преимуществ и характеристик продукции",
+commonAdditionalProductImagesDevelopment: "Разработка дополнительных изображений товара",
+commonProductKeyFeaturesHighlighting: "Выделение ключевых особенностей продукта",
+commonTypographyColorsGraphicsSelection: "Подбор типографики, цветов и графических элементов",
+commonListingConsistentVisualStyleCreation: "Создание единого визуального стиля карточки",
+commonMarketplaceDesignAdaptation: "Адаптация дизайна к требованиям маркетплейса",
+commonImagesPreparationForUpload: "Подготовка изображений для загрузки",
+
+commonAttractiveProductPresentation: "Привлекательную визуальную презентацию продукции",
+commonClearInformationStructure: "Понятную структуру информации",
+commonBenefitsFeaturesInfographics: "Инфографику с преимуществами и характеристиками",
+commonAdditionalProductImages: "Дополнительные изображения товара",
+commonConsistentImageVisualStyle: "Единый визуальный стиль всех изображений",
+commonMarketplaceRequirementsDesign: "Дизайн с учётом требований маркетплейса",
+commonReadyPublicationFiles: "Готовые файлы для публикации",
+
+commonOtherMarketplaces: "Другие международные и локальные маркетплейсы",
+
+commonProductElectronicsAccessories: "Электроника и аксессуары",
+commonProductCosmeticsCare: "Косметика и средства ухода",
+commonProductClothingAccessories: "Одежда и аксессуары",
+commonProductHomeGoods: "Товары для дома",
+commonProductToolsEquipment: "Инструменты и оборудование",
+commonProductSportsGoods: "Спортивные товары",
+commonProductChildrenGoods: "Детские товары",
+commonProductFood: "Продукты питания",
+commonProductPetGoods: "Товары для животных",
+commonOtherProductCategories: "Другие категории товаров",
+
+commonInfographics: "Инфографика",
+commonProductBenefitsImages: "Изображения с преимуществами продукции",
+commonProductFeaturesImages: "Изображения с характеристиками товара",
+commonOptionalBrandGraphicElements: "Фирменные графические элементы — при необходимости",
+commonMarketplaceUploadReadyFiles: "Файлы, подготовленные для загрузки на маркетплейс",
+
+commonImagePackageAgreement: "Количество изображений, их форматы и состав готового комплекта согласовываются перед началом работы.",
+
+
+// PRODUCT LISTING — SEO
+
+listingSeoTitle: "Дизайн карточек товаров для маркетплейсов | Bogaturev Design",
+
+listingSeoDescription: "Дизайн карточек товаров для Amazon, Etsy, eBay, Rozetka и Prom. Главные и дополнительные изображения, инфографика, оформление преимуществ товара и подготовка файлов.",
+
+
+// PRODUCT LISTING — CONTENT
+
+listingSubtitle: "Разработка визуального оформления карточек товаров для маркетплейсов с учётом особенностей продукции и требований торговых платформ",
+
+listingProblemText1: "Карточка товара выглядит недостаточно профессионально, информация сложно воспринимается, а визуальное оформление не выделяет продукт среди конкурентов?",
+
+listingProblemText2: "Я разработаю дизайн карточки товара с продуманной композицией, визуальной иерархией и акцентом на ключевых преимуществах продукции.",
+
+listingProblemText3: "Дизайн будет адаптирован к требованиям конкретного маркетплейса и особенностям вашего товара.",
+
+listingWorkConcept: "Разработка концепции дизайна карточки товара",
+
+listingResultProfessionalDesign: "Профессионально оформленную карточку товара",
+
+listingWhyMeText1: "Я создаю дизайн карточки товара не просто как набор привлекательных изображений, а как целостную визуальную систему, которая помогает покупателю быстро понять особенности и преимущества продукции.",
+
+listingWhyMeText2: "При разработке учитываю композицию, визуальную иерархию, типографику, цвета, особенности товара и требования конкретного маркетплейса.",
+
+listingWhyMeText3: "Благодаря опыту в графическом дизайне и подготовке материалов к публикации могу создать не только привлекательное оформление, но и правильно подготовленные файлы для дальнейшего использования.",
+
+listingContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я разработаю дизайн карточки товара, который поможет представить продукцию понятно, современно и привлекательно.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
