@@ -62,7 +62,7 @@ const priceTranslations = {
     priceWebDescription: "Сучасні адаптивні сайти з унікальним дизайном, анімаціями та необхідним функціоналом.",
     priceWebValue: "від 8 000 грн",
 
-
+priceMenuButton: "Відкрити меню",
     // ДОДАТКОВІ РОБОТИ
 
     priceAdditionalTitle: "Додаткові роботи",
@@ -178,7 +178,7 @@ const priceTranslations = {
     priceWebDescription: "Modern responsive websites with custom designs, animations and essential functionality.",
     priceWebValue: "from 8,000 UAH",
 
-
+priceMenuButton: "Open menu",
     // ADDITIONAL SERVICES
 
     priceAdditionalTitle: "Additional Services",
@@ -294,7 +294,7 @@ const priceTranslations = {
     priceWebDescription: "Современные адаптивные сайты с уникальным дизайном, анимациями и необходимым функционалом.",
     priceWebValue: "от 8 000 грн",
 
-
+priceMenuButton: "Открыть меню",
     // ДОПОЛНИТЕЛЬНЫЕ РАБОТЫ
 
     priceAdditionalTitle: "Дополнительные работы",
@@ -381,7 +381,18 @@ function setPriceLanguage(lang) {
     }
 
   });
+document.querySelectorAll("[data-i18n-aria]").forEach(element => {
 
+    const key = element.dataset.i18nAria;
+    const translation = dictionary[key];
+
+    if (typeof translation === "string") {
+
+      element.setAttribute("aria-label", translation);
+
+    }
+
+  });
   localStorage.setItem("lang", lang);
 
 }
