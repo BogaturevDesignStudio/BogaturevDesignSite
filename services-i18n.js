@@ -1573,6 +1573,64 @@ marketplaceStoreWhyMeText3: "Завдяки досвіду в графічном
 marketplaceStorePackageAgreement: "Кількість графічних елементів, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
 
 marketplaceStoreContactText: "Розкажіть про ваш магазин, маркетплейс і товари, які необхідно представити. Я допоможу створити єдиний візуальний стиль і підготувати графічні матеріали для оформлення магазину.",
+        // COMMON — MULTIPLE PRODUCT LISTING DESIGN
+
+commonMainProductImagesDesign: "Дизайн головних зображень продукції",
+commonProductListingInfographicsCreation: "Створення інфографіки для карток товарів",
+commonProductBenefitsVisualPresentation: "Візуальна презентація переваг продукції",
+commonProductTechnicalInformationDesign: "Оформлення характеристик і технічної інформації",
+commonComparisonInformationSlidesCreation: "Створення порівняльних та інформаційних слайдів",
+commonAdvertisingPromotionalImagesDesign: "Дизайн рекламних і промозображень",
+commonProductPhotoEditingRetouching: "Обробка та ретуш фотографій продукції",
+commonProductRangeDesignAdaptation: "Адаптація дизайну до різних товарів однієї лінійки",
+commonConsistentColorTypographySystemCreation: "Створення єдиної кольорової та типографічної системи",
+commonMarketplaceRequirementsImagesPreparation: "Підготовка зображень відповідно до вимог маркетплейсу",
+
+commonProfessionalIndividualProductDesign: "Професійне оформлення кожного товару",
+commonClearProductBenefitsSpecificationsPresentation: "Зрозумілу презентацію переваг і характеристик продукції",
+commonConsistentColorTypographySystem: "Узгоджену кольорову та типографічну систему",
+commonProductModelsVariantsDesignAdaptation: "Адаптацію дизайну до різних моделей і варіантів продукції",
+commonSourceFilesFurtherUseByAgreement: "Вихідні файли для подальшого використання — за домовленістю",
+
+commonBrandsWithLargeProductRange: "Бренди з великою лінійкою продукції",
+commonCompaniesLaunchingNewProductRange: "Компанії, які запускають нову серію товарів",
+commonSellersSeekingConsistentListingDesign: "Продавці, які прагнуть привести картки товарів до єдиного стилю",
+
+commonUnifiedVisualConcept: "Єдина візуальна концепція",
+commonProductBenefitsSpecificationsDesign: "Оформлення переваг і характеристик",
+commonIndividualProductDesignAdaptation: "Адаптація дизайну до кожного товару",
+
+
+// MULTIPLE PRODUCT LISTING — SEO
+
+multipleListingSeoTitle: "Дизайн серії карток товарів для маркетплейсів | Bogaturev Design",
+
+multipleListingSeoDescription: "Дизайн серії карток товарів для Amazon, Rozetka, Prom, Etsy та eBay. Єдиний стиль лінійки продукції, інфографіка, оформлення характеристик і підготовка зображень.",
+
+
+// MULTIPLE PRODUCT LISTING — CONTENT
+
+multipleListingSubtitle: "Розробка єдиного візуального стилю карток товарів для професійного представлення всієї лінійки продукції на маркетплейсах",
+
+multipleListingProblemText1: "Картки товарів однієї лінійки виглядають по-різному, не мають єдиного стилю або візуально губляться серед пропозицій конкурентів?",
+
+multipleListingProblemText2: "Я розроблю серію карток товарів у єдиній візуальній системі, щоб продукція сприймалася як частина одного бренду, а покупці могли легше орієнтуватися в асортименті.",
+
+multipleListingWorkConcept: "Розробка єдиного стилю серії карток товарів",
+
+multipleListingResultVisualStyle: "Єдиний візуальний стиль усієї серії карток",
+
+multipleListingResultUnifiedRange: "Картки, візуально об'єднані в одну лінійку",
+
+multipleListingWhyMeText1: "Під час розробки серії карток важливо зберегти єдиний стиль, але водночас зробити кожен товар візуально зрозумілим і самостійним.",
+
+multipleListingWhyMeText2: "Я створюю спільну систему дизайну, яку можна послідовно застосовувати до всієї лінійки продукції з урахуванням особливостей кожного окремого товару.",
+
+multipleListingWhyMeText3: "Завдяки досвіду в графічному дизайні та додрукарській підготовці враховую композицію, типографіку, кольори, якість зображень і технічні вимоги платформи. Це допомагає створювати привабливі та технічно підготовлені картки товарів.",
+
+multipleListingPackageAgreement: "Кількість товарів, зображень для кожної картки, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
+
+multipleListingContactText: "Розкажіть про вашу лінійку товарів і маркетплейс, на якому плануєте їх розміщувати. Я розроблю єдину систему дизайну карток, яка допоможе професійно та послідовно представити всю серію продукції.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3415,6 +3473,64 @@ marketplaceStoreWhyMeText3: "With experience in graphic design and prepress, I c
 marketplaceStorePackageAgreement: "The number of graphic elements, file formats and contents of the final package are agreed upon before work begins.",
 
 marketplaceStoreContactText: "Tell me about your store, marketplace and the products you need to showcase. I will help create a consistent visual style and prepare graphic materials for your storefront.",
+        // COMMON — MULTIPLE PRODUCT LISTING DESIGN
+
+commonMainProductImagesDesign: "Design of main product images",
+commonProductListingInfographicsCreation: "Creation of infographics for product listings",
+commonProductBenefitsVisualPresentation: "Visual presentation of product benefits",
+commonProductTechnicalInformationDesign: "Visual presentation of specifications and technical information",
+commonComparisonInformationSlidesCreation: "Creation of comparison and informational slides",
+commonAdvertisingPromotionalImagesDesign: "Design of advertising and promotional images",
+commonProductPhotoEditingRetouching: "Product photo editing and retouching",
+commonProductRangeDesignAdaptation: "Design adaptation across products within the same range",
+commonConsistentColorTypographySystemCreation: "Creation of a consistent color and typography system",
+commonMarketplaceRequirementsImagesPreparation: "Image preparation according to marketplace requirements",
+
+commonProfessionalIndividualProductDesign: "Professional visual design for each product",
+commonClearProductBenefitsSpecificationsPresentation: "A clear presentation of product benefits and specifications",
+commonConsistentColorTypographySystem: "A consistent color and typography system",
+commonProductModelsVariantsDesignAdaptation: "Design adaptation for different product models and variants",
+commonSourceFilesFurtherUseByAgreement: "Source files for further use as agreed",
+
+commonBrandsWithLargeProductRange: "Brands with extensive product ranges",
+commonCompaniesLaunchingNewProductRange: "Companies launching a new product range",
+commonSellersSeekingConsistentListingDesign: "Sellers looking to establish a consistent style across their product listings",
+
+commonUnifiedVisualConcept: "A unified visual concept",
+commonProductBenefitsSpecificationsDesign: "Visual presentation of benefits and specifications",
+commonIndividualProductDesignAdaptation: "Design adaptation for each product",
+
+
+// MULTIPLE PRODUCT LISTING — SEO
+
+multipleListingSeoTitle: "Product Listing Design for Product Ranges | Bogaturev Design",
+
+multipleListingSeoDescription: "Product listing design for Amazon, Rozetka, Prom, Etsy and eBay. Consistent visual styling across product ranges, infographics, specification graphics and image preparation.",
+
+
+// MULTIPLE PRODUCT LISTING — CONTENT
+
+multipleListingSubtitle: "Development of a consistent visual style across product listings to professionally present an entire product range on marketplaces",
+
+multipleListingProblemText1: "Do product listings within the same range look inconsistent, lack a unified visual style or get lost among competing offers?",
+
+multipleListingProblemText2: "I will design a series of product listings within a unified visual system so that your products are recognizable as part of the same brand and customers can navigate your product range more easily.",
+
+multipleListingWorkConcept: "Development of a consistent style across a series of product listings",
+
+multipleListingResultVisualStyle: "A consistent visual style across the entire series of product listings",
+
+multipleListingResultUnifiedRange: "Product listings visually connected as a single product range",
+
+multipleListingWhyMeText1: "When designing a series of product listings, it is important to maintain a consistent style while ensuring that each product remains visually clear and distinct.",
+
+multipleListingWhyMeText2: "I create a shared design system that can be consistently applied across the entire product range while taking the characteristics of each individual product into account.",
+
+multipleListingWhyMeText3: "With experience in graphic design and prepress, I consider composition, typography, colors, image quality and the technical requirements of the platform. This helps create attractive and technically prepared product listings.",
+
+multipleListingPackageAgreement: "The number of products, images per listing, file formats and contents of the final package are agreed upon before work begins.",
+
+multipleListingContactText: "Tell me about your product range and the marketplace where you plan to publish your listings. I will develop a unified listing design system that helps present your entire product range professionally and consistently.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5256,7 +5372,65 @@ marketplaceStoreWhyMeText3: "Благодаря опыту в графическ
 
 marketplaceStorePackageAgreement: "Количество графических элементов, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
 
-marketplaceStoreContactText: "Расскажите о вашем магазине, маркетплейсе и товарах, которые необходимо представить. Я помогу создать единый визуальный стиль и подготовить графические материалы для оформления магазина.",
+marketplaceStoreContactText: "Расскажите о вашем магазине, маркетплейсе и товарах, которые необходимо представить. Я помогу создать единый визуальный стиль и подготовить графические материалы для оформления магазина.",// COMMON — MULTIPLE PRODUCT LISTING DESIGN
+
+commonMainProductImagesDesign: "Дизайн главных изображений продукции",
+commonProductListingInfographicsCreation: "Создание инфографики для карточек товаров",
+commonProductBenefitsVisualPresentation: "Визуальная презентация преимуществ продукции",
+commonProductTechnicalInformationDesign: "Оформление характеристик и технической информации",
+commonComparisonInformationSlidesCreation: "Создание сравнительных и информационных слайдов",
+commonAdvertisingPromotionalImagesDesign: "Дизайн рекламных и промоизображений",
+commonProductPhotoEditingRetouching: "Обработка и ретушь фотографий продукции",
+commonProductRangeDesignAdaptation: "Адаптация дизайна под разные товары одной линейки",
+commonConsistentColorTypographySystemCreation: "Создание единой цветовой и типографической системы",
+commonMarketplaceRequirementsImagesPreparation: "Подготовка изображений в соответствии с требованиями маркетплейса",
+
+commonProfessionalIndividualProductDesign: "Профессиональное оформление каждого товара",
+commonClearProductBenefitsSpecificationsPresentation: "Понятную презентацию преимуществ и характеристик продукции",
+commonConsistentColorTypographySystem: "Согласованную цветовую и типографическую систему",
+commonProductModelsVariantsDesignAdaptation: "Адаптацию дизайна под разные модели и варианты продукции",
+commonSourceFilesFurtherUseByAgreement: "Исходные файлы для дальнейшего использования — по договорённости",
+
+commonBrandsWithLargeProductRange: "Бренды с большой линейкой продукции",
+commonCompaniesLaunchingNewProductRange: "Компании, которые запускают новую серию товаров",
+commonSellersSeekingConsistentListingDesign: "Продавцы, стремящиеся привести карточки товаров к единому стилю",
+
+commonUnifiedVisualConcept: "Единая визуальная концепция",
+commonProductBenefitsSpecificationsDesign: "Оформление преимуществ и характеристик",
+commonIndividualProductDesignAdaptation: "Адаптация дизайна под каждый товар",
+
+
+// MULTIPLE PRODUCT LISTING — SEO
+
+multipleListingSeoTitle: "Дизайн серии карточек товаров для маркетплейсов | Bogaturev Design",
+
+multipleListingSeoDescription: "Дизайн серии карточек товаров для Amazon, Rozetka, Prom, Etsy и eBay. Единый стиль линейки продукции, инфографика, оформление характеристик и подготовка изображений.",
+
+
+// MULTIPLE PRODUCT LISTING — CONTENT
+
+multipleListingSubtitle: "Разработка единого визуального стиля карточек товаров для профессионального представления всей линейки продукции на маркетплейсах",
+
+multipleListingProblemText1: "Карточки товаров одной линейки выглядят по-разному, не имеют единого стиля или визуально теряются среди предложений конкурентов?",
+
+multipleListingProblemText2: "Я разработаю серию карточек товаров в единой визуальной системе, чтобы продукция воспринималась как часть одного бренда, а покупатели могли легче ориентироваться в ассортименте.",
+
+multipleListingWorkConcept: "Разработка единого стиля серии карточек товаров",
+
+multipleListingResultVisualStyle: "Единый визуальный стиль всей серии карточек",
+
+multipleListingResultUnifiedRange: "Карточки, визуально объединённые в одну линейку",
+
+multipleListingWhyMeText1: "При разработке серии карточек важно сохранить единый стиль, но при этом сделать каждый товар визуально понятным и самостоятельным.",
+
+multipleListingWhyMeText2: "Я создаю общую систему дизайна, которую можно последовательно применять ко всей линейке продукции с учётом особенностей каждого отдельного товара.",
+
+multipleListingWhyMeText3: "Благодаря опыту в графическом дизайне и допечатной подготовке учитываю композицию, типографику, цвета, качество изображений и технические требования платформы. Это помогает создавать привлекательные и технически подготовленные карточки товаров.",
+
+multipleListingPackageAgreement: "Количество товаров, изображений для каждой карточки, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
+
+multipleListingContactText: "Расскажите о вашей линейке товаров и маркетплейсе, на котором планируете их размещать. Я разработаю единую систему дизайна карточек, которая поможет профессионально и последовательно представить всю серию продукции.",
+        
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
