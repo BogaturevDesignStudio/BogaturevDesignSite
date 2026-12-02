@@ -656,6 +656,70 @@ labelPrepressWhyMeText3: "Це допомагає зменшити ризик в
 labelPrepressCommonProblems: "Поширені проблеми з етикетками",
 
 labelPrepressContactText: "Надішліть мені макет етикетки та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
+        // COMMON — LARGE FORMAT PREPRESS
+
+commonDimensionsScaleSetup: "Перевірка та налаштування розмірів і масштабу",
+commonColorSpacesProfilesCheck: "Перевірка колірних просторів і профілів відповідно до вимог друкарні",
+commonFontsVectorElementsCheck: "Перевірка шрифтів і векторних елементів",
+commonPdfOtherFormatsPreparation: "Підготовка PDF або іншого формату відповідно до вимог виробництва",
+
+// COMMON — LARGE FORMAT RESULTS
+
+commonCheckedDimensionsScale: "Перевірені розміри та масштаб",
+commonOptimizedImageParameters: "Оптимізовані параметри зображень",
+commonFilePrinterRequirements: "Файл відповідно до вимог друкарні",
+
+// COMMON — ADVERTISING PRODUCTS
+
+commonAdvertisingBanners: "Рекламні банери",
+commonPosters: "Плакати та постери",
+commonRollUpStands: "Roll-Up стенди",
+commonSelfAdhesiveFilm: "Самоклейна плівка",
+commonAdvertisingSigns: "Рекламні вивіски",
+commonLightboxes: "Лайтбокси",
+commonInformationSigns: "Інформаційні таблички",
+commonLargeFormatStickers: "Великоформатні наліпки",
+commonExhibitionStands: "Виставкові стенди",
+
+// COMMON — ARTWORK ERRORS
+
+commonArtworkErrors: "Поширені помилки в макетах",
+commonIncorrectColorSpaceProfile: "Невідповідний колірний простір або профіль",
+commonIncorrectScale: "Неправильно заданий масштаб",
+commonElementsTooCloseToEdges: "Важливі елементи розташовані надто близько до країв",
+commonMissingMountingZones: "Не враховані зони для кріплення та монтажу",
+
+// LARGE FORMAT — SEO
+
+largeFormatSeoTitle: "Підготовка макетів для широкоформатного друку | Bogaturev Design",
+
+largeFormatSeoDescription: "Професійна підготовка макетів для широкоформатного друку: банери, вивіски, плівка, Roll-Up, постери. Перевірка розмірів, масштабу, кольорів і PDF-файлів.",
+
+// LARGE FORMAT — CONTENT
+
+largeFormatHeroTitle: "Підготовка макетів для широкоформатного друку",
+
+largeFormatSubtitle: "Професійна додрукарська підготовка банерів, вивісок та рекламної продукції",
+
+largeFormatProblemText1: "Друкарня не приймає макет? Після друку зображення виглядає нечітким, кольори відрізняються від очікуваних або важливі елементи потрапляють під обріз?",
+
+largeFormatProblemText2: "Причиною можуть бути неправильні розміри, масштаб, недостатня роздільна здатність зображень або некоректні параметри файлу.",
+
+largeFormatProblemText3: "Я перевірю макет і підготую його відповідно до технічних вимог широкоформатного виробництва.",
+
+largeFormatWorkMounting: "Врахування місць встановлення люверсів, кишень та інших елементів кріплення",
+
+largeFormatResultArtwork: "Макет, підготовлений для широкоформатного друку",
+
+largeFormatResultMountingZones: "Врахування технічних зон для монтажу та обробки",
+
+largeFormatOtherProducts: "Інша широкоформатна рекламна продукція",
+
+largeFormatWhyMeText2: "Під час підготовки широкоформатної продукції враховую масштаб, роздільну здатність зображень, колірні параметри, припуски та особливості подальшого монтажу.",
+
+largeFormatWhyMeText3: "Моє завдання — підготувати файл так, щоб зменшити ризик технічних помилок і зайвих витрат під час виробництва.",
+
+largeFormatContactText: "Надішліть мені макет, необхідні розміри та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його для широкоформатного друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1581,6 +1645,70 @@ labelPrepressWhyMeText3: "This helps reduce the risk of artwork rejection by the
 labelPrepressCommonProblems: "Common Label Artwork Problems",
 
 labelPrepressContactText: "Send me your label artwork and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
+        // COMMON — LARGE FORMAT PREPRESS
+
+commonDimensionsScaleSetup: "Checking and adjusting dimensions and scale",
+commonColorSpacesProfilesCheck: "Checking color spaces and profiles according to printing company requirements",
+commonFontsVectorElementsCheck: "Checking fonts and vector elements",
+commonPdfOtherFormatsPreparation: "Preparation of PDF or other file formats according to production requirements",
+
+// COMMON — LARGE FORMAT RESULTS
+
+commonCheckedDimensionsScale: "Verified dimensions and scale",
+commonOptimizedImageParameters: "Optimized image settings",
+commonFilePrinterRequirements: "A file prepared according to printing company requirements",
+
+// COMMON — ADVERTISING PRODUCTS
+
+commonAdvertisingBanners: "Advertising banners",
+commonPosters: "Posters",
+commonRollUpStands: "Roll-up banner stands",
+commonSelfAdhesiveFilm: "Self-adhesive film",
+commonAdvertisingSigns: "Advertising signage",
+commonLightboxes: "Lightboxes",
+commonInformationSigns: "Information signs",
+commonLargeFormatStickers: "Large-format stickers",
+commonExhibitionStands: "Exhibition stands",
+
+// COMMON — ARTWORK ERRORS
+
+commonArtworkErrors: "Common Artwork Errors",
+commonIncorrectColorSpaceProfile: "Unsuitable color space or profile",
+commonIncorrectScale: "Incorrect artwork scale",
+commonElementsTooCloseToEdges: "Important elements positioned too close to the edges",
+commonMissingMountingZones: "Missing allowances for mounting and installation",
+
+// LARGE FORMAT — SEO
+
+largeFormatSeoTitle: "Large-Format Print Preparation | Bogaturev Design",
+
+largeFormatSeoDescription: "Professional artwork preparation for large-format printing: banners, signage, adhesive film, roll-up stands and posters. Checking dimensions, scale, colors and PDF files.",
+
+// LARGE FORMAT — CONTENT
+
+largeFormatHeroTitle: "Artwork Preparation for Large-Format Printing",
+
+largeFormatSubtitle: "Professional prepress preparation of banners, signage and advertising materials",
+
+largeFormatProblemText1: "Is your printing company rejecting your artwork? Does the printed image look blurry, do colors differ from expectations, or are important elements being trimmed off?",
+
+largeFormatProblemText2: "This may be caused by incorrect dimensions, scale, insufficient image resolution or incorrect file settings.",
+
+largeFormatProblemText3: "I will check your artwork and prepare it according to the technical requirements of large-format print production.",
+
+largeFormatWorkMounting: "Accounting for the placement of eyelets, pole pockets and other mounting elements",
+
+largeFormatResultArtwork: "Artwork prepared for large-format printing",
+
+largeFormatResultMountingZones: "Allowance for technical areas required for installation and finishing",
+
+largeFormatOtherProducts: "Other large-format advertising products",
+
+largeFormatWhyMeText2: "When preparing large-format artwork, I take into account scale, image resolution, color settings, allowances and subsequent installation requirements.",
+
+largeFormatWhyMeText3: "My goal is to prepare the file in a way that reduces the risk of technical errors and unnecessary production costs.",
+
+largeFormatContactText: "Send me your artwork, the required dimensions and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for large-format printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -2506,6 +2634,70 @@ labelPrepressWhyMeText3: "Это помогает снизить риск отк
 labelPrepressCommonProblems: "Распространённые проблемы с этикетками",
 
 labelPrepressContactText: "Пришлите мне макет этикетки и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
+        // COMMON — LARGE FORMAT PREPRESS
+
+commonDimensionsScaleSetup: "Проверка и настройка размеров и масштаба",
+commonColorSpacesProfilesCheck: "Проверка цветовых пространств и профилей в соответствии с требованиями типографии",
+commonFontsVectorElementsCheck: "Проверка шрифтов и векторных элементов",
+commonPdfOtherFormatsPreparation: "Подготовка PDF или другого формата в соответствии с требованиями производства",
+
+// COMMON — LARGE FORMAT RESULTS
+
+commonCheckedDimensionsScale: "Проверенные размеры и масштаб",
+commonOptimizedImageParameters: "Оптимизированные параметры изображений",
+commonFilePrinterRequirements: "Файл в соответствии с требованиями типографии",
+
+// COMMON — ADVERTISING PRODUCTS
+
+commonAdvertisingBanners: "Рекламные баннеры",
+commonPosters: "Плакаты и постеры",
+commonRollUpStands: "Roll-Up стенды",
+commonSelfAdhesiveFilm: "Самоклеящаяся плёнка",
+commonAdvertisingSigns: "Рекламные вывески",
+commonLightboxes: "Лайтбоксы",
+commonInformationSigns: "Информационные таблички",
+commonLargeFormatStickers: "Крупноформатные наклейки",
+commonExhibitionStands: "Выставочные стенды",
+
+// COMMON — ARTWORK ERRORS
+
+commonArtworkErrors: "Распространённые ошибки в макетах",
+commonIncorrectColorSpaceProfile: "Неподходящее цветовое пространство или профиль",
+commonIncorrectScale: "Неправильно заданный масштаб",
+commonElementsTooCloseToEdges: "Важные элементы расположены слишком близко к краям",
+commonMissingMountingZones: "Не учтены зоны для крепления и монтажа",
+
+// LARGE FORMAT — SEO
+
+largeFormatSeoTitle: "Подготовка макетов для широкоформатной печати | Bogaturev Design",
+
+largeFormatSeoDescription: "Профессиональная подготовка макетов для широкоформатной печати: баннеры, вывески, плёнка, Roll-Up, постеры. Проверка размеров, масштаба, цветов и PDF-файлов.",
+
+// LARGE FORMAT — CONTENT
+
+largeFormatHeroTitle: "Подготовка макетов для широкоформатной печати",
+
+largeFormatSubtitle: "Профессиональная допечатная подготовка баннеров, вывесок и рекламной продукции",
+
+largeFormatProblemText1: "Типография не принимает макет? После печати изображение выглядит нечётким, цвета отличаются от ожидаемых или важные элементы попадают под обрез?",
+
+largeFormatProblemText2: "Причиной могут быть неправильные размеры, масштаб, недостаточное разрешение изображений или некорректные параметры файла.",
+
+largeFormatProblemText3: "Я проверю макет и подготовлю его в соответствии с техническими требованиями широкоформатного производства.",
+
+largeFormatWorkMounting: "Учёт мест установки люверсов, карманов и других элементов крепления",
+
+largeFormatResultArtwork: "Макет, подготовленный для широкоформатной печати",
+
+largeFormatResultMountingZones: "Учёт технических зон для монтажа и обработки",
+
+largeFormatOtherProducts: "Другая широкоформатная рекламная продукция",
+
+largeFormatWhyMeText2: "При подготовке широкоформатной продукции учитываю масштаб, разрешение изображений, цветовые параметры, припуски и особенности последующего монтажа.",
+
+largeFormatWhyMeText3: "Моя задача — подготовить файл так, чтобы снизить риск технических ошибок и лишних расходов во время производства.",
+
+largeFormatContactText: "Пришлите мне макет, необходимые размеры и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его для широкоформатной печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
