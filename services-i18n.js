@@ -222,6 +222,57 @@ advertisingResultAdaptation: "Адаптацію графіки відповід
 advertisingWhyMeText: "Я створюю рекламні банери з урахуванням особливостей їх використання. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу композиції, читабельності тексту, якості зображень, колірним моделям і технічним вимогам друку. Це допомагає підготувати макет для конкретного формату та способу розміщення.",
 
 advertisingContactText: "Розкажіть про ваш проєкт, розміри банера та місце його розміщення, і я розроблю дизайн із підготовкою до друку або публікації в інтернеті.",
+        // COMMON — GRAPHIC CONTENT
+
+commonInfographicsDiagrams: "Створення інфографіки та схем",
+commonTablesChartsImages: "Оформлення таблиць, діаграм і зображень",
+commonPdfExport: "Експорт у PDF та інші необхідні формати",
+commonEditableSourceFile: "Редагований вихідний файл",
+commonPdfClientVersion: "PDF-версію для надсилання клієнтам",
+commonEditableSourceMaterials: "Редаговані вихідні матеріали",
+commonBrandColorsFonts: "Фірмові кольори та шрифти",
+commonOptionalPrintPreparation: "Підготовка до друку (за потреби)",
+commonQualityGraphicsImages: "Якісна графіка та зображення",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonCompaniesOrganizations: "Компанії та організації",
+commonSalesManagers: "Менеджери з продажу",
+commonTeachersTrainingCenters: "Викладачі та навчальні центри",
+commonConferenceSpeakers: "Спікери конференцій",
+commonInvestmentBusinessProjects: "Інвестиційні та бізнес-проєкти",
+commonConsultants: "Консультанти",
+
+// PRESENTATION DESIGN — SEO
+
+presentationSeoTitle: "Дизайн презентацій на замовлення | Bogaturev Design",
+
+presentationSeoDescription: "Професійний дизайн презентацій для бізнесу, стартапів і компаній. Оформлення PowerPoint і Google Slides, інфографіка, діаграми та підготовка презентацій для зустрічей і конференцій.",
+
+// PRESENTATION DESIGN — CONTENT
+
+presentationSubtitle: "Сучасні презентації для бізнесу, компаній та особистого бренду",
+
+presentationProblemText1: "Потрібна презентація, яка має професійний вигляд, легко сприймається та допомагає переконливо представити вашу компанію, продукт або ідею?",
+
+presentationProblemText2: "Я розроблю сучасний дизайн презентації, який підкреслить індивідуальність вашого бренду та зробить інформацію зрозумілою й візуально привабливою.",
+
+presentationWorkDesign: "Розробка індивідуального дизайну презентацій",
+presentationWorkPlatforms: "Оформлення презентацій PowerPoint і Google Slides",
+presentationWorkSlideIdentity: "Створення єдиного фірмового стилю слайдів",
+presentationWorkPreparation: "Підготовка презентацій для демонстрації та друку",
+
+presentationResultDesign: "Сучасний дизайн презентації",
+presentationResultReady: "Презентацію, підготовлену до демонстрації",
+presentationResultConsistentStyle: "Єдиний професійний стиль усіх слайдів",
+
+presentationWhyMeText: "Я створюю презентації, які поєднують сучасний дизайн і зрозумілу подачу інформації. Під час оформлення слайдів приділяю увагу композиції, читабельності тексту, візуальній ієрархії та відповідності фірмовому стилю компанії.",
+
+presentationFileFormats: "Формати файлів і підготовка презентації",
+presentationGoogleSlides: "Google Slides (за запитом)",
+presentationDisplayPreparation: "Підготовка до демонстрації",
+
+presentationContactText: "Розкажіть про мету вашої презентації, її тематику та кількість слайдів, і я розроблю професійний дизайн для вашої аудиторії",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -713,6 +764,57 @@ advertisingResultAdaptation: "Graphics adapted to the banner's size and intended
 advertisingWhyMeText: "I create advertising banners with their intended use in mind. Thanks to my experience in graphic design and prepress, I pay particular attention to composition, text readability, image quality, color modes and technical printing requirements. This helps ensure that the artwork is prepared for its specific format and placement.",
 
 advertisingContactText: "Tell me about your project, banner dimensions and intended placement, and I will create a design prepared for printing or online publication.",
+        // COMMON — GRAPHIC CONTENT
+
+commonInfographicsDiagrams: "Creation of infographics and diagrams",
+commonTablesChartsImages: "Design of tables, charts and images",
+commonPdfExport: "Export to PDF and other required formats",
+commonEditableSourceFile: "An editable source file",
+commonPdfClientVersion: "A PDF version for sharing with clients",
+commonEditableSourceMaterials: "Editable source materials",
+commonBrandColorsFonts: "Brand colors and fonts",
+commonOptionalPrintPreparation: "Print preparation (if required)",
+commonQualityGraphicsImages: "High-quality graphics and images",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonCompaniesOrganizations: "Companies and organizations",
+commonSalesManagers: "Sales managers",
+commonTeachersTrainingCenters: "Teachers and training centers",
+commonConferenceSpeakers: "Conference speakers",
+commonInvestmentBusinessProjects: "Investment and business projects",
+commonConsultants: "Consultants",
+
+// PRESENTATION DESIGN — SEO
+
+presentationSeoTitle: "Custom Presentation Design | Bogaturev Design",
+
+presentationSeoDescription: "Professional presentation design for businesses, startups and companies. PowerPoint and Google Slides design, infographics, charts and presentation preparation for meetings and conferences.",
+
+// PRESENTATION DESIGN — CONTENT
+
+presentationSubtitle: "Modern presentations for businesses, companies and personal brands",
+
+presentationProblemText1: "Need a professional presentation that is easy to understand and helps you communicate your company, product or idea convincingly?",
+
+presentationProblemText2: "I will create a modern presentation design that reflects your brand's individuality and makes information clear and visually appealing.",
+
+presentationWorkDesign: "Custom presentation design",
+presentationWorkPlatforms: "PowerPoint and Google Slides presentation design",
+presentationWorkSlideIdentity: "Creation of a consistent branded slide design",
+presentationWorkPreparation: "Presentation preparation for display and printing",
+
+presentationResultDesign: "A modern presentation design",
+presentationResultReady: "A presentation ready to deliver",
+presentationResultConsistentStyle: "A consistent professional style across all slides",
+
+presentationWhyMeText: "I create presentations that combine modern design with clear communication. When designing slides, I pay particular attention to composition, text readability, visual hierarchy and consistency with your company's brand identity.",
+
+presentationFileFormats: "File Formats and Presentation Preparation",
+presentationGoogleSlides: "Google Slides (on request)",
+presentationDisplayPreparation: "Preparation for presenting",
+
+presentationContactText: "Tell me about the purpose of your presentation, its topic and the number of slides, and I will create a professional design for your audience.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1204,6 +1306,57 @@ advertisingResultAdaptation: "Адаптацию графики в соотве�
 advertisingWhyMeText: "Я создаю рекламные баннеры с учётом особенностей их использования. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание композиции, читаемости текста, качеству изображений, цветовым моделям и техническим требованиям печати. Это помогает подготовить макет для конкретного формата и способа размещения.",
 
 advertisingContactText: "Расскажите о вашем проекте, размерах баннера и месте его размещения, и я разработаю дизайн с подготовкой к печати или публикации в интернете.",
+        // COMMON — GRAPHIC CONTENT
+
+commonInfographicsDiagrams: "Создание инфографики и схем",
+commonTablesChartsImages: "Оформление таблиц, диаграмм и изображений",
+commonPdfExport: "Экспорт в PDF и другие необходимые форматы",
+commonEditableSourceFile: "Редактируемый исходный файл",
+commonPdfClientVersion: "PDF-версию для отправки клиентам",
+commonEditableSourceMaterials: "Редактируемые исходные материалы",
+commonBrandColorsFonts: "Фирменные цвета и шрифты",
+commonOptionalPrintPreparation: "Подготовка к печати (при необходимости)",
+commonQualityGraphicsImages: "Качественная графика и изображения",
+
+// COMMON — ADDITIONAL CLIENTS
+
+commonCompaniesOrganizations: "Компании и организации",
+commonSalesManagers: "Менеджеры по продажам",
+commonTeachersTrainingCenters: "Преподаватели и учебные центры",
+commonConferenceSpeakers: "Спикеры конференций",
+commonInvestmentBusinessProjects: "Инвестиционные и бизнес-проекты",
+commonConsultants: "Консультанты",
+
+// PRESENTATION DESIGN — SEO
+
+presentationSeoTitle: "Дизайн презентаций на заказ | Bogaturev Design",
+
+presentationSeoDescription: "Профессиональный дизайн презентаций для бизнеса, стартапов и компаний. Оформление PowerPoint и Google Slides, инфографика, диаграммы и подготовка презентаций для встреч и конференций.",
+
+// PRESENTATION DESIGN — CONTENT
+
+presentationSubtitle: "Современные презентации для бизнеса, компаний и личного бренда",
+
+presentationProblemText1: "Нужна презентация, которая выглядит профессионально, легко воспринимается и помогает убедительно представить вашу компанию, продукт или идею?",
+
+presentationProblemText2: "Я разработаю современный дизайн презентации, который подчеркнёт индивидуальность вашего бренда и сделает информацию понятной и визуально привлекательной.",
+
+presentationWorkDesign: "Разработка индивидуального дизайна презентаций",
+presentationWorkPlatforms: "Оформление презентаций PowerPoint и Google Slides",
+presentationWorkSlideIdentity: "Создание единого фирменного стиля слайдов",
+presentationWorkPreparation: "Подготовка презентаций для демонстрации и печати",
+
+presentationResultDesign: "Современный дизайн презентации",
+presentationResultReady: "Презентацию, подготовленную к демонстрации",
+presentationResultConsistentStyle: "Единый профессиональный стиль всех слайдов",
+
+presentationWhyMeText: "Я создаю презентации, которые сочетают современный дизайн и понятную подачу информации. При оформлении слайдов уделяю внимание композиции, читаемости текста, визуальной иерархии и соответствию фирменному стилю компании.",
+
+presentationFileFormats: "Форматы файлов и подготовка презентации",
+presentationGoogleSlides: "Google Slides (по запросу)",
+presentationDisplayPreparation: "Подготовка к демонстрации",
+
+presentationContactText: "Расскажите о цели вашей презентации, её тематике и количестве слайдов, и я разработаю профессиональный дизайн для вашей аудитории.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
