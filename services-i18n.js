@@ -1513,6 +1513,66 @@ marketplaceBannerWhyMeText3: "Завдяки досвіду в графічно�
 marketplaceBannerPackageAgreement: "Кількість банерів, їхні розміри, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
 
 marketplaceBannerContactText: "Розкажіть про ваш товар, маркетплейс і необхідні банери. Я допоможу створити професійний візуальний контент, який підкреслить переваги продукції та зробить оформлення магазину привабливішим.",
+        // COMMON — MARKETPLACE STORE DESIGN
+
+commonMainStorefrontDesign: "Дизайн головної вітрини магазину",
+commonStoreBannersCreation: "Створення банерів для магазину",
+commonStoreCategoriesSectionsDesign: "Оформлення категорій і розділів",
+commonAdvertisingPromotionalBlocksDesign: "Дизайн рекламних та промоблоків",
+commonStorefrontProductCollectionsDesign: "Оформлення вітрин і тематичних добірок товарів",
+commonStoreBrandIdentityAdaptation: "Адаптація фірмового стилю бренду",
+commonConsistentGraphicElementsStyleCreation: "Створення єдиного стилю графічних елементів",
+commonStoreMarketplaceRequirementsAdaptation: "Адаптація дизайну до вимог конкретного маркетплейсу",
+commonPlatformUploadGraphicFilesPreparation: "Підготовка графічних файлів для завантаження на платформу",
+
+commonConsistentGraphicElementsVisualStyle: "Єдиний візуальний стиль графічних елементів",
+commonAttractiveMainStorefrontDesign: "Привабливе оформлення головної вітрини",
+commonStoreCategoriesSectionsResult: "Дизайн категорій і розділів магазину",
+commonConsistentBannersAdvertisingBlocks: "Банери та рекламні блоки в єдиному стилі",
+commonBrandIdentityBasedDesign: "Оформлення з урахуванням фірмового стилю бренду",
+commonMarketplaceReadyGraphicMaterials: "Готові графічні матеріали для розміщення на маркетплейсі",
+
+commonBrandsWithMarketplaceStores: "Бренди з власним магазином на маркетплейсі",
+commonCompaniesLaunchingNewBrand: "Компанії, які запускають новий бренд",
+commonStoresPlanningVisualRefresh: "Магазини, що планують оновити візуальне оформлення",
+
+commonBannersAdvertisingBlocks: "Банери та рекламні блоки",
+commonGraphicElementsConsistentStyle: "Графічні елементи в єдиному стилі",
+commonFilesAgreedDimensionsFormats: "Файли в погоджених розмірах і форматах",
+
+
+// MARKETPLACE STORE — SEO
+
+marketplaceStoreSeoTitle: "Оформлення магазину на маркетплейсі | Bogaturev Design",
+
+marketplaceStoreSeoDescription: "Візуальне оформлення магазинів на маркетплейсах Amazon, Rozetka, Prom та інших платформах. Дизайн вітрин, банерів, категорій і графіки в єдиному стилі бренду.",
+
+
+// MARKETPLACE STORE — CONTENT
+
+marketplaceStoreSubtitle: "Комплексний дизайн магазину на маркетплейсі: оформлення вітрини, банерів, категорій та графічних елементів у єдиному стилі бренду",
+
+marketplaceStoreProblemText1: "Ваш магазин на маркетплейсі виглядає розрізнено, не має єдиного візуального стилю або недостатньо вирізняється серед конкурентів?",
+
+marketplaceStoreProblemText2: "Я допоможу оформити магазин у єдиному стилі, професійно представити бренд і продукцію, а також створити візуальну систему, яка зробить сторінку магазину привабливішою та зрозумілішою для покупців.",
+
+marketplaceStoreWorkConcept: "Розробка концепції візуального оформлення магазину",
+
+marketplaceStoreResultProfessionalDesign: "Цілісне та професійне оформлення магазину",
+
+marketplaceStoreResultVisualStructure: "Зрозумілу візуальну структуру магазину",
+
+marketplaceStorePlatformLimitations: "Можливості оформлення вітрин, категорій і сторінок магазину залежать від функціональності та правил конкретної платформи.",
+
+marketplaceStoreWhyMeText1: "Візуальне оформлення магазину — це не просто набір окремих банерів. Усі елементи мають працювати як єдина система: кольори, зображення, типографіка, композиція та розташування інформації повинні формувати цілісний образ бренду.",
+
+marketplaceStoreWhyMeText2: "Під час розробки враховую особливості маркетплейсу, розміри та формати графіки, вимоги до зображень і зручність сприйняття інформації покупцями.",
+
+marketplaceStoreWhyMeText3: "Завдяки досвіду в графічному дизайні та додрукарській підготовці можу створити як візуальну концепцію магазину, так і технічно підготовлені графічні матеріали для публікації.",
+
+marketplaceStorePackageAgreement: "Кількість графічних елементів, формати файлів і склад готового комплекту узгоджуються перед початком роботи.",
+
+marketplaceStoreContactText: "Розкажіть про ваш магазин, маркетплейс і товари, які необхідно представити. Я допоможу створити єдиний візуальний стиль і підготувати графічні матеріали для оформлення магазину.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -3295,6 +3355,66 @@ marketplaceBannerWhyMeText3: "With experience in graphic design and prepress, I 
 marketplaceBannerPackageAgreement: "The number of banners, their dimensions, file formats and contents of the final package are agreed upon before work begins.",
 
 marketplaceBannerContactText: "Tell me about your product, marketplace and the banners you need. I will help create professional visual content that highlights your product benefits and makes your storefront more attractive.",
+        // COMMON — MARKETPLACE STORE DESIGN
+
+commonMainStorefrontDesign: "Main storefront design",
+commonStoreBannersCreation: "Creation of store banners",
+commonStoreCategoriesSectionsDesign: "Design of store categories and sections",
+commonAdvertisingPromotionalBlocksDesign: "Design of advertising and promotional sections",
+commonStorefrontProductCollectionsDesign: "Design of storefronts and themed product collections",
+commonStoreBrandIdentityAdaptation: "Adaptation of brand identity",
+commonConsistentGraphicElementsStyleCreation: "Creation of a consistent style for graphic elements",
+commonStoreMarketplaceRequirementsAdaptation: "Design adaptation to the requirements of the specific marketplace",
+commonPlatformUploadGraphicFilesPreparation: "Preparation of graphic files for upload to the platform",
+
+commonConsistentGraphicElementsVisualStyle: "A consistent visual style across graphic elements",
+commonAttractiveMainStorefrontDesign: "An attractive main storefront design",
+commonStoreCategoriesSectionsResult: "Design of store categories and sections",
+commonConsistentBannersAdvertisingBlocks: "Banners and advertising sections in a consistent style",
+commonBrandIdentityBasedDesign: "Visual design aligned with brand identity",
+commonMarketplaceReadyGraphicMaterials: "Graphic materials ready for publication on the marketplace",
+
+commonBrandsWithMarketplaceStores: "Brands with their own marketplace stores",
+commonCompaniesLaunchingNewBrand: "Companies launching a new brand",
+commonStoresPlanningVisualRefresh: "Stores planning to refresh their visual design",
+
+commonBannersAdvertisingBlocks: "Banners and advertising sections",
+commonGraphicElementsConsistentStyle: "Graphic elements in a consistent style",
+commonFilesAgreedDimensionsFormats: "Files in the agreed dimensions and formats",
+
+
+// MARKETPLACE STORE — SEO
+
+marketplaceStoreSeoTitle: "Marketplace Storefront Design | Bogaturev Design",
+
+marketplaceStoreSeoDescription: "Visual storefront design for Amazon, Rozetka, Prom and other marketplaces. Storefronts, banners, categories and graphics in a consistent brand style.",
+
+
+// MARKETPLACE STORE — CONTENT
+
+marketplaceStoreSubtitle: "Comprehensive marketplace store design, including storefronts, banners, categories and graphic elements in a consistent brand style",
+
+marketplaceStoreProblemText1: "Does your marketplace store look inconsistent, lack a unified visual style or fail to stand out from competitors?",
+
+marketplaceStoreProblemText2: "I will help design your store in a consistent style, professionally present your brand and products, and create a visual system that makes your storefront more attractive and easier for customers to navigate.",
+
+marketplaceStoreWorkConcept: "Development of a visual store design concept",
+
+marketplaceStoreResultProfessionalDesign: "A cohesive and professional storefront design",
+
+marketplaceStoreResultVisualStructure: "A clear visual structure for your store",
+
+marketplaceStorePlatformLimitations: "Available design options for storefronts, categories and store pages depend on the functionality and rules of the specific platform.",
+
+marketplaceStoreWhyMeText1: "Visual storefront design is more than a collection of individual banners. All elements should work together as a unified system: colors, images, typography, composition and information layout should create a cohesive brand image.",
+
+marketplaceStoreWhyMeText2: "During the design process, I consider marketplace characteristics, graphic dimensions and formats, image requirements and how easily customers can understand the information.",
+
+marketplaceStoreWhyMeText3: "With experience in graphic design and prepress, I can develop both a visual concept for your store and technically prepared graphic materials ready for publication.",
+
+marketplaceStorePackageAgreement: "The number of graphic elements, file formats and contents of the final package are agreed upon before work begins.",
+
+marketplaceStoreContactText: "Tell me about your store, marketplace and the products you need to showcase. I will help create a consistent visual style and prepare graphic materials for your storefront.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -5077,6 +5197,66 @@ marketplaceBannerWhyMeText3: "Благодаря опыту в графичес�
 marketplaceBannerPackageAgreement: "Количество баннеров, их размеры, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
 
 marketplaceBannerContactText: "Расскажите о вашем товаре, маркетплейсе и необходимых баннерах. Я помогу создать профессиональный визуальный контент, который подчеркнёт преимущества продукции и сделает оформление магазина привлекательнее.",
+        // COMMON — MARKETPLACE STORE DESIGN
+
+commonMainStorefrontDesign: "Дизайн главной витрины магазина",
+commonStoreBannersCreation: "Создание баннеров для магазина",
+commonStoreCategoriesSectionsDesign: "Оформление категорий и разделов",
+commonAdvertisingPromotionalBlocksDesign: "Дизайн рекламных и промоблоков",
+commonStorefrontProductCollectionsDesign: "Оформление витрин и тематических подборок товаров",
+commonStoreBrandIdentityAdaptation: "Адаптация фирменного стиля бренда",
+commonConsistentGraphicElementsStyleCreation: "Создание единого стиля графических элементов",
+commonStoreMarketplaceRequirementsAdaptation: "Адаптация дизайна к требованиям конкретного маркетплейса",
+commonPlatformUploadGraphicFilesPreparation: "Подготовка графических файлов для загрузки на платформу",
+
+commonConsistentGraphicElementsVisualStyle: "Единый визуальный стиль графических элементов",
+commonAttractiveMainStorefrontDesign: "Привлекательное оформление главной витрины",
+commonStoreCategoriesSectionsResult: "Дизайн категорий и разделов магазина",
+commonConsistentBannersAdvertisingBlocks: "Баннеры и рекламные блоки в едином стиле",
+commonBrandIdentityBasedDesign: "Оформление с учётом фирменного стиля бренда",
+commonMarketplaceReadyGraphicMaterials: "Готовые графические материалы для размещения на маркетплейсе",
+
+commonBrandsWithMarketplaceStores: "Бренды с собственным магазином на маркетплейсе",
+commonCompaniesLaunchingNewBrand: "Компании, которые запускают новый бренд",
+commonStoresPlanningVisualRefresh: "Магазины, планирующие обновить визуальное оформление",
+
+commonBannersAdvertisingBlocks: "Баннеры и рекламные блоки",
+commonGraphicElementsConsistentStyle: "Графические элементы в едином стиле",
+commonFilesAgreedDimensionsFormats: "Файлы в согласованных размерах и форматах",
+
+
+// MARKETPLACE STORE — SEO
+
+marketplaceStoreSeoTitle: "Оформление магазина на маркетплейсе | Bogaturev Design",
+
+marketplaceStoreSeoDescription: "Визуальное оформление магазинов на маркетплейсах Amazon, Rozetka, Prom и других платформах. Дизайн витрин, баннеров, категорий и графики в едином стиле бренда.",
+
+
+// MARKETPLACE STORE — CONTENT
+
+marketplaceStoreSubtitle: "Комплексный дизайн магазина на маркетплейсе: оформление витрины, баннеров, категорий и графических элементов в едином стиле бренда",
+
+marketplaceStoreProblemText1: "Ваш магазин на маркетплейсе выглядит разрозненно, не имеет единого визуального стиля или недостаточно выделяется среди конкурентов?",
+
+marketplaceStoreProblemText2: "Я помогу оформить магазин в едином стиле, профессионально представить бренд и продукцию, а также создать визуальную систему, которая сделает страницу магазина привлекательнее и понятнее для покупателей.",
+
+marketplaceStoreWorkConcept: "Разработка концепции визуального оформления магазина",
+
+marketplaceStoreResultProfessionalDesign: "Целостное и профессиональное оформление магазина",
+
+marketplaceStoreResultVisualStructure: "Понятную визуальную структуру магазина",
+
+marketplaceStorePlatformLimitations: "Возможности оформления витрин, категорий и страниц магазина зависят от функциональности и правил конкретной платформы.",
+
+marketplaceStoreWhyMeText1: "Визуальное оформление магазина — это не просто набор отдельных баннеров. Все элементы должны работать как единая система: цвета, изображения, типографика, композиция и расположение информации должны формировать целостный образ бренда.",
+
+marketplaceStoreWhyMeText2: "При разработке учитываю особенности маркетплейса, размеры и форматы графики, требования к изображениям и удобство восприятия информации покупателями.",
+
+marketplaceStoreWhyMeText3: "Благодаря опыту в графическом дизайне и допечатной подготовке могу создать как визуальную концепцию магазина, так и технически подготовленные графические материалы для публикации.",
+
+marketplaceStorePackageAgreement: "Количество графических элементов, форматы файлов и состав готового комплекта согласовываются перед началом работы.",
+
+marketplaceStoreContactText: "Расскажите о вашем магазине, маркетплейсе и товарах, которые необходимо представить. Я помогу создать единый визуальный стиль и подготовить графические материалы для оформления магазина.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
