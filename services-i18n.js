@@ -593,6 +593,69 @@ packagingPrepressWhyMeText2: "Під час перевірки упаковки 
 packagingPrepressWhyMeText3: "Моє завдання — підготувати файл так, щоб мінімізувати ризик технічних помилок під час друку та подальшої обробки упаковки.",
 
 packagingPrepressContactText: "Надішліть мені макет упаковки, конструктивну розгортку та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
+        // COMMON — LABEL PREPRESS
+
+commonDimensionsProportionsCheck: "Перевірка розмірів і пропорцій макета",
+commonBleedsSafeZonesSetup: "Налаштування вильотів і безпечних зон",
+
+// COMMON — LABEL PREPRESS RESULTS
+
+commonPrintReadyLabel: "Макет етикетки, підготовлений до друку",
+commonCheckedDimensionsBleedsSafeZones: "Перевірені розміри, вильоти та безпечні зони",
+commonCorrectDielines: "Коректно підготовлені контури висікання",
+
+// COMMON — LABEL TYPES
+
+commonLabelTypes: "З якими етикетками я працюю",
+commonBottleBeverageLabels: "Етикетки для пляшок і напоїв",
+commonCosmeticLabels: "Етикетки для косметики",
+commonFoodLabels: "Етикетки для харчових продуктів",
+commonHouseholdChemicalLabels: "Етикетки для побутової хімії",
+commonSelfAdhesiveLabels: "Самоклейні етикетки",
+commonRoundShapedLabels: "Круглі та фігурні етикетки",
+commonProductTags: "Бирки та товарні ярлики",
+commonStickers: "Наліпки та стікери",
+commonPackagingLabels: "Етикетки для упаковки",
+commonIndustrialLabels: "Промислові етикетки",
+
+// COMMON — PREPRESS PROBLEMS
+
+commonPrinterFileRejection: "Друкарня не приймає файл через технічні помилки",
+commonIncorrectColorMode: "Неправильно налаштована колірна модель",
+commonMissingBleeds: "Відсутні припуски під обріз",
+commonLowImageResolution: "Недостатня роздільна здатність зображень",
+commonMissingIncorrectFonts: "Відсутні або некоректно вбудовані шрифти",
+commonIncorrectArtworkDimensions: "Неправильні розміри макета",
+commonDielineErrors: "Помилки в контурах висікання",
+commonIncorrectPdfExport: "Некоректні параметри експорту PDF",
+
+// LABEL PREPRESS — SEO
+
+labelPrepressSeoTitle: "Підготовка етикеток до друку | Bogaturev Design",
+
+labelPrepressSeoDescription: "Професійна додрукарська підготовка етикеток і наліпок: перевірка макетів, CMYK, Pantone, контурів висікання, вильотів, шрифтів та підготовка PDF/X до друку.",
+
+// LABEL PREPRESS — CONTENT
+
+labelPrepressHeroTitle: "Підготовка етикеток до друку",
+
+labelPrepressSubtitle: "Професійна додрукарська підготовка етикеток і наліпок відповідно до вимог друкарні",
+
+labelPrepressProblemText1: "Друкарня не приймає макет етикетки? Кольори відрізняються від очікуваних? Є проблеми з розмірами, вильотами, контурами висікання або якістю зображень?",
+
+labelPrepressProblemText2: "Я перевірю макет етикетки, виявлю технічні помилки та підготую файл відповідно до вимог друкарського виробництва.",
+
+labelPrepressWorkPreflight: "Технічна перевірка макетів етикеток (Preflight)",
+
+labelPrepressWorkDielines: "Перевірка контурів висікання для фігурних етикеток",
+
+labelPrepressWhyMeText2: "Перед передаванням файлу до друкарні перевіряю кольори, розміри, вильоти, контури висікання, зображення, шрифти та інші технічні параметри.",
+
+labelPrepressWhyMeText3: "Це допомагає зменшити ризик відхилення макета друкарнею та уникнути технічних помилок під час виробництва.",
+
+labelPrepressCommonProblems: "Поширені проблеми з етикетками",
+
+labelPrepressContactText: "Надішліть мені макет етикетки та технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1455,6 +1518,69 @@ packagingPrepressWhyMeText2: "When checking packaging artwork, I pay particular 
 packagingPrepressWhyMeText3: "My goal is to prepare the file in a way that minimizes the risk of technical errors during printing and subsequent packaging finishing operations.",
 
 packagingPrepressContactText: "Send me your packaging artwork, structural dieline and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
+        // COMMON — LABEL PREPRESS
+
+commonDimensionsProportionsCheck: "Checking artwork dimensions and proportions",
+commonBleedsSafeZonesSetup: "Setting up bleeds and safe zones",
+
+// COMMON — LABEL PREPRESS RESULTS
+
+commonPrintReadyLabel: "Print-ready label artwork",
+commonCheckedDimensionsBleedsSafeZones: "Verified dimensions, bleeds and safe zones",
+commonCorrectDielines: "Correctly prepared die-cutting outlines",
+
+// COMMON — LABEL TYPES
+
+commonLabelTypes: "Types of Labels I Work With",
+commonBottleBeverageLabels: "Bottle and beverage labels",
+commonCosmeticLabels: "Cosmetic product labels",
+commonFoodLabels: "Food product labels",
+commonHouseholdChemicalLabels: "Household chemical product labels",
+commonSelfAdhesiveLabels: "Self-adhesive labels",
+commonRoundShapedLabels: "Round and custom-shaped labels",
+commonProductTags: "Product tags and hang tags",
+commonStickers: "Stickers and decals",
+commonPackagingLabels: "Packaging labels",
+commonIndustrialLabels: "Industrial labels",
+
+// COMMON — PREPRESS PROBLEMS
+
+commonPrinterFileRejection: "File rejection by the printing company due to technical errors",
+commonIncorrectColorMode: "Incorrectly configured color mode",
+commonMissingBleeds: "Missing print bleeds",
+commonLowImageResolution: "Insufficient image resolution",
+commonMissingIncorrectFonts: "Missing or incorrectly embedded fonts",
+commonIncorrectArtworkDimensions: "Incorrect artwork dimensions",
+commonDielineErrors: "Errors in die-cutting outlines",
+commonIncorrectPdfExport: "Incorrect PDF export settings",
+
+// LABEL PREPRESS — SEO
+
+labelPrepressSeoTitle: "Label Prepress and Print Preparation | Bogaturev Design",
+
+labelPrepressSeoDescription: "Professional label and sticker prepress: artwork checks, CMYK, Pantone, die-cutting outlines, bleeds, fonts and PDF/X preparation for printing.",
+
+// LABEL PREPRESS — CONTENT
+
+labelPrepressHeroTitle: "Label Prepress and Print Preparation",
+
+labelPrepressSubtitle: "Professional prepress preparation of labels and stickers according to printing company requirements",
+
+labelPrepressProblemText1: "Is your printing company rejecting your label artwork? Are the colors different from what you expected? Are there problems with dimensions, bleeds, die-cutting outlines or image quality?",
+
+labelPrepressProblemText2: "I will check your label artwork, identify technical errors and prepare the file according to print production requirements.",
+
+labelPrepressWorkPreflight: "Technical preflight checks of label artwork",
+
+labelPrepressWorkDielines: "Checking die-cutting outlines for custom-shaped labels",
+
+labelPrepressWhyMeText2: "Before submitting the file to the printing company, I check colors, dimensions, bleeds, die-cutting outlines, images, fonts and other technical parameters.",
+
+labelPrepressWhyMeText3: "This helps reduce the risk of artwork rejection by the printing company and avoid technical errors during production.",
+
+labelPrepressCommonProblems: "Common Label Artwork Problems",
+
+labelPrepressContactText: "Send me your label artwork and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -2317,6 +2443,69 @@ packagingPrepressWhyMeText2: "При проверке упаковки удел�
 packagingPrepressWhyMeText3: "Моя задача — подготовить файл так, чтобы минимизировать риск технических ошибок во время печати и последующей обработки упаковки.",
 
 packagingPrepressContactText: "Пришлите мне макет упаковки, конструктивную развёртку и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
+        // COMMON — LABEL PREPRESS
+
+commonDimensionsProportionsCheck: "Проверка размеров и пропорций макета",
+commonBleedsSafeZonesSetup: "Настройка вылетов и безопасных зон",
+
+// COMMON — LABEL PREPRESS RESULTS
+
+commonPrintReadyLabel: "Макет этикетки, подготовленный к печати",
+commonCheckedDimensionsBleedsSafeZones: "Проверенные размеры, вылеты и безопасные зоны",
+commonCorrectDielines: "Корректно подготовленные контуры высечки",
+
+// COMMON — LABEL TYPES
+
+commonLabelTypes: "С какими этикетками я работаю",
+commonBottleBeverageLabels: "Этикетки для бутылок и напитков",
+commonCosmeticLabels: "Этикетки для косметики",
+commonFoodLabels: "Этикетки для пищевых продуктов",
+commonHouseholdChemicalLabels: "Этикетки для бытовой химии",
+commonSelfAdhesiveLabels: "Самоклеящиеся этикетки",
+commonRoundShapedLabels: "Круглые и фигурные этикетки",
+commonProductTags: "Бирки и товарные ярлыки",
+commonStickers: "Наклейки и стикеры",
+commonPackagingLabels: "Этикетки для упаковки",
+commonIndustrialLabels: "Промышленные этикетки",
+
+// COMMON — PREPRESS PROBLEMS
+
+commonPrinterFileRejection: "Типография не принимает файл из-за технических ошибок",
+commonIncorrectColorMode: "Неправильно настроенная цветовая модель",
+commonMissingBleeds: "Отсутствуют припуски под обрез",
+commonLowImageResolution: "Недостаточное разрешение изображений",
+commonMissingIncorrectFonts: "Отсутствующие или некорректно встроенные шрифты",
+commonIncorrectArtworkDimensions: "Неправильные размеры макета",
+commonDielineErrors: "Ошибки в контурах высечки",
+commonIncorrectPdfExport: "Некорректные параметры экспорта PDF",
+
+// LABEL PREPRESS — SEO
+
+labelPrepressSeoTitle: "Подготовка этикеток к печати | Bogaturev Design",
+
+labelPrepressSeoDescription: "Профессиональная допечатная подготовка этикеток и наклеек: проверка макетов, CMYK, Pantone, контуров высечки, вылетов, шрифтов и подготовка PDF/X к печати.",
+
+// LABEL PREPRESS — CONTENT
+
+labelPrepressHeroTitle: "Подготовка этикеток к печати",
+
+labelPrepressSubtitle: "Профессиональная допечатная подготовка этикеток и наклеек в соответствии с требованиями типографии",
+
+labelPrepressProblemText1: "Типография не принимает макет этикетки? Цвета отличаются от ожидаемых? Есть проблемы с размерами, вылетами, контурами высечки или качеством изображений?",
+
+labelPrepressProblemText2: "Я проверю макет этикетки, выявлю технические ошибки и подготовлю файл в соответствии с требованиями печатного производства.",
+
+labelPrepressWorkPreflight: "Техническая проверка макетов этикеток (Preflight)",
+
+labelPrepressWorkDielines: "Проверка контуров высечки для фигурных этикеток",
+
+labelPrepressWhyMeText2: "Перед передачей файла в типографию проверяю цвета, размеры, вылеты, контуры высечки, изображения, шрифты и другие технические параметры.",
+
+labelPrepressWhyMeText3: "Это помогает снизить риск отклонения макета типографией и избежать технических ошибок во время производства.",
+
+labelPrepressCommonProblems: "Распространённые проблемы с этикетками",
+
+labelPrepressContactText: "Пришлите мне макет этикетки и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
