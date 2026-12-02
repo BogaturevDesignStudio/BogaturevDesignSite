@@ -371,6 +371,68 @@ menuResultStructure: "Зручну структуру меню для відві
 menuWhyMeText: "Я створюю меню, які поєднують привабливий дизайн, зручну навігацію та технічно грамотну підготовку до друку. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу композиції, читабельності тексту, якості зображень, колірним моделям і вимогам друкарського виробництва.",
 
 menuContactText: "Розкажіть про ваш заклад, кількість позицій у меню, бажаний формат і спосіб використання. Я розроблю дизайн меню з підготовкою до друку або цифрового розміщення.",
+        // COMMON — PREPRESS NAVIGATION
+
+commonBackToServices: "Назад до послуг",
+
+// COMMON — PREPRESS OPERATIONS
+
+commonPreflightCheck: "Перевірка макетів перед друком (Preflight)",
+commonCmykPantoneCheck: "Перевірка колірної моделі CMYK і плашкових кольорів Pantone",
+commonBleedSetup: "Налаштування вильотів під обріз (Bleed)",
+commonRasterResolutionCheck: "Перевірка роздільної здатності растрових зображень",
+commonFontEmbeddingCheck: "Перевірка шрифтів та їх вбудовування у PDF",
+commonOverprintTransparencyCheck: "Перевірка оверпринту та прозоростей",
+commonTechnicalErrorCorrection: "Виправлення технічних помилок макета",
+commonPdfxStandards: "Підготовка файлів відповідно до стандартів PDF/X",
+commonPrinterRequirementsExport: "Експорт файлів згідно з вимогами друкарні",
+
+// COMMON — PREPRESS RESULTS
+
+commonCheckedPrintReadyArtwork: "Перевірений макет, підготовлений до друку",
+commonCorrectedTechnicalErrors: "Виправлені технічні помилки",
+commonCorrectBleedsDimensions: "Коректно налаштовані вильоти та розміри",
+commonPreparedColorParameters: "Підготовлені колірні параметри",
+commonPdfPrinterRequirements: "PDF-файл відповідно до вимог друкарні",
+commonReducedPrintErrorRisk: "Зменшення ризику технічних помилок під час друку",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeaflets: "Візитки та листівки",
+commonBookletsCatalogs: "Буклети та каталоги",
+commonLabelsStickers: "Етикетки та наліпки",
+commonBoxesCartonPackaging: "Коробки та картонна упаковка",
+commonPostersAdvertisingMaterials: "Плакати та рекламні матеріали",
+commonBrandedPrintMaterials: "Фірмова поліграфія",
+commonOtherDigitalOffsetArtwork: "Інші макети для цифрового та офсетного друку",
+
+// COMMON — ACCEPTED FILES
+
+commonOtherFormatsByAgreement: "Інші формати — за домовленістю",
+
+// PDF PREPRESS — SEO
+
+pdfPrepressSeoTitle: "Підготовка макетів до друку (PDF/X) | Bogaturev Design",
+
+pdfPrepressSeoDescription: "Професійна додрукарська підготовка макетів: перевірка файлів, CMYK, Pantone, вильоти, шрифти, оверпринт, виправлення помилок і підготовка PDF/X до друку.",
+
+// PDF PREPRESS — CONTENT
+
+pdfPrepressHeroTitle: "Підготовка макетів до друку (PDF/X)",
+
+pdfPrepressSubtitle: "Перевірка, виправлення та професійна підготовка файлів до друку",
+
+pdfPrepressProblemText1: "Друкарня не приймає файл? Кольори відображаються неправильно? У макеті відсутні вильоти, некоректно налаштовані шрифти або виникають помилки під час підготовки до друку?",
+
+pdfPrepressProblemText2: "Я перевірю ваш макет, виявлю технічні помилки та підготую файл відповідно до вимог друкарні.",
+
+pdfPrepressWhyMeText1: "Я спеціалізуюся на додрукарській підготовці та маю практичний досвід роботи з макетами для поліграфічного виробництва.",
+
+pdfPrepressWhyMeText2: "Враховую технічні вимоги друкарень, особливості кольороподілу, роздільної здатності зображень, оверпринту та підготовки PDF-файлів.",
+
+pdfPrepressWhyMeText3: "Моє завдання — підготувати макет так, щоб мінімізувати ризик технічних проблем під час виведення форм і друку.",
+
+pdfPrepressContactText: "Надішліть мені ваш макет і технічні вимоги друкарні. Я перевірю файл, визначу необхідні виправлення та допоможу підготувати його до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1011,6 +1073,68 @@ menuResultStructure: "A user-friendly menu structure for customers",
 menuWhyMeText: "I create menus that combine attractive design, easy navigation and professional print preparation. Thanks to my experience in graphic design and prepress, I pay particular attention to composition, text readability, image quality, color modes and technical printing requirements.",
 
 menuContactText: "Tell me about your establishment, the number of menu items, your preferred format and intended use. I will create a menu design prepared for printing or digital publication.",
+        // COMMON — PREPRESS NAVIGATION
+
+commonBackToServices: "Back to services",
+
+// COMMON — PREPRESS OPERATIONS
+
+commonPreflightCheck: "Artwork preflight checks before printing",
+commonCmykPantoneCheck: "Checking CMYK color mode and Pantone spot colors",
+commonBleedSetup: "Setting up print bleeds",
+commonRasterResolutionCheck: "Checking raster image resolution",
+commonFontEmbeddingCheck: "Checking fonts and their embedding in PDF files",
+commonOverprintTransparencyCheck: "Checking overprint settings and transparency",
+commonTechnicalErrorCorrection: "Correction of technical artwork errors",
+commonPdfxStandards: "File preparation according to PDF/X standards",
+commonPrinterRequirementsExport: "File export according to printing company requirements",
+
+// COMMON — PREPRESS RESULTS
+
+commonCheckedPrintReadyArtwork: "Checked, print-ready artwork",
+commonCorrectedTechnicalErrors: "Corrected technical errors",
+commonCorrectBleedsDimensions: "Correctly configured bleeds and dimensions",
+commonPreparedColorParameters: "Properly prepared color settings",
+commonPdfPrinterRequirements: "A PDF file prepared according to printing company requirements",
+commonReducedPrintErrorRisk: "Reduced risk of technical errors during printing",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeaflets: "Business cards and leaflets",
+commonBookletsCatalogs: "Booklets and catalogs",
+commonLabelsStickers: "Labels and stickers",
+commonBoxesCartonPackaging: "Boxes and carton packaging",
+commonPostersAdvertisingMaterials: "Posters and advertising materials",
+commonBrandedPrintMaterials: "Branded print materials",
+commonOtherDigitalOffsetArtwork: "Other artwork for digital and offset printing",
+
+// COMMON — ACCEPTED FILES
+
+commonOtherFormatsByAgreement: "Other file formats by agreement",
+
+// PDF PREPRESS — SEO
+
+pdfPrepressSeoTitle: "Print-Ready Artwork Preparation (PDF/X) | Bogaturev Design",
+
+pdfPrepressSeoDescription: "Professional prepress services: file checking, CMYK, Pantone, bleeds, fonts, overprint, technical error correction and PDF/X preparation for printing.",
+
+// PDF PREPRESS — CONTENT
+
+pdfPrepressHeroTitle: "Print-Ready Artwork Preparation (PDF/X)",
+
+pdfPrepressSubtitle: "Professional file checking, correction and preparation for printing",
+
+pdfPrepressProblemText1: "Is your printing company rejecting your file? Are colors displaying incorrectly? Is your artwork missing bleeds, using incorrectly configured fonts or encountering errors during print preparation?",
+
+pdfPrepressProblemText2: "I will check your artwork, identify technical errors and prepare the file according to your printing company's requirements.",
+
+pdfPrepressWhyMeText1: "I specialize in prepress and have practical experience working with artwork for professional print production.",
+
+pdfPrepressWhyMeText2: "I take into account printing company requirements, color separation, image resolution, overprint settings and PDF file preparation.",
+
+pdfPrepressWhyMeText3: "My goal is to prepare artwork in a way that minimizes the risk of technical problems during plate production and printing.",
+
+pdfPrepressContactText: "Send me your artwork and the technical requirements of your printing company. I will check the file, identify the necessary corrections and help prepare it for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -1651,6 +1775,68 @@ menuResultStructure: "Удобную структуру меню для посе
 menuWhyMeText: "Я создаю меню, которые сочетают привлекательный дизайн, удобную навигацию и технически грамотную подготовку к печати. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание композиции, читаемости текста, качеству изображений, цветовым моделям и требованиям печатного производства.",
 
 menuContactText: "Расскажите о вашем заведении, количестве позиций в меню, желаемом формате и способе использования. Я разработаю дизайн меню с подготовкой к печати или цифровому размещению.",
+        // COMMON — PREPRESS NAVIGATION
+
+commonBackToServices: "Назад к услугам",
+
+// COMMON — PREPRESS OPERATIONS
+
+commonPreflightCheck: "Проверка макетов перед печатью (Preflight)",
+commonCmykPantoneCheck: "Проверка цветовой модели CMYK и плашечных цветов Pantone",
+commonBleedSetup: "Настройка вылетов под обрез (Bleed)",
+commonRasterResolutionCheck: "Проверка разрешения растровых изображений",
+commonFontEmbeddingCheck: "Проверка шрифтов и их встраивания в PDF",
+commonOverprintTransparencyCheck: "Проверка оверпринта и прозрачностей",
+commonTechnicalErrorCorrection: "Исправление технических ошибок макета",
+commonPdfxStandards: "Подготовка файлов в соответствии со стандартами PDF/X",
+commonPrinterRequirementsExport: "Экспорт файлов согласно требованиям типографии",
+
+// COMMON — PREPRESS RESULTS
+
+commonCheckedPrintReadyArtwork: "Проверенный макет, подготовленный к печати",
+commonCorrectedTechnicalErrors: "Исправленные технические ошибки",
+commonCorrectBleedsDimensions: "Корректно настроенные вылеты и размеры",
+commonPreparedColorParameters: "Подготовленные цветовые параметры",
+commonPdfPrinterRequirements: "PDF-файл в соответствии с требованиями типографии",
+commonReducedPrintErrorRisk: "Снижение риска технических ошибок при печати",
+
+// COMMON — ARTWORK TYPES
+
+commonBusinessCardsLeaflets: "Визитки и листовки",
+commonBookletsCatalogs: "Буклеты и каталоги",
+commonLabelsStickers: "Этикетки и наклейки",
+commonBoxesCartonPackaging: "Коробки и картонная упаковка",
+commonPostersAdvertisingMaterials: "Плакаты и рекламные материалы",
+commonBrandedPrintMaterials: "Фирменная полиграфия",
+commonOtherDigitalOffsetArtwork: "Другие макеты для цифровой и офсетной печати",
+
+// COMMON — ACCEPTED FILES
+
+commonOtherFormatsByAgreement: "Другие форматы — по договорённости",
+
+// PDF PREPRESS — SEO
+
+pdfPrepressSeoTitle: "Подготовка макетов к печати (PDF/X) | Bogaturev Design",
+
+pdfPrepressSeoDescription: "Профессиональная допечатная подготовка макетов: проверка файлов, CMYK, Pantone, вылеты, шрифты, оверпринт, исправление ошибок и подготовка PDF/X к печати.",
+
+// PDF PREPRESS — CONTENT
+
+pdfPrepressHeroTitle: "Подготовка макетов к печати (PDF/X)",
+
+pdfPrepressSubtitle: "Проверка, исправление и профессиональная подготовка файлов к печати",
+
+pdfPrepressProblemText1: "Типография не принимает файл? Цвета отображаются неправильно? В макете отсутствуют вылеты, некорректно настроены шрифты или возникают ошибки при подготовке к печати?",
+
+pdfPrepressProblemText2: "Я проверю ваш макет, выявлю технические ошибки и подготовлю файл в соответствии с требованиями типографии.",
+
+pdfPrepressWhyMeText1: "Я специализируюсь на допечатной подготовке и имею практический опыт работы с макетами для полиграфического производства.",
+
+pdfPrepressWhyMeText2: "Учитываю технические требования типографий, особенности цветоделения, разрешения изображений, оверпринта и подготовки PDF-файлов.",
+
+pdfPrepressWhyMeText3: "Моя задача — подготовить макет так, чтобы минимизировать риск технических проблем при выводе печатных форм и печати.",
+
+pdfPrepressContactText: "Пришлите мне ваш макет и технические требования типографии. Я проверю файл, определю необходимые исправления и помогу подготовить его к печати.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
