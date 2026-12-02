@@ -818,6 +818,64 @@ impositionImportanceText2: "Раціональна розкладка окрем
 impositionImportanceText3: "Врахування технологічних полів, припусків і способу післядрукарської обробки допомагає уникнути помилок під час різання та складання продукції.",
 
 impositionContactText: "Надішліть мені макети, формат готової продукції та технічні вимоги друкарні. Я перевірю файли, підготую спуск шпальт або розкладку макетів відповідно до параметрів друку.",
+        // COMMON — BRAND IDENTITY
+
+commonBackToBranding: "Назад до послуг брендингу",
+commonBrandPaletteCreation: "Створення колірної палітри бренду",
+commonBrandTypographySelection: "Підбір фірмової типографіки",
+commonGraphicPatternsCreation: "Розробка графічних елементів і патернів",
+commonBrandIconsCreation: "Створення фірмових іконок",
+commonCorporateDocumentationDesign: "Оформлення корпоративної документації",
+commonIdentityPrintDigitalAdaptation: "Адаптація фірмового стилю для друку та цифрових носіїв",
+commonFilesForFurtherUse: "Підготовка файлів для подальшого використання",
+
+commonUnifiedBrandColorSystem: "Єдину колірну систему бренду",
+commonSelectedBrandFonts: "Підібрані фірмові шрифти",
+commonBrandGraphicsSet: "Набір фірмових графічних елементів",
+commonPreparedPrintDigitalMaterials: "Підготовлені матеріали для друку та цифрового середовища",
+
+commonNewCompanies: "Нові компанії",
+commonCompaniesNeedingBrandRefresh: "Компанії, яким потрібне оновлення фірмового стилю",
+
+commonBrandTypography: "Фірмова типографіка",
+commonBrandColorPalette: "Колірна палітра бренду",
+commonGraphicElements: "Графічні елементи",
+commonPatternsDecorativeGraphics: "Патерни та декоративна графіка",
+commonBrandedBusinessCardDesign: "Дизайн фірмових візиток",
+commonCorporateDocumentTemplates: "Шаблони корпоративної документації",
+commonIllustratorSourceFiles: "Вихідні файли Adobe Illustrator (AI)",
+
+
+// BRAND IDENTITY — SEO
+
+identitySeoTitle: "Розробка фірмового стилю та айдентики | Bogaturev Design",
+
+identitySeoDescription: "Розробка фірмового стилю та візуальної айдентики бренду: кольори, типографіка, графічні елементи, патерни й адаптація дизайну для друку та цифрових носіїв.",
+
+
+// BRAND IDENTITY — CONTENT
+
+identityHeroTitle: "Розробка фірмового стилю",
+
+identitySubtitle: "Створення єдиної візуальної системи бренду, яка допомагає компанії бути впізнаваною на різних носіях",
+
+identityProblemText1: "Компанія використовує різні кольори, шрифти та графічні елементи, через що бренд виглядає непослідовно й втрачає впізнаваність?",
+
+identityProblemText2: "Я розробляю фірмовий стиль, який об'єднує візуальні елементи в єдину систему та допомагає компанії підтримувати професійний вигляд на різних носіях.",
+
+identityWorkConcept: "Розробка концепції фірмового стилю",
+
+identityResultStyle: "Розроблений фірмовий стиль компанії",
+
+identityResultVisualIdentity: "Цілісну візуальну айдентику бренду",
+
+identityWhyMeText1: "Під час розробки фірмового стилю я приділяю увагу не лише естетиці, а й практичному використанню кожного візуального елемента.",
+
+identityWhyMeText2: "Завдяки досвіду в графічному дизайні та додрукарській підготовці враховую особливості використання айдентики в поліграфії, цифровому середовищі, зовнішній рекламі та корпоративних матеріалах.",
+
+identityWhyMeText3: "Це допомагає створити візуальну систему, яку зручно використовувати на різних носіях.",
+
+identityContactText: "Розкажіть мені про ваш бренд, сферу діяльності та завдання. Я допоможу розробити фірмовий стиль, який підкреслить індивідуальність компанії та буде придатним для використання в друкованих і цифрових матеріалах.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -1905,6 +1963,64 @@ impositionImportanceText2: "Efficient arrangement of individual artwork designs 
 impositionImportanceText3: "Accounting for production margins, allowances and finishing methods helps prevent errors during cutting and product assembly.",
 
 impositionContactText: "Send me your artwork, finished product dimensions and the technical requirements of your printing company. I will check the files and prepare page imposition or artwork layout according to the printing specifications.",
+        // COMMON — BRAND IDENTITY
+
+commonBackToBranding: "Back to branding services",
+commonBrandPaletteCreation: "Creation of a brand color palette",
+commonBrandTypographySelection: "Brand typography selection",
+commonGraphicPatternsCreation: "Development of graphic elements and patterns",
+commonBrandIconsCreation: "Creation of branded icons",
+commonCorporateDocumentationDesign: "Corporate document design",
+commonIdentityPrintDigitalAdaptation: "Adaptation of brand identity for print and digital media",
+commonFilesForFurtherUse: "File preparation for future use",
+
+commonUnifiedBrandColorSystem: "A unified brand color system",
+commonSelectedBrandFonts: "Carefully selected brand fonts",
+commonBrandGraphicsSet: "A set of branded graphic elements",
+commonPreparedPrintDigitalMaterials: "Materials prepared for print and digital media",
+
+commonNewCompanies: "New companies",
+commonCompaniesNeedingBrandRefresh: "Companies that need a brand identity refresh",
+
+commonBrandTypography: "Brand typography",
+commonBrandColorPalette: "Brand color palette",
+commonGraphicElements: "Graphic elements",
+commonPatternsDecorativeGraphics: "Patterns and decorative graphics",
+commonBrandedBusinessCardDesign: "Branded business card design",
+commonCorporateDocumentTemplates: "Corporate document templates",
+commonIllustratorSourceFiles: "Adobe Illustrator (AI) source files",
+
+
+// BRAND IDENTITY — SEO
+
+identitySeoTitle: "Brand Identity and Corporate Identity Design | Bogaturev Design",
+
+identitySeoDescription: "Corporate and visual brand identity design: colors, typography, graphic elements, patterns, and design adaptation for print and digital media.",
+
+
+// BRAND IDENTITY — CONTENT
+
+identityHeroTitle: "Brand Identity Design",
+
+identitySubtitle: "Creation of a unified visual brand system that helps your company remain recognizable across different media",
+
+identityProblemText1: "Does your company use inconsistent colors, fonts, and graphic elements, making your brand look inconsistent and less recognizable?",
+
+identityProblemText2: "I develop brand identities that bring visual elements together into a unified system and help companies maintain a professional appearance across different media.",
+
+identityWorkConcept: "Development of a brand identity concept",
+
+identityResultStyle: "A professionally developed corporate identity",
+
+identityResultVisualIdentity: "A cohesive visual brand identity",
+
+identityWhyMeText1: "When developing a brand identity, I focus not only on aesthetics but also on the practical application of every visual element.",
+
+identityWhyMeText2: "My experience in graphic design and prepress allows me to consider how brand identity is used in printed materials, digital media, outdoor advertising, and corporate communications.",
+
+identityWhyMeText3: "This helps create a visual system that is easy to use across different media.",
+
+identityContactText: "Tell me about your brand, industry, and objectives. I will help you develop a brand identity that reflects your company's individuality and works effectively in both print and digital materials.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -2992,6 +3108,64 @@ impositionImportanceText2: "Рациональная раскладка отде
 impositionImportanceText3: "Учёт технологических полей, припусков и способа послепечатной обработки помогает избежать ошибок во время резки и сборки продукции.",
 
 impositionContactText: "Пришлите мне макеты, формат готовой продукции и технические требования типографии. Я проверю файлы, подготовлю спуск полос или раскладку макетов в соответствии с параметрами печати.",
+        // COMMON — BRAND IDENTITY
+
+commonBackToBranding: "Назад к услугам брендинга",
+commonBrandPaletteCreation: "Создание цветовой палитры бренда",
+commonBrandTypographySelection: "Подбор фирменной типографики",
+commonGraphicPatternsCreation: "Разработка графических элементов и паттернов",
+commonBrandIconsCreation: "Создание фирменных иконок",
+commonCorporateDocumentationDesign: "Оформление корпоративной документации",
+commonIdentityPrintDigitalAdaptation: "Адаптация фирменного стиля для печати и цифровых носителей",
+commonFilesForFurtherUse: "Подготовка файлов для дальнейшего использования",
+
+commonUnifiedBrandColorSystem: "Единую цветовую систему бренда",
+commonSelectedBrandFonts: "Подобранные фирменные шрифты",
+commonBrandGraphicsSet: "Набор фирменных графических элементов",
+commonPreparedPrintDigitalMaterials: "Подготовленные материалы для печати и цифровой среды",
+
+commonNewCompanies: "Новые компании",
+commonCompaniesNeedingBrandRefresh: "Компании, которым необходимо обновление фирменного стиля",
+
+commonBrandTypography: "Фирменная типографика",
+commonBrandColorPalette: "Цветовая палитра бренда",
+commonGraphicElements: "Графические элементы",
+commonPatternsDecorativeGraphics: "Паттерны и декоративная графика",
+commonBrandedBusinessCardDesign: "Дизайн фирменных визиток",
+commonCorporateDocumentTemplates: "Шаблоны корпоративной документации",
+commonIllustratorSourceFiles: "Исходные файлы Adobe Illustrator (AI)",
+
+
+// BRAND IDENTITY — SEO
+
+identitySeoTitle: "Разработка фирменного стиля и айдентики | Bogaturev Design",
+
+identitySeoDescription: "Разработка фирменного стиля и визуальной айдентики бренда: цвета, типографика, графические элементы, паттерны и адаптация дизайна для печати и цифровых носителей.",
+
+
+// BRAND IDENTITY — CONTENT
+
+identityHeroTitle: "Разработка фирменного стиля",
+
+identitySubtitle: "Создание единой визуальной системы бренда, которая помогает компании быть узнаваемой на разных носителях",
+
+identityProblemText1: "Компания использует разные цвета, шрифты и графические элементы, из-за чего бренд выглядит непоследовательно и теряет узнаваемость?",
+
+identityProblemText2: "Я разрабатываю фирменный стиль, который объединяет визуальные элементы в единую систему и помогает компании поддерживать профессиональный внешний вид на разных носителях.",
+
+identityWorkConcept: "Разработка концепции фирменного стиля",
+
+identityResultStyle: "Разработанный фирменный стиль компании",
+
+identityResultVisualIdentity: "Целостную визуальную айдентику бренда",
+
+identityWhyMeText1: "При разработке фирменного стиля я уделяю внимание не только эстетике, но и практическому использованию каждого визуального элемента.",
+
+identityWhyMeText2: "Благодаря опыту в графическом дизайне и допечатной подготовке учитываю особенности использования айдентики в полиграфии, цифровой среде, наружной рекламе и корпоративных материалах.",
+
+identityWhyMeText3: "Это помогает создать визуальную систему, которую удобно использовать на разных носителях.",
+
+identityContactText: "Расскажите мне о вашем бренде, сфере деятельности и задачах. Я помогу разработать фирменный стиль, который подчеркнёт индивидуальность компании и будет пригоден для использования в печатных и цифровых материалах.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
