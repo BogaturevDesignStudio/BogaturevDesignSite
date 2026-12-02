@@ -2084,6 +2084,80 @@ productLabelMandatoryInformationResponsibility: "Інформацію про с�
 productLabelContactBrief: "Розкажіть про ваш продукт, розміри етикетки, тип пакування та бажаний візуальний стиль. Якщо у вас є логотип, фотографії товару, інформація для маркування, технічні вимоги друкарні або приклади етикеток, які вам подобаються, надішліть їх разом із завданням.",
 
 productLabelContactText: "Я допоможу розробити дизайн етикетки та підготувати макет до друку.",
+        // COMMON — FLEXIBLE PACKAGING DESIGN
+
+commonPackagingProductBagDesign: "Створення дизайну пакетів для різних категорій продукції",
+commonPackagingClientIngredientsLabelingBarcodes: "Розміщення наданих замовником даних про склад, маркування та штрихкодів",
+commonPackagingDimensionsStructureAdaptation: "Адаптація дизайну до розмірів і конструкції пакування",
+commonPackagingSealFoldTechnicalZones: "Урахування зон зварних швів, згинів та інших технічних елементів",
+
+commonPackagingStructureDimensionsAdaptedDesign: "Дизайн, адаптований до конструкції та розмірів пакування",
+commonPackagingConsistentFlavorVolumeVariantStyle: "Єдиний стиль для різних смаків, об'ємів і варіантів продукції",
+
+commonPackagingSnackManufacturers: "Виробники снеків і закусок",
+commonPackagingDriedFruitNutBrands: "Бренди сухофруктів і горіхів",
+commonPackagingGrainDryFoodManufacturers: "Виробники круп і сухих продуктів",
+commonPackagingPetFoodManufacturers: "Виробники кормів для тварин",
+commonPackagingCosmeticsCareBrands: "Бренди косметики та засобів догляду",
+commonPackagingPortionProductCompanies: "Компанії, що випускають порційну продукцію",
+
+commonPackagingEarlyTechnicalConsideration: "Тому важливо враховувати технічні обмеження ще на етапі розробки графічного оформлення.",
+
+commonPackagingProductionErrorRisk: "Такий підхід допомагає зменшити ризик технічних помилок під час виготовлення пакування.",
+
+commonPackagingSealTechnicalZones: "Урахування зон зварних швів та інших технічних елементів",
+commonPackagingOptionalTechnicalElementsContours: "Окремі технічні елементи та контури — за потреби",
+commonPackagingAdditionalDesignVariants: "Додаткові варіанти оформлення за умови узгодження серії продукції",
+
+commonPackagingProductionPackageAgreement: "Формати файлів, технічні параметри та склад готового комплекту узгоджуються перед початком роботи з урахуванням вимог друкарні та технології виробництва.",
+
+
+// FLEXIBLE PACKAGING DESIGN — SEO
+
+flexiblePackagingSeoTitle: "Дизайн гнучкого пакування на замовлення | Bogaturev Design",
+
+flexiblePackagingSeoDescription: "Дизайн гнучкого пакування: дой-паків, саше, пакетів і плівкової упаковки. Розробка оформлення та підготовка макетів до флексографічного й іншого друку.",
+
+
+// FLEXIBLE PACKAGING DESIGN — CONTENT
+
+flexiblePackagingHeroTitle: "Дизайн гнучкого пакування",
+
+flexiblePackagingSubtitle: "Розробка дизайну пакетів, дой-паків, саше та плівкового пакування з підготовкою макетів до друку",
+
+flexiblePackagingProblemText1: "Вашому продукту потрібне сучасне та привабливе гнучке пакування, але наявний дизайн недостатньо вирізняється серед конкурентів або не враховує особливостей пакувального матеріалу й технології друку?",
+
+flexiblePackagingProblemText2: "Я розроблю дизайн гнучкого пакування, який підкреслить переваги продукту, створить впізнаваний візуальний образ бренду та буде адаптований до обраного формату пакування.",
+
+flexiblePackagingProblemText3: "Під час розробки враховую особливості плівкових матеріалів, розташування зварних швів, конструктивні елементи та технічні вимоги друкарського виробництва.",
+
+flexiblePackagingWorkConcept: "Розробка візуальної концепції гнучкого пакування",
+
+flexiblePackagingWorkDoypack: "Розробка оформлення дой-паків (Doypack)",
+
+flexiblePackagingWorkSachets: "Створення дизайну саше та порційного пакування",
+
+flexiblePackagingWorkFlowPack: "Розробка дизайну пакування типу flow-pack",
+
+flexiblePackagingWorkFilm: "Створення графічного оформлення плівкового пакування",
+
+flexiblePackagingWorkZipLock: "Розробка дизайну пакетів із застібкою zip-lock",
+
+flexiblePackagingResultCustomDesign: "Індивідуальний дизайн гнучкого пакування",
+
+flexiblePackagingResultMaterialConsideration: "Урахування особливостей плівкових та інших гнучких матеріалів",
+
+flexiblePackagingWhyMeText1: "Гнучке пакування має свої особливості виробництва: використання плівкових матеріалів, різні способи друку, зварні шви, зони згину та конструктивні елементи.",
+
+flexiblePackagingWhyMeText2: "Я поєдную графічний дизайн із професійним досвідом додрукарської підготовки. Працюю з CMYK, додатковими фарбами Pantone, вильотами, безпечними зонами та технічними вимогами друкарського виробництва.",
+
+flexiblePackagingWhyMeText3: "Під час підготовки макетів враховую особливості обраної технології друку, зокрема флексографічного та глибокого друку, якщо це передбачено виробничим процесом.",
+
+flexiblePackagingMandatoryInformationResponsibility: "Інформацію про склад, характеристики продукту, маркування та інші обов'язкові дані надає й затверджує замовник.",
+
+flexiblePackagingContactBrief: "Розкажіть про ваш продукт, тип гнучкого пакування, розміри та бажаний візуальний стиль. Якщо у вас є логотип, фотографії пакування, конструктивна розгортка, інформація для маркування або технічні вимоги друкарні, надішліть їх разом із завданням.",
+
+flexiblePackagingContactText: "Я допоможу розробити дизайн гнучкого пакування та підготувати макети до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4437,6 +4511,80 @@ productLabelMandatoryInformationResponsibility: "Information about ingredients, 
 productLabelContactBrief: "Tell me about your product, label dimensions, packaging type, and preferred visual style. If you have a logo, product photographs, labeling information, technical requirements from your printer, or examples of labels you like, please send them along with your project brief.",
 
 productLabelContactText: "I will help you develop your label design and prepare the artwork for printing.",
+        // COMMON — FLEXIBLE PACKAGING DESIGN
+
+commonPackagingProductBagDesign: "Bag and pouch design for different product categories",
+commonPackagingClientIngredientsLabelingBarcodes: "Placement of client-provided ingredient information, labeling details, and barcodes",
+commonPackagingDimensionsStructureAdaptation: "Adaptation of the design to packaging dimensions and structure",
+commonPackagingSealFoldTechnicalZones: "Consideration of sealing areas, folds, and other technical elements",
+
+commonPackagingStructureDimensionsAdaptedDesign: "Design adapted to the structure and dimensions of the packaging",
+commonPackagingConsistentFlavorVolumeVariantStyle: "A consistent visual style across different flavors, volumes, and product variants",
+
+commonPackagingSnackManufacturers: "Snack food manufacturers",
+commonPackagingDriedFruitNutBrands: "Dried fruit and nut brands",
+commonPackagingGrainDryFoodManufacturers: "Grain and dry food manufacturers",
+commonPackagingPetFoodManufacturers: "Pet food manufacturers",
+commonPackagingCosmeticsCareBrands: "Cosmetics and personal care brands",
+commonPackagingPortionProductCompanies: "Companies producing single-portion products",
+
+commonPackagingEarlyTechnicalConsideration: "Therefore, it is important to consider technical limitations from the initial graphic design stage.",
+
+commonPackagingProductionErrorRisk: "This approach helps reduce the risk of technical errors during packaging production.",
+
+commonPackagingSealTechnicalZones: "Consideration of sealing areas and other technical elements",
+commonPackagingOptionalTechnicalElementsContours: "Separate technical elements and contours — if required",
+commonPackagingAdditionalDesignVariants: "Additional design variants when a product series is included in the agreed scope",
+
+commonPackagingProductionPackageAgreement: "File formats, technical parameters, and the scope of final deliverables are agreed upon before work begins, taking into account printer requirements and production technology.",
+
+
+// FLEXIBLE PACKAGING DESIGN — SEO
+
+flexiblePackagingSeoTitle: "Custom Flexible Packaging Design | Bogaturev Design",
+
+flexiblePackagingSeoDescription: "Flexible packaging design for stand-up pouches, sachets, bags, and film packaging. Custom graphic design and artwork preparation for flexographic and other printing processes.",
+
+
+// FLEXIBLE PACKAGING DESIGN — CONTENT
+
+flexiblePackagingHeroTitle: "Flexible Packaging Design",
+
+flexiblePackagingSubtitle: "Custom design for bags, stand-up pouches, sachets, and film packaging with professional print-ready artwork preparation",
+
+flexiblePackagingProblemText1: "Does your product need modern and attractive flexible packaging, but its existing design fails to stand out from competitors or does not account for the characteristics of the packaging material and printing technology?",
+
+flexiblePackagingProblemText2: "I will develop a flexible packaging design that highlights your product's benefits, creates a recognizable brand identity, and is adapted to the selected packaging format.",
+
+flexiblePackagingProblemText3: "During the design process, I consider film material characteristics, the placement of sealing areas, structural elements, and the technical requirements of print production.",
+
+flexiblePackagingWorkConcept: "Development of a visual concept for flexible packaging",
+
+flexiblePackagingWorkDoypack: "Stand-up pouch design (Doypack)",
+
+flexiblePackagingWorkSachets: "Sachet and single-portion packaging design",
+
+flexiblePackagingWorkFlowPack: "Flow-pack packaging design",
+
+flexiblePackagingWorkFilm: "Graphic design for film packaging",
+
+flexiblePackagingWorkZipLock: "Design of bags and pouches with zip-lock closures",
+
+flexiblePackagingResultCustomDesign: "Custom flexible packaging design",
+
+flexiblePackagingResultMaterialConsideration: "Consideration of the characteristics of film and other flexible packaging materials",
+
+flexiblePackagingWhyMeText1: "Flexible packaging has specific production characteristics, including the use of film materials, different printing methods, sealing areas, fold zones, and structural elements.",
+
+flexiblePackagingWhyMeText2: "I combine graphic design with professional prepress experience. I work with CMYK, additional Pantone spot colors, bleeds, safe zones, and the technical requirements of print production.",
+
+flexiblePackagingWhyMeText3: "When preparing artwork, I consider the characteristics of the selected printing technology, including flexographic and gravure printing, where required by the production process.",
+
+flexiblePackagingMandatoryInformationResponsibility: "Information about ingredients, product characteristics, labeling, and other mandatory details must be provided and approved by the client.",
+
+flexiblePackagingContactBrief: "Tell me about your product, flexible packaging type, dimensions, and preferred visual style. If you have a logo, packaging photographs, a structural dieline, labeling information, or technical requirements from your printer, please send them along with your project brief.",
+
+flexiblePackagingContactText: "I will help you develop your flexible packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -6789,6 +6937,80 @@ productLabelMandatoryInformationResponsibility: "Информацию о сос�
 productLabelContactBrief: "Расскажите о вашем продукте, размерах этикетки, типе упаковки и желаемом визуальном стиле. Если у вас есть логотип, фотографии товара, информация для маркировки, технические требования типографии или примеры этикеток, которые вам нравятся, отправьте их вместе с заданием.",
 
 productLabelContactText: "Я помогу разработать дизайн этикетки и подготовить макет к печати.",
+        // COMMON — FLEXIBLE PACKAGING DESIGN
+
+commonPackagingProductBagDesign: "Создание дизайна пакетов для различных категорий продукции",
+commonPackagingClientIngredientsLabelingBarcodes: "Размещение предоставленных заказчиком данных о составе, маркировки и штрихкодов",
+commonPackagingDimensionsStructureAdaptation: "Адаптация дизайна к размерам и конструкции упаковки",
+commonPackagingSealFoldTechnicalZones: "Учёт зон сварных швов, сгибов и других технических элементов",
+
+commonPackagingStructureDimensionsAdaptedDesign: "Дизайн, адаптированный к конструкции и размерам упаковки",
+commonPackagingConsistentFlavorVolumeVariantStyle: "Единый стиль для различных вкусов, объёмов и вариантов продукции",
+
+commonPackagingSnackManufacturers: "Производители снеков и закусок",
+commonPackagingDriedFruitNutBrands: "Бренды сухофруктов и орехов",
+commonPackagingGrainDryFoodManufacturers: "Производители круп и сухих продуктов",
+commonPackagingPetFoodManufacturers: "Производители кормов для животных",
+commonPackagingCosmeticsCareBrands: "Бренды косметики и средств ухода",
+commonPackagingPortionProductCompanies: "Компании, выпускающие порционную продукцию",
+
+commonPackagingEarlyTechnicalConsideration: "Поэтому важно учитывать технические ограничения ещё на этапе разработки графического оформления.",
+
+commonPackagingProductionErrorRisk: "Такой подход помогает снизить риск технических ошибок при изготовлении упаковки.",
+
+commonPackagingSealTechnicalZones: "Учёт зон сварных швов и других технических элементов",
+commonPackagingOptionalTechnicalElementsContours: "Отдельные технические элементы и контуры — при необходимости",
+commonPackagingAdditionalDesignVariants: "Дополнительные варианты оформления при условии согласования серии продукции",
+
+commonPackagingProductionPackageAgreement: "Форматы файлов, технические параметры и состав готового комплекта согласовываются перед началом работы с учётом требований типографии и технологии производства.",
+
+
+// FLEXIBLE PACKAGING DESIGN — SEO
+
+flexiblePackagingSeoTitle: "Дизайн гибкой упаковки на заказ | Bogaturev Design",
+
+flexiblePackagingSeoDescription: "Дизайн гибкой упаковки: дой-паков, саше, пакетов и плёночной упаковки. Разработка оформления и подготовка макетов к флексографической и другим видам печати.",
+
+
+// FLEXIBLE PACKAGING DESIGN — CONTENT
+
+flexiblePackagingHeroTitle: "Дизайн гибкой упаковки",
+
+flexiblePackagingSubtitle: "Разработка дизайна пакетов, дой-паков, саше и плёночной упаковки с подготовкой макетов к печати",
+
+flexiblePackagingProblemText1: "Вашему продукту нужна современная и привлекательная гибкая упаковка, но существующий дизайн недостаточно выделяется среди конкурентов или не учитывает особенности упаковочного материала и технологии печати?",
+
+flexiblePackagingProblemText2: "Я разработаю дизайн гибкой упаковки, который подчеркнёт преимущества продукта, создаст узнаваемый визуальный образ бренда и будет адаптирован к выбранному формату упаковки.",
+
+flexiblePackagingProblemText3: "При разработке учитываю особенности плёночных материалов, расположение сварных швов, конструктивные элементы и технические требования печатного производства.",
+
+flexiblePackagingWorkConcept: "Разработка визуальной концепции гибкой упаковки",
+
+flexiblePackagingWorkDoypack: "Разработка оформления дой-паков (Doypack)",
+
+flexiblePackagingWorkSachets: "Создание дизайна саше и порционной упаковки",
+
+flexiblePackagingWorkFlowPack: "Разработка дизайна упаковки типа flow-pack",
+
+flexiblePackagingWorkFilm: "Создание графического оформления плёночной упаковки",
+
+flexiblePackagingWorkZipLock: "Разработка дизайна пакетов с застёжкой zip-lock",
+
+flexiblePackagingResultCustomDesign: "Индивидуальный дизайн гибкой упаковки",
+
+flexiblePackagingResultMaterialConsideration: "Учёт особенностей плёночных и других гибких материалов",
+
+flexiblePackagingWhyMeText1: "Гибкая упаковка имеет свои особенности производства: использование плёночных материалов, различные способы печати, сварные швы, зоны сгиба и конструктивные элементы.",
+
+flexiblePackagingWhyMeText2: "Я совмещаю графический дизайн с профессиональным опытом допечатной подготовки. Работаю с CMYK, дополнительными красками Pantone, вылетами, безопасными зонами и техническими требованиями печатного производства.",
+
+flexiblePackagingWhyMeText3: "При подготовке макетов учитываю особенности выбранной технологии печати, в частности флексографической и глубокой печати, если это предусмотрено производственным процессом.",
+
+flexiblePackagingMandatoryInformationResponsibility: "Информацию о составе, характеристиках продукта, маркировку и другие обязательные данные предоставляет и утверждает заказчик.",
+
+flexiblePackagingContactBrief: "Расскажите о вашем продукте, типе гибкой упаковки, размерах и желаемом визуальном стиле. Если у вас есть логотип, фотографии упаковки, конструктивная развёртка, информация для маркировки или технические требования типографии, отправьте их вместе с заданием.",
+
+flexiblePackagingContactText: "Я помогу разработать дизайн гибкой упаковки и подготовить макеты к печати.",
         
         // GRAPHIC DESIGN — SEO
 
