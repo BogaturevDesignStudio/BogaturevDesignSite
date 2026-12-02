@@ -1264,6 +1264,59 @@ listingWhyMeText2: "Під час розробки враховую композ
 listingWhyMeText3: "Завдяки досвіду в графічному дизайні та підготовці матеріалів до публікації можу створити не лише привабливе оформлення, а й правильно підготовлені файли для подальшого використання.",
 
 listingContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я розроблю дизайн картки товару, який допоможе представити продукцію зрозуміло, сучасно та привабливо.",
+        // COMMON — PRODUCT INFOGRAPHIC DESIGN
+
+commonProductBenefitsVisualization: "Візуалізація переваг товару",
+commonClearTechnicalFeaturesPresentation: "Подання технічних характеристик у зрозумілій формі",
+commonInformationBlocksCreation: "Створення інформаційних блоків",
+commonIconsGraphicElementsDevelopment: "Розробка іконок і графічних елементів",
+commonComparisonInformationImagesCreation: "Створення порівняльних та інформаційних зображень",
+commonTypographyVisualHierarchy: "Добір типографіки та побудова візуальної ієрархії",
+commonMarketplaceInfographicAdaptation: "Адаптація інфографіки до вимог маркетплейсу",
+commonImageSeriesVisualStyleCreation: "Створення єдиного візуального стилю серії зображень",
+
+commonClearProductBenefitsVisualization: "Наочну візуалізацію переваг продукції",
+commonClearFeaturesPresentation: "Зрозуміле подання характеристик",
+commonExpressiveInformationBlocks: "Виразні інформаційні блоки",
+commonCustomProductGraphicElements: "Графічні елементи, розроблені для вашого товару",
+
+commonProductElectronicsEquipment: "Електроніка та техніка",
+
+commonProductBenefitsInfographics: "Інфографіка з перевагами товару",
+commonInformationBlocks: "Інформаційні блоки",
+commonGraphicIconsElements: "Графічні іконки та елементи",
+commonOptionalComparisonImages: "Порівняльні зображення — за потреби",
+commonAdditionalProductImagesByAgreement: "Додаткові зображення товару — за домовленістю",
+
+
+// PRODUCT INFOGRAPHIC — SEO
+
+infographicSeoTitle: "Інфографіка для товарів на маркетплейсах | Bogaturev Design",
+
+infographicSeoDescription: "Розробка інфографіки для товарів на Amazon, Etsy, eBay, Rozetka та Prom. Візуалізація переваг, характеристик і особливостей продукції, дизайн зображень для маркетплейсів.",
+
+
+// PRODUCT INFOGRAPHIC — CONTENT
+
+infographicSubtitle: "Розробка інфографіки для маркетплейсів, яка допомагає наочно представити переваги, характеристики та особливості продукції",
+
+infographicProblemText1: "Покупцеві складно швидко зрозуміти переваги товару, його характеристики та особливості? Інформація в картці виглядає перевантаженою або недостатньо помітною?",
+
+infographicProblemText2: "Я розроблю зрозумілу та візуально привабливу інфографіку, яка допоможе структурувати інформацію про товар і зробити його ключові переваги помітними для потенційного покупця.",
+
+infographicWorkConcept: "Розробка концепції товарної інфографіки",
+
+infographicResultProfessionalDesign: "Професійно оформлену інфографіку товару",
+
+infographicResultMarketplaceRequirements: "Інфографіку з урахуванням вимог маркетплейсу",
+
+infographicWhyMeText1: "Я створюю інфографіку не просто як набір декоративних елементів, а як зрозумілу візуальну систему, яка допомагає покупцеві швидко сприймати інформацію про продукцію.",
+
+infographicWhyMeText2: "Під час розробки враховую особливості товару, цільову аудиторію, візуальну ієрархію, типографіку, кольори та вимоги конкретного маркетплейсу.",
+
+infographicWhyMeText3: "Завдяки досвіду в графічному дизайні та підготовці матеріалів до публікації можу створити інфографіку, яка матиме професійний вигляд і буде належним чином підготовлена для використання в картці товару.",
+
+infographicContactText: "Розкажіть про ваш товар і маркетплейс, на якому плануєте його продавати. Я розроблю інфографіку, яка допоможе зрозуміло представити характеристики та переваги вашої продукції.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -2797,6 +2850,59 @@ listingWhyMeText2: "During the design process, I consider composition, visual hi
 listingWhyMeText3: "With experience in graphic design and preparing materials for publication, I can create attractive visuals and properly prepared files for future use.",
 
 listingContactText: "Tell me about your product and the marketplace where you plan to sell it. I will develop a product listing design that presents your product in a clear, modern and attractive way.",
+        // COMMON — PRODUCT INFOGRAPHIC DESIGN
+
+commonProductBenefitsVisualization: "Visualization of product benefits",
+commonClearTechnicalFeaturesPresentation: "Clear presentation of technical specifications",
+commonInformationBlocksCreation: "Creation of information blocks",
+commonIconsGraphicElementsDevelopment: "Development of icons and graphic elements",
+commonComparisonInformationImagesCreation: "Creation of comparison and informational images",
+commonTypographyVisualHierarchy: "Typography selection and visual hierarchy development",
+commonMarketplaceInfographicAdaptation: "Adaptation of infographics to marketplace requirements",
+commonImageSeriesVisualStyleCreation: "Creation of a consistent visual style across a series of images",
+
+commonClearProductBenefitsVisualization: "Clear visualization of product benefits",
+commonClearFeaturesPresentation: "Clear presentation of product features",
+commonExpressiveInformationBlocks: "Visually distinctive information blocks",
+commonCustomProductGraphicElements: "Graphic elements designed specifically for your product",
+
+commonProductElectronicsEquipment: "Electronics and appliances",
+
+commonProductBenefitsInfographics: "Infographics highlighting product benefits",
+commonInformationBlocks: "Information blocks",
+commonGraphicIconsElements: "Graphic icons and elements",
+commonOptionalComparisonImages: "Comparison images if required",
+commonAdditionalProductImagesByAgreement: "Additional product images as agreed",
+
+
+// PRODUCT INFOGRAPHIC — SEO
+
+infographicSeoTitle: "Product Infographic Design for Marketplaces | Bogaturev Design",
+
+infographicSeoDescription: "Product infographic design for Amazon, Etsy, eBay, Rozetka and Prom. Visualization of product benefits, specifications and features, and image design for marketplaces.",
+
+
+// PRODUCT INFOGRAPHIC — CONTENT
+
+infographicSubtitle: "Infographic design for marketplaces that clearly presents product benefits, specifications and features",
+
+infographicProblemText1: "Do customers struggle to quickly understand your product's benefits, specifications and features? Does the information in your product listing look cluttered or fail to stand out?",
+
+infographicProblemText2: "I will develop clear and visually appealing infographics that help organize product information and make its key benefits noticeable to potential customers.",
+
+infographicWorkConcept: "Development of a product infographic design concept",
+
+infographicResultProfessionalDesign: "Professionally designed product infographics",
+
+infographicResultMarketplaceRequirements: "Infographics tailored to marketplace requirements",
+
+infographicWhyMeText1: "I create infographics not simply as a collection of decorative elements but as a clear visual system that helps customers quickly understand product information.",
+
+infographicWhyMeText2: "During the design process, I consider product characteristics, the target audience, visual hierarchy, typography, colors and the requirements of the specific marketplace.",
+
+infographicWhyMeText3: "With experience in graphic design and preparing materials for publication, I can create professional-looking infographics that are properly prepared for use in product listings.",
+
+infographicContactText: "Tell me about your product and the marketplace where you plan to sell it. I will develop infographics that clearly present your product's features and benefits.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -4330,6 +4436,59 @@ listingWhyMeText2: "При разработке учитываю компози�
 listingWhyMeText3: "Благодаря опыту в графическом дизайне и подготовке материалов к публикации могу создать не только привлекательное оформление, но и правильно подготовленные файлы для дальнейшего использования.",
 
 listingContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я разработаю дизайн карточки товара, который поможет представить продукцию понятно, современно и привлекательно.",
+        // COMMON — PRODUCT INFOGRAPHIC DESIGN
+
+commonProductBenefitsVisualization: "Визуализация преимуществ товара",
+commonClearTechnicalFeaturesPresentation: "Представление технических характеристик в понятной форме",
+commonInformationBlocksCreation: "Создание информационных блоков",
+commonIconsGraphicElementsDevelopment: "Разработка иконок и графических элементов",
+commonComparisonInformationImagesCreation: "Создание сравнительных и информационных изображений",
+commonTypographyVisualHierarchy: "Подбор типографики и построение визуальной иерархии",
+commonMarketplaceInfographicAdaptation: "Адаптация инфографики к требованиям маркетплейса",
+commonImageSeriesVisualStyleCreation: "Создание единого визуального стиля серии изображений",
+
+commonClearProductBenefitsVisualization: "Наглядную визуализацию преимуществ продукции",
+commonClearFeaturesPresentation: "Понятное представление характеристик",
+commonExpressiveInformationBlocks: "Выразительные информационные блоки",
+commonCustomProductGraphicElements: "Графические элементы, разработанные для вашего товара",
+
+commonProductElectronicsEquipment: "Электроника и техника",
+
+commonProductBenefitsInfographics: "Инфографика с преимуществами товара",
+commonInformationBlocks: "Информационные блоки",
+commonGraphicIconsElements: "Графические иконки и элементы",
+commonOptionalComparisonImages: "Сравнительные изображения — при необходимости",
+commonAdditionalProductImagesByAgreement: "Дополнительные изображения товара — по договорённости",
+
+
+// PRODUCT INFOGRAPHIC — SEO
+
+infographicSeoTitle: "Инфографика для товаров на маркетплейсах | Bogaturev Design",
+
+infographicSeoDescription: "Разработка инфографики для товаров на Amazon, Etsy, eBay, Rozetka и Prom. Визуализация преимуществ, характеристик и особенностей продукции, дизайн изображений для маркетплейсов.",
+
+
+// PRODUCT INFOGRAPHIC — CONTENT
+
+infographicSubtitle: "Разработка инфографики для маркетплейсов, которая помогает наглядно представить преимущества, характеристики и особенности продукции",
+
+infographicProblemText1: "Покупателю сложно быстро понять преимущества товара, его характеристики и особенности? Информация в карточке выглядит перегруженной или недостаточно заметной?",
+
+infographicProblemText2: "Я разработаю понятную и визуально привлекательную инфографику, которая поможет структурировать информацию о товаре и сделать его ключевые преимущества заметными для потенциального покупателя.",
+
+infographicWorkConcept: "Разработка концепции товарной инфографики",
+
+infographicResultProfessionalDesign: "Профессионально оформленную инфографику товара",
+
+infographicResultMarketplaceRequirements: "Инфографику с учётом требований маркетплейса",
+
+infographicWhyMeText1: "Я создаю инфографику не просто как набор декоративных элементов, а как понятную визуальную систему, которая помогает покупателю быстро воспринимать информацию о продукции.",
+
+infographicWhyMeText2: "При разработке учитываю особенности товара, целевую аудиторию, визуальную иерархию, типографику, цвета и требования конкретного маркетплейса.",
+
+infographicWhyMeText3: "Благодаря опыту в графическом дизайне и подготовке материалов к публикации могу создать инфографику, которая будет выглядеть профессионально и будет надлежащим образом подготовлена для использования в карточке товара.",
+
+infographicContactText: "Расскажите о вашем товаре и маркетплейсе, на котором планируете его продавать. Я разработаю инфографику, которая поможет понятно представить характеристики и преимущества вашей продукции.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графический дизайн на заказ | Bogaturev Design",
