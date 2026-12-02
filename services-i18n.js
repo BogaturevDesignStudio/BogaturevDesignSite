@@ -273,6 +273,41 @@ presentationGoogleSlides: "Google Slides (за запитом)",
 presentationDisplayPreparation: "Підготовка до демонстрації",
 
 presentationContactText: "Розкажіть про мету вашої презентації, її тематику та кількість слайдів, і я розроблю професійний дизайн для вашої аудиторії.",
+        // COMMON — LABEL DESIGN
+
+commonLogoTextGraphicsPlacement: "Розміщення логотипа, тексту та графічних елементів",
+commonPackagingShapeAdaptation: "Адаптація дизайну до форми та розмірів упаковки",
+commonOptionalDielinePreparation: "Підготовка контурів висікання за потреби",
+commonCmykPantoneTechnology: "CMYK або Pantone залежно від технології друку",
+commonOptionalDielines: "Контури висікання за потреби",
+commonFoodManufacturers: "Виробники харчових продуктів",
+commonBeverageManufacturers: "Виробники напоїв",
+commonCosmeticBrands: "Косметичні бренди",
+commonHouseholdChemicalManufacturers: "Виробники побутової хімії",
+commonPharmaceuticalManufacturers: "Виробники фармацевтичної продукції",
+commonHandmadeManufacturers: "Майстри та виробники товарів ручної роботи",
+commonCandleSouvenirManufacturers: "Виробники свічок і сувенірної продукції",
+commonPetProductManufacturers: "Виробники товарів для тварин",
+
+// LABEL DESIGN
+
+labelSeoTitle: "Дизайн етикеток на замовлення | Bogaturev Design",
+
+labelSeoDescription: "Професійний дизайн етикеток для продуктів харчування, напоїв, косметики та інших товарів. Розробка макетів етикеток із підготовкою до друку відповідно до вимог виробництва.",
+
+labelSubtitle: "Професійний дизайн етикеток для продукції та упаковки",
+
+labelProblemText1: "Потрібна сучасна етикетка, яка приверне увагу покупців, підкреслить особливості вашого продукту та допоможе вирізнитися серед конкурентів?",
+
+labelProblemText2: "Я розроблю індивідуальний дизайн етикетки з урахуванням фірмового стилю, особливостей упаковки та технічних вимог друкарського виробництва.",
+
+labelWorkDesign: "Розробка індивідуального дизайну етикеток",
+labelWorkProductTypes: "Створення етикеток для різних видів продукції",
+labelResultDesign: "Індивідуальний дизайн етикетки",
+
+labelWhyMeText: "Я створюю дизайн етикеток з урахуванням особливостей продукції, упаковки та вимог друкарського виробництва. Завдяки досвіду в графічному дизайні та додрукарській підготовці приділяю увагу колірній моделі, якості зображень, читабельності тексту, контурам висікання та технічним параметрам макета.",
+
+labelContactText: "Розкажіть про ваш продукт, розміри етикетки, матеріал і спосіб друку, якщо вони вже відомі. Я розроблю дизайн із підготовкою макета відповідно до технічних вимог виробництва.",
         // COMMON — EDITORIAL DESIGN
 
 commonMultipageLayout: "Верстка багатосторінкових макетів",
@@ -1325,6 +1360,41 @@ presentationGoogleSlides: "Google Slides (on request)",
 presentationDisplayPreparation: "Preparation for presenting",
 
 presentationContactText: "Tell me about the purpose of your presentation, its topic and the number of slides, and I will create a professional design for your audience.",
+        // COMMON — LABEL DESIGN
+
+commonLogoTextGraphicsPlacement: "Placement of logos, text and graphic elements",
+commonPackagingShapeAdaptation: "Adaptation of the design to packaging shapes and dimensions",
+commonOptionalDielinePreparation: "Preparation of dielines when required",
+commonCmykPantoneTechnology: "CMYK or Pantone depending on the printing technology",
+commonOptionalDielines: "Dielines when required",
+commonFoodManufacturers: "Food manufacturers",
+commonBeverageManufacturers: "Beverage manufacturers",
+commonCosmeticBrands: "Cosmetic brands",
+commonHouseholdChemicalManufacturers: "Household chemical manufacturers",
+commonPharmaceuticalManufacturers: "Pharmaceutical manufacturers",
+commonHandmadeManufacturers: "Artisans and handmade product manufacturers",
+commonCandleSouvenirManufacturers: "Candle and souvenir manufacturers",
+commonPetProductManufacturers: "Pet product manufacturers",
+
+// LABEL DESIGN
+
+labelSeoTitle: "Custom Label Design | Bogaturev Design",
+
+labelSeoDescription: "Professional label design for food, beverages, cosmetics and other products. Label artwork design and print preparation according to production requirements.",
+
+labelSubtitle: "Professional label design for products and packaging",
+
+labelProblemText1: "Do you need a modern label that attracts customers, highlights the features of your product and helps it stand out from competitors?",
+
+labelProblemText2: "I will create a custom label design that takes into account your brand identity, packaging characteristics and technical printing requirements.",
+
+labelWorkDesign: "Custom label design",
+labelWorkProductTypes: "Label design for different product types",
+labelResultDesign: "Custom label design",
+
+labelWhyMeText: "I create label designs that take into account product characteristics, packaging and printing requirements. With experience in graphic design and prepress, I pay particular attention to color modes, image quality, text readability, dielines and technical artwork specifications.",
+
+labelContactText: "Tell me about your product, label dimensions, material and printing method, if already known. I will create a design and prepare the artwork according to technical production requirements.",
         // COMMON — EDITORIAL DESIGN
 
 commonMultipageLayout: "Multi-page artwork layout",
@@ -2377,6 +2447,41 @@ presentationGoogleSlides: "Google Slides (по запросу)",
 presentationDisplayPreparation: "Подготовка к демонстрации",
 
 presentationContactText: "Расскажите о цели вашей презентации, её тематике и количестве слайдов, и я разработаю профессиональный дизайн для вашей аудитории.",
+        // COMMON — LABEL DESIGN
+
+commonLogoTextGraphicsPlacement: "Размещение логотипа, текста и графических элементов",
+commonPackagingShapeAdaptation: "Адаптация дизайна к форме и размерам упаковки",
+commonOptionalDielinePreparation: "Подготовка контуров высечки при необходимости",
+commonCmykPantoneTechnology: "CMYK или Pantone в зависимости от технологии печати",
+commonOptionalDielines: "Контуры высечки при необходимости",
+commonFoodManufacturers: "Производители продуктов питания",
+commonBeverageManufacturers: "Производители напитков",
+commonCosmeticBrands: "Косметические бренды",
+commonHouseholdChemicalManufacturers: "Производители бытовой химии",
+commonPharmaceuticalManufacturers: "Производители фармацевтической продукции",
+commonHandmadeManufacturers: "Мастера и производители товаров ручной работы",
+commonCandleSouvenirManufacturers: "Производители свечей и сувенирной продукции",
+commonPetProductManufacturers: "Производители товаров для животных",
+
+// LABEL DESIGN
+
+labelSeoTitle: "Дизайн этикеток на заказ | Bogaturev Design",
+
+labelSeoDescription: "Профессиональный дизайн этикеток для продуктов питания, напитков, косметики и других товаров. Разработка макетов этикеток с подготовкой к печати в соответствии с требованиями производства.",
+
+labelSubtitle: "Профессиональный дизайн этикеток для продукции и упаковки",
+
+labelProblemText1: "Нужна современная этикетка, которая привлечёт внимание покупателей, подчеркнёт особенности вашего продукта и поможет выделиться среди конкурентов?",
+
+labelProblemText2: "Я разработаю индивидуальный дизайн этикетки с учётом фирменного стиля, особенностей упаковки и технических требований печатного производства.",
+
+labelWorkDesign: "Разработка индивидуального дизайна этикеток",
+labelWorkProductTypes: "Создание этикеток для различных видов продукции",
+labelResultDesign: "Индивидуальный дизайн этикетки",
+
+labelWhyMeText: "Я создаю дизайн этикеток с учётом особенностей продукции, упаковки и требований печатного производства. Благодаря опыту в графическом дизайне и допечатной подготовке уделяю внимание цветовой модели, качеству изображений, читаемости текста, контурам высечки и техническим параметрам макета.",
+
+labelContactText: "Расскажите о вашем продукте, размерах этикетки, материале и способе печати, если они уже известны. Я разработаю дизайн с подготовкой макета в соответствии с техническими требованиями производства.",
         // COMMON — EDITORIAL DESIGN
 
 commonMultipageLayout: "Вёрстка многостраничных макетов",
