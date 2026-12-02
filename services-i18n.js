@@ -1957,6 +1957,68 @@ beveragePackagingMandatoryInformationResponsibility: "Інформацію пр�
 beveragePackagingContactBrief: "Розкажіть про ваш напій, тип тари, об'єм і бажаний візуальний стиль. Якщо у вас є логотип, фотографії, розміри етикеток, технічні вимоги друкарні або інформація для маркування, надішліть їх разом із завданням.",
 
 beveragePackagingContactText: "Я допоможу розробити дизайн пакування для напоїв та підготувати макети до друку.",
+        // COMMON — HOUSEHOLD PACKAGING DESIGN
+
+commonPackagingPlasticBottleCanisterLabels: "Створення дизайну етикеток для пластикових пляшок і каністр",
+commonPackagingBagsBoxesContainerGraphics: "Розробка графічного оформлення пакетів, коробок та іншої тари",
+commonPackagingClientInstructionsWarnings: "Розміщення наданих замовником інструкцій, попереджень, піктограм і маркування",
+
+commonPackagingAttractiveFunctionalDesign: "Привабливе та функціональне оформлення продукції",
+commonPackagingClearProductInformationStructure: "Зрозумілу структуру розміщення інформації про продукт",
+commonPackagingConsistentProductVariantStyle: "Єдиний стиль для різних видів і варіантів продукції",
+commonPackagingProductRangeExpansion: "Можливість подальшого розширення продуктової лінійки",
+
+commonPackagingHouseholdChemicalManufacturers: "Виробники побутової хімії",
+commonPackagingCleaningProductBrands: "Бренди мийних засобів і засобів для чищення",
+commonPackagingLaundryProductManufacturers: "Виробники пральних порошків і гелів",
+commonPackagingDishwashingProductManufacturers: "Виробники засобів для миття посуду",
+commonPackagingCleaningProductManufacturers: "Виробники засобів для прибирання приміщень",
+commonPackagingProfessionalCleaningBrands: "Бренди професійної клінінгової хімії",
+commonPackagingAutomotiveChemicalManufacturers: "Виробники автомобільної хімії",
+commonPackagingHouseholdProductCompanies: "Компанії, що випускають господарську продукцію",
+commonPackagingNewProductRangeCompanies: "Підприємства, які запускають нові лінійки продукції",
+
+commonPackagingWhyMeMaterialPrinting: "Я поєдную графічний дизайн із професійним досвідом додрукарської підготовки. Враховую особливості друку на різних пакувальних матеріалах, роботу з CMYK і Pantone, технічні вимоги друкарні, вильоти та безпечні зони.",
+
+commonPackagingLabelArtworkOrDielines: "Макети етикеток або розгортки пакування з розміщеним дизайном",
+
+
+// HOUSEHOLD PACKAGING DESIGN — SEO
+
+householdPackagingSeoTitle: "Дизайн пакування побутової хімії | Bogaturev Design",
+
+householdPackagingSeoDescription: "Дизайн пакування побутової хімії, мийних засобів, порошків і гелів. Розробка етикеток, оформлення пляшок і каністр, підготовка макетів до друку.",
+
+
+// HOUSEHOLD PACKAGING DESIGN — CONTENT
+
+householdPackagingHeroTitle: "Дизайн пакування побутової хімії",
+
+householdPackagingSubtitle: "Розробка дизайну пакування мийних засобів, засобів для чищення та іншої побутової хімії",
+
+householdPackagingProblemText1: "Ваша продукція має хороші характеристики, але її пакування недостатньо вирізняється серед конкурентів, виглядає застарілим або не дозволяє покупцеві швидко визначити призначення та переваги засобу?",
+
+householdPackagingProblemText2: "Я розроблю дизайн пакування побутової хімії, який підкреслить особливості продукту, забезпечить зрозумілу візуальну подачу інформації та допоможе сформувати впізнаваний образ бренду.",
+
+householdPackagingWorkConcept: "Розробка візуальної концепції пакування побутової хімії",
+
+householdPackagingWorkCleaningProducts: "Створення дизайну пакування мийних засобів і засобів для чищення",
+
+householdPackagingWorkLaundryProducts: "Розробка оформлення пральних порошків і гелів",
+
+householdPackagingWorkDishwashing: "Створення дизайну пакування засобів для миття посуду",
+
+householdPackagingWorkCleaningDisinfection: "Розробка оформлення засобів для прибирання та дезінфекції",
+
+householdPackagingResultCustomDesign: "Індивідуальний дизайн пакування побутової хімії",
+
+householdPackagingWhyMeText1: "Дизайн пакування побутової хімії потребує уваги до читабельності інформації, візуальної ієрархії та точності відтворення графіки під час друку.",
+
+householdPackagingMandatoryInformationResponsibility: "Інструкції із застосування, попередження, піктограми небезпеки та іншу обов'язкову інформацію для маркування надає й затверджує замовник.",
+
+householdPackagingContactBrief: "Розкажіть про вашу продукцію, тип пакування, розміри та бажаний візуальний стиль. Якщо у вас є логотип, фотографії тари, розміри етикеток, інструкції, попередження, маркування або технічні вимоги друкарні, надішліть їх разом із завданням.",
+
+householdPackagingContactText: "Я допоможу розробити дизайн пакування побутової хімії та підготувати макети до друку.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4183,6 +4245,68 @@ beveragePackagingMandatoryInformationResponsibility: "Information about ingredie
 beveragePackagingContactBrief: "Tell me about your beverage, container type, volume, and preferred visual style. If you have a logo, photographs, label dimensions, technical requirements from your printer, or labeling information, please send them along with your project brief.",
 
 beveragePackagingContactText: "I will help you develop your beverage packaging design and prepare the artwork for printing.",
+        // COMMON — HOUSEHOLD PACKAGING DESIGN
+
+commonPackagingPlasticBottleCanisterLabels: "Label design for plastic bottles and canisters",
+commonPackagingBagsBoxesContainerGraphics: "Graphic design for bags, boxes, and other containers",
+commonPackagingClientInstructionsWarnings: "Placement of client-provided instructions, warnings, pictograms, and labeling information",
+
+commonPackagingAttractiveFunctionalDesign: "Attractive and functional product packaging design",
+commonPackagingClearProductInformationStructure: "A clear structure for presenting product information",
+commonPackagingConsistentProductVariantStyle: "A consistent visual style across different product types and variants",
+commonPackagingProductRangeExpansion: "Option to expand the product range in the future",
+
+commonPackagingHouseholdChemicalManufacturers: "Household chemical product manufacturers",
+commonPackagingCleaningProductBrands: "Detergent and cleaning product brands",
+commonPackagingLaundryProductManufacturers: "Laundry powder and gel manufacturers",
+commonPackagingDishwashingProductManufacturers: "Dishwashing product manufacturers",
+commonPackagingCleaningProductManufacturers: "Household cleaning product manufacturers",
+commonPackagingProfessionalCleaningBrands: "Professional cleaning chemical brands",
+commonPackagingAutomotiveChemicalManufacturers: "Automotive chemical product manufacturers",
+commonPackagingHouseholdProductCompanies: "Household product manufacturers",
+commonPackagingNewProductRangeCompanies: "Companies launching new product ranges",
+
+commonPackagingWhyMeMaterialPrinting: "I combine graphic design with professional prepress experience. I consider printing characteristics across different packaging materials, CMYK and Pantone colors, the printer's technical requirements, bleeds, and safe zones.",
+
+commonPackagingLabelArtworkOrDielines: "Label artwork or packaging dielines with the applied design",
+
+
+// HOUSEHOLD PACKAGING DESIGN — SEO
+
+householdPackagingSeoTitle: "Household Chemical Packaging Design | Bogaturev Design",
+
+householdPackagingSeoDescription: "Packaging design for household chemicals, detergents, laundry powders, and gels. Label, bottle, and canister design with professional print-ready artwork preparation.",
+
+
+// HOUSEHOLD PACKAGING DESIGN — CONTENT
+
+householdPackagingHeroTitle: "Household Chemical Packaging Design",
+
+householdPackagingSubtitle: "Packaging design for detergents, cleaning products, and other household chemicals",
+
+householdPackagingProblemText1: "Do your products offer good performance, but their packaging fails to stand out from competitors, looks outdated, or makes it difficult for customers to quickly understand the product's purpose and benefits?",
+
+householdPackagingProblemText2: "I will develop a household chemical packaging design that highlights your product's characteristics, presents information clearly, and helps establish a recognizable brand identity.",
+
+householdPackagingWorkConcept: "Development of a visual concept for household chemical packaging",
+
+householdPackagingWorkCleaningProducts: "Packaging design for detergents and cleaning products",
+
+householdPackagingWorkLaundryProducts: "Packaging design for laundry powders and gels",
+
+householdPackagingWorkDishwashing: "Packaging design for dishwashing products",
+
+householdPackagingWorkCleaningDisinfection: "Packaging design for cleaning products and disinfectants",
+
+householdPackagingResultCustomDesign: "Custom household chemical packaging design",
+
+householdPackagingWhyMeText1: "Household chemical packaging design requires attention to information readability, visual hierarchy, and accurate graphic reproduction during printing.",
+
+householdPackagingMandatoryInformationResponsibility: "Instructions for use, warnings, hazard pictograms, and other mandatory labeling information must be provided and approved by the client.",
+
+householdPackagingContactBrief: "Tell me about your products, packaging type, dimensions, and preferred visual style. If you have a logo, container photographs, label dimensions, instructions, warnings, labeling information, or technical requirements from your printer, please send them along with your project brief.",
+
+householdPackagingContactText: "I will help you develop your household chemical packaging design and prepare the artwork for printing.",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -6408,6 +6532,68 @@ beveragePackagingMandatoryInformationResponsibility: "Информацию о с
 beveragePackagingContactBrief: "Расскажите о вашем напитке, типе тары, объёме и желаемом визуальном стиле. Если у вас есть логотип, фотографии, размеры этикеток, технические требования типографии или информация для маркировки, отправьте их вместе с заданием.",
 
 beveragePackagingContactText: "Я помогу разработать дизайн упаковки для напитков и подготовить макеты к печати.",
+        // COMMON — HOUSEHOLD PACKAGING DESIGN
+
+commonPackagingPlasticBottleCanisterLabels: "Создание дизайна этикеток для пластиковых бутылок и канистр",
+commonPackagingBagsBoxesContainerGraphics: "Разработка графического оформления пакетов, коробок и другой тары",
+commonPackagingClientInstructionsWarnings: "Размещение предоставленных заказчиком инструкций, предупреждений, пиктограмм и маркировки",
+
+commonPackagingAttractiveFunctionalDesign: "Привлекательное и функциональное оформление продукции",
+commonPackagingClearProductInformationStructure: "Понятную структуру размещения информации о продукте",
+commonPackagingConsistentProductVariantStyle: "Единый стиль для разных видов и вариантов продукции",
+commonPackagingProductRangeExpansion: "Возможность дальнейшего расширения продуктовой линейки",
+
+commonPackagingHouseholdChemicalManufacturers: "Производители бытовой химии",
+commonPackagingCleaningProductBrands: "Бренды моющих и чистящих средств",
+commonPackagingLaundryProductManufacturers: "Производители стиральных порошков и гелей",
+commonPackagingDishwashingProductManufacturers: "Производители средств для мытья посуды",
+commonPackagingCleaningProductManufacturers: "Производители средств для уборки помещений",
+commonPackagingProfessionalCleaningBrands: "Бренды профессиональной клининговой химии",
+commonPackagingAutomotiveChemicalManufacturers: "Производители автомобильной химии",
+commonPackagingHouseholdProductCompanies: "Компании, выпускающие хозяйственную продукцию",
+commonPackagingNewProductRangeCompanies: "Предприятия, запускающие новые линейки продукции",
+
+commonPackagingWhyMeMaterialPrinting: "Я совмещаю графический дизайн с профессиональным опытом допечатной подготовки. Учитываю особенности печати на разных упаковочных материалах, работу с CMYK и Pantone, технические требования типографии, вылеты и безопасные зоны.",
+
+commonPackagingLabelArtworkOrDielines: "Макеты этикеток или развёртки упаковки с размещённым дизайном",
+
+
+// HOUSEHOLD PACKAGING DESIGN — SEO
+
+householdPackagingSeoTitle: "Дизайн упаковки бытовой химии | Bogaturev Design",
+
+householdPackagingSeoDescription: "Дизайн упаковки бытовой химии, моющих средств, порошков и гелей. Разработка этикеток, оформление бутылок и канистр, подготовка макетов к печати.",
+
+
+// HOUSEHOLD PACKAGING DESIGN — CONTENT
+
+householdPackagingHeroTitle: "Дизайн упаковки бытовой химии",
+
+householdPackagingSubtitle: "Разработка дизайна упаковки моющих средств, чистящих средств и другой бытовой химии",
+
+householdPackagingProblemText1: "Ваша продукция имеет хорошие характеристики, но её упаковка недостаточно выделяется среди конкурентов, выглядит устаревшей или не позволяет покупателю быстро определить назначение и преимущества средства?",
+
+householdPackagingProblemText2: "Я разработаю дизайн упаковки бытовой химии, который подчеркнёт особенности продукта, обеспечит понятную визуальную подачу информации и поможет сформировать узнаваемый образ бренда.",
+
+householdPackagingWorkConcept: "Разработка визуальной концепции упаковки бытовой химии",
+
+householdPackagingWorkCleaningProducts: "Создание дизайна упаковки моющих и чистящих средств",
+
+householdPackagingWorkLaundryProducts: "Разработка оформления стиральных порошков и гелей",
+
+householdPackagingWorkDishwashing: "Создание дизайна упаковки средств для мытья посуды",
+
+householdPackagingWorkCleaningDisinfection: "Разработка оформления средств для уборки и дезинфекции",
+
+householdPackagingResultCustomDesign: "Индивидуальный дизайн упаковки бытовой химии",
+
+householdPackagingWhyMeText1: "Дизайн упаковки бытовой химии требует внимания к читаемости информации, визуальной иерархии и точности воспроизведения графики при печати.",
+
+householdPackagingMandatoryInformationResponsibility: "Инструкции по применению, предупреждения, пиктограммы опасности и другую обязательную информацию для маркировки предоставляет и утверждает заказчик.",
+
+householdPackagingContactBrief: "Расскажите о вашей продукции, типе упаковки, размерах и желаемом визуальном стиле. Если у вас есть логотип, фотографии тары, размеры этикеток, инструкции, предупреждения, маркировка или технические требования типографии, отправьте их вместе с заданием.",
+
+householdPackagingContactText: "Я помогу разработать дизайн упаковки бытовой химии и подготовить макеты к печати.",
         
         // GRAPHIC DESIGN — SEO
 
