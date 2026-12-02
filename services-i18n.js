@@ -44,7 +44,62 @@ const servicesTranslations = {
         graphicEditorialDescription: "Розробка багатосторінкових каталогів, буклетів, брошур і презентаційних матеріалів для друку та цифрового використання.",
 
         graphicMenuTitle: "Дизайн меню",
-        graphicMenuDescription: "Створення стильних меню для ресторанів, кафе, барів та інших закладів."
+        
+graphicMenuDescription: "Створення стильних меню для ресторанів, кафе, барів та інших закладів.",
+
+
+// =====================================================
+// PREPRESS — SEO
+// =====================================================
+
+prepressSeoTitle: "Додрукарська підготовка макетів до друку | Bogaturev Design",
+
+prepressSeoDescription: "Професійна додрукарська підготовка макетів: PDF/X, CMYK, Pantone, векторизація, підготовка упаковки, етикеток, широкоформатного друку та спуск шпальт.",
+
+
+// PREPRESS — HERO
+
+prepressHeroTitle: "Додрукарська підготовка",
+
+prepressHeroDescription: "Професійна підготовка макетів до друку: контроль кольорів, перевірка файлів і дотримання технічних вимог виробництва.",
+
+
+// PREPRESS — CARDS
+
+prepressPdfTitle: "Підготовка PDF/X до друку",
+
+prepressPdfDescription: "Перевірка та підготовка файлів до друку: вильоти, шрифти, роздільна здатність зображень, колірні простори та експорт у PDF/X.",
+
+
+prepressColorTitle: "Кольороподіл і корекція кольорів",
+
+prepressColorDescription: "Перетворення та налаштування кольорів для друку з урахуванням колірних профілів, CMYK і Pantone.",
+
+
+prepressVectorTitle: "Векторизація зображень і логотипів",
+
+prepressVectorDescription: "Перетворення растрових зображень і логотипів на масштабовану векторну графіку для друку.",
+
+
+prepressPackagingTitle: "Підготовка упаковки до друку",
+
+prepressPackagingDescription: "Перевірка та підготовка макетів упаковки з урахуванням конструкції, ліній висікання, кольорів і вимог друкарського виробництва.",
+
+
+prepressLabelTitle: "Підготовка етикеток до друку",
+
+prepressLabelDescription: "Додрукарська підготовка етикеток: перевірка кольорів, контурів висікання, вильотів і технічних параметрів макета.",
+
+
+prepressLargeFormatTitle: "Підготовка макетів для широкоформатного друку",
+
+prepressLargeFormatDescription: "Підготовка файлів для банерів, вивісок та іншої широкоформатної продукції з урахуванням масштабу й вимог виробництва.",
+
+
+prepressImpositionTitle: "Спуск шпальт",
+
+prepressImpositionDescription: "Розміщення сторінок і друкованих елементів на аркуші відповідно до формату, способу друку та технологічних вимог виробництва."
+
 
     },
 
@@ -91,7 +146,62 @@ const servicesTranslations = {
         graphicEditorialDescription: "Design of multi-page catalogs, booklets, brochures and presentation materials for print and digital use.",
 
         graphicMenuTitle: "Menu Design",
-        graphicMenuDescription: "Creation of stylish menus for restaurants, cafes, bars and other establishments."
+       
+graphicMenuDescription: "Creation of stylish menus for restaurants, cafes, bars and other establishments.",
+
+
+// =====================================================
+// PREPRESS — SEO
+// =====================================================
+
+prepressSeoTitle: "Professional Prepress and Print Preparation | Bogaturev Design",
+
+prepressSeoDescription: "Professional prepress services: PDF/X, CMYK, Pantone, vectorization, packaging and label preparation, large-format printing and print imposition.",
+
+
+// PREPRESS — HERO
+
+prepressHeroTitle: "Prepress Services",
+
+prepressHeroDescription: "Professional preparation of artwork for printing: color management, file checking and compliance with technical production requirements.",
+
+
+// PREPRESS — CARDS
+
+prepressPdfTitle: "PDF/X Print Preparation",
+
+prepressPdfDescription: "File checking and preparation for printing: bleeds, fonts, image resolution, color spaces and PDF/X export.",
+
+
+prepressColorTitle: "Color Separation and Color Correction",
+
+prepressColorDescription: "Color conversion and adjustment for printing, taking into account color profiles, CMYK and Pantone colors.",
+
+
+prepressVectorTitle: "Image and Logo Vectorization",
+
+prepressVectorDescription: "Conversion of raster images and logos into scalable vector graphics for printing.",
+
+
+prepressPackagingTitle: "Packaging Prepress",
+
+prepressPackagingDescription: "Checking and preparation of packaging artwork according to structural specifications, die-cut lines, colors and print production requirements.",
+
+
+prepressLabelTitle: "Label Prepress",
+
+prepressLabelDescription: "Prepress preparation of labels: checking colors, die-cut contours, bleeds and technical artwork specifications.",
+
+
+prepressLargeFormatTitle: "Large-Format Print Preparation",
+
+prepressLargeFormatDescription: "File preparation for banners, signs and other large-format printed materials, taking into account scale and production requirements.",
+
+
+prepressImpositionTitle: "Print Imposition",
+
+prepressImpositionDescription: "Arrangement of pages and printed elements on a sheet according to sheet format, printing method and technical production requirements."
+
 
     },
 
@@ -138,7 +248,62 @@ const servicesTranslations = {
         graphicEditorialDescription: "Разработка многостраничных каталогов, буклетов, брошюр и презентационных материалов для печати и цифрового использования.",
 
         graphicMenuTitle: "Дизайн меню",
-        graphicMenuDescription: "Создание стильных меню для ресторанов, кафе, баров и других заведений."
+        
+graphicMenuDescription: "Создание стильных меню для ресторанов, кафе, баров и других заведений.",
+
+
+// =====================================================
+// PREPRESS — SEO
+// =====================================================
+
+prepressSeoTitle: "Допечатная подготовка макетов к печати | Bogaturev Design",
+
+prepressSeoDescription: "Профессиональная допечатная подготовка макетов: PDF/X, CMYK, Pantone, векторизация, подготовка упаковки, этикеток, широкоформатной печати и спуск полос.",
+
+
+// PREPRESS — HERO
+
+prepressHeroTitle: "Допечатная подготовка",
+
+prepressHeroDescription: "Профессиональная подготовка макетов к печати: контроль цветов, проверка файлов и соблюдение технических требований производства.",
+
+
+// PREPRESS — CARDS
+
+prepressPdfTitle: "Подготовка PDF/X к печати",
+
+prepressPdfDescription: "Проверка и подготовка файлов к печати: вылеты, шрифты, разрешение изображений, цветовые пространства и экспорт в PDF/X.",
+
+
+prepressColorTitle: "Цветоделение и цветокоррекция",
+
+prepressColorDescription: "Преобразование и настройка цветов для печати с учётом цветовых профилей, CMYK и Pantone.",
+
+
+prepressVectorTitle: "Векторизация изображений и логотипов",
+
+prepressVectorDescription: "Преобразование растровых изображений и логотипов в масштабируемую векторную графику для печати.",
+
+
+prepressPackagingTitle: "Подготовка упаковки к печати",
+
+prepressPackagingDescription: "Проверка и подготовка макетов упаковки с учётом конструкции, линий высечки, цветов и требований печатного производства.",
+
+
+prepressLabelTitle: "Подготовка этикеток к печати",
+
+prepressLabelDescription: "Допечатная подготовка этикеток: проверка цветов, контуров высечки, вылетов и технических параметров макета.",
+
+
+prepressLargeFormatTitle: "Подготовка макетов для широкоформатной печати",
+
+prepressLargeFormatDescription: "Подготовка файлов для баннеров, вывесок и другой широкоформатной продукции с учётом масштаба и требований производства.",
+
+
+prepressImpositionTitle: "Спуск полос",
+
+prepressImpositionDescription: "Размещение страниц и печатных элементов на листе в соответствии с форматом, способом печати и технологическими требованиями производства."
+
 
     }
 
