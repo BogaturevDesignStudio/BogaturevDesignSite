@@ -680,23 +680,7 @@ document.addEventListener('touchend', () => {
   resetButton();
 });
 
-// ====== Основная функция движения ======
-function moveButton(currentClientX) {
-  currentX = currentClientX - startX;
-  const maxRight = 400; // зона конца
 
-  // Ограничение движения
-  if (currentX < 0) currentX = 0;
-  if (currentX > maxRight) currentX = maxRight;
-
-  dragBtn.style.left = `${currentX}px`;
-
-  // Проверка достижения конца
-  if (currentX >= maxRight - 10) {
-    openSpinModal();
-    resetButton();
-  }
-}
 function moveButton(currentClientX) {
   currentX = currentClientX - startX;
   
