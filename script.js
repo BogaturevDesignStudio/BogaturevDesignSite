@@ -119,9 +119,14 @@ toggleSkillsBtn.addEventListener("click", () => {
 
   skillsSection.style.display = isSkillsVisible ? "block" : "none";
 
-  toggleSkillsBtn.textContent = isSkillsVisible
-    ? "Скрыть навыки"
-    : "Мои навыки";
+ const currentLang = localStorage.getItem("lang") || "uk";
+
+const dictionary = window.siteTranslations[currentLang]
+    || window.siteTranslations.uk;
+
+toggleSkillsBtn.textContent = isSkillsVisible
+    ? dictionary.skillsHide
+    : dictionary.skillsShow;
 
   if (isSkillsVisible) {
     skillsSection.scrollIntoView({ behavior: "smooth" });
