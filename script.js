@@ -503,7 +503,15 @@ sectors.forEach((sector, index) => {
     velocity = 0;
     circle.style.transform = 'rotate(0deg)';
     sectors.forEach(s => s.classList.remove('active'));
-    centerLabel.textContent = 'Выберите сектор';
+    const currentLang = localStorage.getItem("lang") || "uk";
+
+const sectorLabels = {
+    uk: "Оберіть сектор",
+    en: "Select a sector",
+    ru: "Выберите сектор"
+};
+
+centerLabel.textContent = sectorLabels[currentLang] || sectorLabels.uk;
   }
 const sectorLinksByText = { 
   "Неоморфизм": "https://en.wikipedia.org/wiki/Neomorphism",
