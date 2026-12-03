@@ -23,7 +23,9 @@ commonMarketplaces: "Для яких маркетплейсів",
 commonProductTypes: "Для яких товарів підходить",
 commonArtworkTypes: "Для яких макетів підходить",
 commonProductionTypes: "Для якої продукції підходить",
-
+commonExploreMore: "Дізнайтеся більше",
+commonViewPortfolio: "Переглянути портфоліо",
+commonViewPrices: "Переглянути ціни",
 // COMMON — CONTACT BUTTONS
 
 commonTelegram: "📨 Написати в Telegram",
@@ -2523,7 +2525,9 @@ commonMarketplaces: "Supported Marketplaces",
 commonProductTypes: "Suitable Product Categories",
 commonArtworkTypes: "Suitable Artwork Types",
 commonProductionTypes: "Suitable Product Types",
-
+commonExploreMore: "Explore More",
+commonViewPortfolio: "View Portfolio",
+commonViewPrices: "View Pricing",
 // COMMON — CONTACT BUTTONS
 
 commonTelegram: "📨 Message on Telegram",
@@ -5023,7 +5027,9 @@ commonMarketplaces: "Для каких маркетплейсов",
 commonProductTypes: "Для каких товаров подходит",
 commonArtworkTypes: "Для каких макетов подходит",
 commonProductionTypes: "Для какой продукции подходит",
-
+commonExploreMore: "Узнайте больше",
+commonViewPortfolio: "Посмотреть портфолио",
+commonViewPrices: "Посмотреть цены",
 // COMMON — CONTACT BUTTONS
 
 commonTelegram: "📨 Написать в Telegram",
