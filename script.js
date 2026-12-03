@@ -340,7 +340,9 @@ const translations = window.siteTranslations;
  let lang = localStorage.getItem('lang') || 'uk';
 
   function setLanguage(newLang) {
-    lang = newLang;
+    lang = Object.hasOwn(translations, newLang)
+        ? newLang
+        : "uk";
     localStorage.setItem('lang', lang);
     document.documentElement.lang = lang;
     // Обновляем все элементы с data-i18n
