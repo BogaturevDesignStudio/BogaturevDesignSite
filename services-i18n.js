@@ -2228,6 +2228,9 @@ ecommercePackagingContactBrief: "Розкажіть про ваш бізнес, 
 ecommercePackagingContactMaterials: "Якщо у вас є логотип, фірмовий стиль, конструктивні розгортки, фотографії пакування або технічні вимоги друкарні, надішліть їх разом із завданням.",
 
 ecommercePackagingContactText: "Я допоможу розробити дизайн транспортного та поштового пакування й підготувати макети до друку.",
+        commonPngAndJpg: "PNG та JPG",
+commonPetGoodsManufacturers: "Виробники товарів для тварин",
+commonPackagingGiftProductManufacturers: "Виробники подарункової продукції",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Графічний дизайн на замовлення | Bogaturev Design",
@@ -4725,6 +4728,9 @@ ecommercePackagingContactBrief: "Tell me about your business, products, packagin
 ecommercePackagingContactMaterials: "If you have a logo, brand identity, structural dielines, packaging photographs, or technical requirements from your printer, please send them along with your project brief.",
 
 ecommercePackagingContactText: "I will help you develop your shipping and mailing packaging design and prepare the artwork for printing.",
+        commonPngAndJpg: "PNG and JPG",
+commonPetGoodsManufacturers: "Pet product manufacturers",
+commonPackagingGiftProductManufacturers: "Gift product manufacturers",
         // GRAPHIC DESIGN — SEO
 
         graphicSeoTitle: "Professional Graphic Design Services | Bogaturev Design",
@@ -7221,6 +7227,9 @@ ecommercePackagingContactBrief: "Расскажите о вашем бизнес
 ecommercePackagingContactMaterials: "Если у вас есть логотип, фирменный стиль, конструктивные развёртки, фотографии упаковки или технические требования типографии, отправьте их вместе с заданием.",
 
 ecommercePackagingContactText: "Я помогу разработать дизайн транспортной и почтовой упаковки и подготовить макеты к печати.",
+        commonPngAndJpg: "PNG и JPG",
+commonPetGoodsManufacturers: "Производители товаров для животных",
+commonPackagingGiftProductManufacturers: "Производители подарочной продукции",
         
         // GRAPHIC DESIGN — SEO
 
