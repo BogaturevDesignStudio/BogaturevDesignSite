@@ -360,7 +360,7 @@ toggleSkillsBtn.innerHTML = translations[lang][btnKeySkills];
   document.querySelectorAll('[data-lang]').forEach(link => {
     link.addEventListener('click', e => {
       e.preventDefault();
-      setLanguage(e.target.dataset.lang);
+     setLanguage(e.currentTarget.dataset.lang);
     });
   });
 
