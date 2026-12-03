@@ -513,14 +513,7 @@ const sectorLabels = {
 
 centerLabel.textContent = sectorLabels[currentLang] || sectorLabels.uk;
   }
-const sectorLinksByText = { 
-  "Неоморфизм": "https://en.wikipedia.org/wiki/Neomorphism",
-  "Минимализм": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC_(%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD)",
-  "Глассморфизм": "https://www.uprock.ru/education/glassmorfizm",
-  "Киберпанк": "https://ru.wikipedia.org/wiki/%D0%9A%D0%B8%D0%B1%D0%B5%D1%80%D0%BF%D0%B0%D0%BD%D0%BA",
-  "Брутализм": "https://ru.wikipedia.org/wiki/%D0%91%D1%80%D1%83%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%BC",
-  "Анимация": "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D0%B8%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD",
-};
+
 
   
 
@@ -574,15 +567,17 @@ const activeSector = updatedSectors[randomSector];
 
 // Добавляем клик на выбранный сектор
 // Получаем текст активного сектора
-const labelEl = activeSector.querySelector('.sector-label');
-const selectedText = labelEl ? labelEl.textContent.trim() : '';
-const selectedLink = sectorLinksByText[selectedText];
+const selectedLink = activeSector.dataset.link;
 
 // Проверяем: если есть ссылка — навешиваем переход
+updatedSectors.forEach(sector => {
+    sector.onclick = null;
+});
+
 if (selectedLink) {
-  activeSector.addEventListener('click', () => {
-    window.location.href = selectedLink;
-  });
+    activeSector.onclick = () => {
+        window.location.href = selectedLink;
+    };
 }
 
 
