@@ -502,7 +502,10 @@ sectors.forEach((sector, index) => {
     currentAngle = 0;
     velocity = 0;
     circle.style.transform = 'rotate(0deg)';
-    sectors.forEach(s => s.classList.remove('active'));
+    sectors.forEach(s => {
+    s.classList.remove('active');
+    s.onclick = null;
+});
     const currentLang = localStorage.getItem("lang") || "uk";
 
 const sectorLabels = {
@@ -525,6 +528,11 @@ centerLabel.textContent = sectorLabels[currentLang] || sectorLabels.uk;
 
 // Убираем надпись при начале вращения
   centerLabel.textContent = '';
+
+sectors.forEach(s => {
+    s.classList.remove('active');
+    s.onclick = null;
+});
   // Сброс предыдущего угла, чтобы не копился
   currentAngle = 0;
   circle.style.transform = 'rotate(0deg)';
