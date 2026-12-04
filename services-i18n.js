@@ -7568,6 +7568,6 @@ function setServicesLanguage(lang) {
 // ЗАГРУЗКА СОХРАНЁННОГО ЯЗЫКА
 // =====================================================
 
-const savedServicesLang = localStorage.getItem("lang") || "uk";
+const savedServicesLang = localStorage.getItem("lang");
 
-setServicesLanguage(savedServicesLang);
+setServicesLanguage(savedServicesLang === "ru" ? "ru" : "uk");
