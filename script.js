@@ -375,6 +375,7 @@ toggleSkillsBtn.innerHTML = translations[lang][btnKeySkills];
 
 // Инициализация страницы с нужным языком
 setLanguage(lang === 'ru' ? 'ru' : 'uk');
+      });
 //фоновая анимация//
   
   const blobs = document.querySelectorAll('.blob'); 
