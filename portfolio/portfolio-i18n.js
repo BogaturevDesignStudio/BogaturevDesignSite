@@ -4,7 +4,7 @@
 
 const savedPortfolioLang = localStorage.getItem("lang");
 
-const portfolioLang = ["uk", "en", "ru"].includes(savedPortfolioLang)
+const portfolioLang = ["uk", "ru"].includes(savedPortfolioLang)
     ? savedPortfolioLang
     : "uk";
 
