@@ -359,14 +359,22 @@ toggleSkillsBtn.innerHTML = translations[lang][btnKeySkills];
   }
   document.querySelectorAll('[data-lang]').forEach(link => {
     link.addEventListener('click', e => {
-      e.preventDefault();
-     setLanguage(e.currentTarget.dataset.lang);
-    });
-  });
+        e.preventDefault();
 
-  // Инициализация страницы с нужным языком
-  setLanguage(lang);
+        const selectedLang = e.currentTarget.dataset.lang;
+
+        if (selectedLang === 'en') {
+            localStorage.setItem('lang', 'en');
+            window.location.href = '/en/';
+            return;
+        }
+
+        setLanguage(selectedLang);
+    });
 });
+
+// Инициализация страницы с нужным языком
+setLanguage(lang === 'ru' ? 'ru' : 'uk');
 //фоновая анимация//
   
   const blobs = document.querySelectorAll('.blob'); 
