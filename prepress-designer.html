@@ -1734,7 +1734,7 @@ const number =
 
 function updateAboutTranslations() {
     const savedLang = localStorage.getItem("lang");
-    const lang = ["uk", "ru", "en"].includes(savedLang)
+    const lang = ["uk", "ru"].includes(savedLang)
         ? savedLang
         : "uk";
 
@@ -1763,7 +1763,7 @@ function updateScene(){
 
     const savedLang = localStorage.getItem("lang");
 
-const lang = ["uk", "ru", "en"].includes(savedLang)
+const lang = ["uk", "ru"].includes(savedLang)
     ? savedLang
     : "uk";
     if (index === lastSceneIndex && lang === lastLanguage) {
