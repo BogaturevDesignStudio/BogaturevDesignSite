@@ -399,9 +399,7 @@ document.querySelectorAll("[data-i18n-aria]").forEach(element => {
 
 
 // =====================================================
-// ЗАГРУЗКА СОХРАНЁННОГО ЯЗЫКА
+// ИНИЦИАЛИЗАЦИЯ УКРАИНСКОЙ ВЕРСИИ
 // =====================================================
 
-const savedPriceLang = localStorage.getItem("lang") || "uk";
-
-setPriceLanguage(savedPriceLang);
+setPriceLanguage("uk");
