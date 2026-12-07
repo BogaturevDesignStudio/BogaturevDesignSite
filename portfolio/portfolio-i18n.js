@@ -2,14 +2,9 @@
    LANGUAGE
 ========================================================= */
 
-const savedPortfolioLang = localStorage.getItem("lang");
-
-const portfolioLang = ["uk", "ru"].includes(savedPortfolioLang)
-    ? savedPortfolioLang
-    : "uk";
+const portfolioLang = "uk";
 
 document.documentElement.lang = portfolioLang;
-
 
 /* =========================================================
    TRANSLATION
