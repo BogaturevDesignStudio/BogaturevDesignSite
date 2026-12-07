@@ -7565,9 +7565,7 @@ function setServicesLanguage(lang) {
 
 
 // =====================================================
-// ЗАГРУЗКА СОХРАНЁННОГО ЯЗЫКА
+// ИНИЦИАЛИЗАЦИЯ УКРАИНСКОЙ ВЕРСИИ
 // =====================================================
 
-const savedServicesLang = localStorage.getItem("lang");
-
-setServicesLanguage(savedServicesLang === "ru" ? "ru" : "uk");
+setServicesLanguage("uk");
