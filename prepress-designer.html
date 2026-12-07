@@ -1733,10 +1733,7 @@ const number =
     );
 
 function updateAboutTranslations() {
-    const savedLang = localStorage.getItem("lang");
-    const lang = ["uk", "ru"].includes(savedLang)
-        ? savedLang
-        : "uk";
+   const lang = "uk";
 
     const dictionary = window.siteTranslations?.[lang];
 
@@ -1761,11 +1758,7 @@ function updateScene(){
         Math.round(progress * 6)
     );
 
-    const savedLang = localStorage.getItem("lang");
-
-const lang = ["uk", "ru"].includes(savedLang)
-    ? savedLang
-    : "uk";
+   const lang = "uk";
     if (index === lastSceneIndex && lang === lastLanguage) {
     return;
 }
