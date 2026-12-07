@@ -369,13 +369,19 @@ toggleSkillsBtn.innerHTML = translations[lang][btnKeySkills];
             return;
         }
 
-        setLanguage(selectedLang);
+        if (selectedLang === 'ru') {
+            localStorage.setItem('lang', 'ru');
+            window.location.href = '/ru/';
+            return;
+        }
+
+        setLanguage('uk');
     });
 });
 
-// Инициализация страницы с нужным языком
-setLanguage(lang === 'ru' ? 'ru' : 'uk');
-      });
+// Инициализация украинской версии
+setLanguage('uk');
+});
 //фоновая анимация//
   
   const blobs = document.querySelectorAll('.blob'); 
