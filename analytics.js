@@ -24,21 +24,27 @@
             text: "Ми використовуємо аналітичні файли cookie, щоб покращувати сайт та розуміти, як ним користуються.",
             accept: "Прийняти",
             decline: "Відхилити",
-            settings: "Налаштування cookie"
+            settings: "Налаштування cookie",
+            privacy: "Політика конфіденційності",
+            privacyUrl: "/privacy-policy.html"
         },
         en: {
             title: "Privacy",
             text: "We use analytics cookies to improve our website and understand how visitors use it.",
             accept: "Accept",
             decline: "Decline",
-            settings: "Cookie settings"
+            settings: "Cookie settings",
+            privacy: "Privacy Policy",
+            privacyUrl: "/en/privacy-policy.html"
         },
         ru: {
             title: "Конфиденциальность",
             text: "Мы используем аналитические файлы cookie, чтобы улучшать сайт и понимать, как посетители им пользуются.",
             accept: "Принять",
             decline: "Отклонить",
-            settings: "Настройки cookie"
+            settings: "Настройки cookie",
+            privacy: "Политика конфиденциальности",
+            privacyUrl: "/ru/privacy-policy.html"
         }
     };
 
@@ -154,8 +160,21 @@
             #bd-cookie-banner p {
                 font-size: 13px;
                 line-height: 1.6;
-                margin: 0 0 18px;
+                margin: 0 0 12px;
                 color: #bbbbbb;
+            }
+
+            #bd-cookie-privacy {
+                display: inline-block;
+                margin-bottom: 18px;
+                color: #cccccc;
+                font-size: 12px;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+            }
+
+            #bd-cookie-privacy:hover {
+                color: #ffffff;
             }
 
             .bd-cookie-buttons {
@@ -179,9 +198,20 @@
                 background: #444;
             }
 
-            #bd-cookie-settings {
-                display: block;
+            #bd-privacy-controls {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
                 margin: 12px auto;
+                padding: 0 10px;
+                font-family: Arial, sans-serif;
+            }
+
+            #bd-cookie-settings {
+                display: inline-block;
+                margin: 0;
                 padding: 6px 10px;
                 background: #151515;
                 color: #bbbbbb;
@@ -189,6 +219,30 @@
                 border-radius: 5px;
                 font-size: 11px;
                 cursor: pointer;
+            }
+
+            #bd-cookie-settings:hover {
+                background: #252525;
+                color: #ffffff;
+            }
+
+            #bd-footer-privacy {
+                color: #bbbbbb;
+                font-size: 11px;
+                text-decoration: underline;
+                text-underline-offset: 3px;
+            }
+
+            #bd-footer-privacy:hover {
+                color: #ffffff;
+            }
+
+            #bd-privacy-controls a:focus-visible,
+            #bd-privacy-controls button:focus-visible,
+            #bd-cookie-banner a:focus-visible,
+            #bd-cookie-banner button:focus-visible {
+                outline: 2px solid #cccccc;
+                outline-offset: 3px;
             }
 
             @media (max-width: 480px) {
@@ -199,6 +253,10 @@
                     width: calc(100vw - 24px);
                     max-width: none;
                     padding: 16px;
+                }
+
+                #bd-privacy-controls {
+                    gap: 10px;
                 }
             }
         `;
@@ -224,6 +282,13 @@
         banner.innerHTML = `
             <h2>${t.title}</h2>
             <p>${t.text}</p>
+
+            <a href="${t.privacyUrl}"
+               id="bd-cookie-privacy"
+               target="_blank"
+               rel="noopener noreferrer">
+                ${t.privacy}
+            </a>
 
             <div class="bd-cookie-buttons">
                 <button type="button" id="bd-cookie-accept">
@@ -261,9 +326,17 @@
             });
     }
 
-    /* ===== КНОПКА ИЗМЕНЕНИЯ СОГЛАСИЯ ===== */
+    /* ===== НАСТРОЙКИ COOKIE И ПОЛИТИКА ===== */
 
     function addSettingsButton() {
+
+        if (document.getElementById("bd-privacy-controls")) {
+            return;
+        }
+
+        const controls = document.createElement("div");
+
+        controls.id = "bd-privacy-controls";
 
         const button = document.createElement("button");
 
@@ -273,12 +346,21 @@
 
         button.addEventListener("click", showBanner);
 
+        const privacyLink = document.createElement("a");
+
+        privacyLink.id = "bd-footer-privacy";
+        privacyLink.href = t.privacyUrl;
+        privacyLink.textContent = t.privacy;
+
+        controls.appendChild(button);
+        controls.appendChild(privacyLink);
+
         const footer = document.querySelector("footer");
 
         if (footer) {
-            footer.appendChild(button);
+            footer.appendChild(controls);
         } else {
-            document.body.appendChild(button);
+            document.body.appendChild(controls);
         }
     }
 
@@ -315,4 +397,3 @@
     }
 
 })();
-
