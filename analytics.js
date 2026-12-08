@@ -126,7 +126,63 @@
             }
         });
     }
+/* ===== ОТСЛЕЖИВАНИЕ КОНТАКТОВ ===== */
 
+function trackContactClicks() {
+
+    document.addEventListener("click", function (event) {
+
+        if (getConsent() !== "accepted") return;
+        if (!analyticsLoaded) return;
+        if (typeof window.gtag !== "function") return;
+
+        const link = event.target.closest("a[href]");
+
+        if (!link) return;
+
+        const href = link.getAttribute("href").trim();
+
+        let eventName = "";
+
+        if (/^tel:/i.test(href)) {
+
+            eventName = "contact_phone";
+
+        } else if (/^mailto:/i.test(href)) {
+
+            eventName = "contact_email";
+
+        } else {
+
+            const url = new URL(href, window.location.href);
+            const host = url.hostname.toLowerCase();
+
+            if (host === "t.me" ||
+                host === "telegram.me") {
+
+                eventName = "contact_telegram";
+
+            } else if (host === "wa.me" ||
+                       host === "api.whatsapp.com" ||
+                       host === "web.whatsapp.com") {
+
+                eventName = "contact_whatsapp";
+
+            } else if (host === "mail.google.com") {
+
+                eventName = "contact_email";
+            }
+        }
+
+        if (!eventName) return;
+
+        window.gtag("event", eventName, {
+            site_language: lang,
+            page_path: window.location.pathname
+        });
+
+    }, true);
+}
     /* ===== СТИЛИ ===== */
 
     function addStyles() {
