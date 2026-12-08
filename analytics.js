@@ -424,8 +424,9 @@ function trackContactClicks() {
 
     function init() {
 
-        addStyles();
-        addSettingsButton();
+    addStyles();
+    addSettingsButton();
+    trackContactClicks();
 
         const consent = getConsent();
 
