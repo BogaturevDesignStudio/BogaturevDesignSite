@@ -1,0 +1,262 @@
+
+/* ===== BOGATUREV DESIGN — PRIVACY POLICY ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #050505;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* ===== КНОПКА НАЗАД ===== */
+
+.back-arrow {
+    position: fixed;
+    top: 24px;
+    left: 24px;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background: #151515;
+    border: 1px solid #444;
+    border-radius: 12px;
+
+    color: #ffffff;
+    font-size: 26px;
+    text-decoration: none;
+
+    transition: background 0.25s;
+}
+
+.back-arrow:hover {
+    background: #303030;
+}
+
+/* ===== ЗАГОЛОВОК ===== */
+
+.privacy-header {
+    padding: 110px 24px 60px;
+    text-align: center;
+
+    background: radial-gradient(
+        ellipse at top,
+        #1c1c1c,
+        #050505 75%
+    );
+}
+
+.brand {
+    display: block;
+    margin-bottom: 20px;
+
+    color: #999999;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.privacy-header h1 {
+    margin: 0;
+    font-size: clamp(26px, 4vw, 48px);
+    line-height: 1.25;
+    overflow-wrap: break-word;
+}
+
+.privacy-header p {
+    margin: 20px 0 0;
+    color: #999999;
+    font-size: 14px;
+}
+
+/* ===== ОСНОВНОЙ КОНТЕНТ ===== */
+
+.privacy-container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 24px 60px;
+}
+
+.privacy-block {
+    margin-bottom: 24px;
+    padding: 30px;
+
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 12px;
+}
+
+.privacy-block h2 {
+    margin: 0 0 18px;
+
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.privacy-block p {
+    margin: 0 0 14px;
+
+    color: #bdbdbd;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.privacy-block p:last-child {
+    margin-bottom: 0;
+}
+
+.privacy-block ul {
+    margin: 15px 0;
+    padding-left: 22px;
+}
+
+.privacy-block li {
+    margin-bottom: 8px;
+    color: #bdbdbd;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.privacy-block strong {
+    color: #ffffff;
+}
+
+.privacy-block a {
+    color: #e0e0e0;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.privacy-block a:hover {
+    color: #ffffff;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #cccccc;
+    outline-offset: 4px;
+}
+
+/* ===== ПОДВАЛ ===== */
+
+.privacy-footer {
+    padding: 30px 20px;
+
+    border-top: 1px solid #222;
+    text-align: center;
+
+    color: #999999;
+    font-size: 13px;
+}
+
+/* ===== ПЛАНШЕТЫ ===== */
+
+@media (max-width: 768px) {
+
+    .privacy-header {
+        padding: 100px 20px 40px;
+    }
+
+    .privacy-container {
+        padding: 15px 20px 40px;
+    }
+
+    .privacy-block {
+        padding: 24px;
+    }
+
+    .privacy-block h2 {
+        font-size: 21px;
+    }
+}
+
+/* ===== МОБИЛЬНЫЕ УСТРОЙСТВА ===== */
+
+@media (max-width: 480px) {
+
+    .back-arrow {
+        top: 12px;
+        left: 12px;
+        width: 42px;
+        height: 42px;
+        font-size: 22px;
+    }
+
+    .privacy-header {
+        padding: 85px 16px 30px;
+    }
+
+    .brand {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .privacy-container {
+        padding: 10px 12px 30px;
+    }
+
+    .privacy-block {
+        padding: 18px;
+        margin-bottom: 16px;
+        border-radius: 10px;
+    }
+
+    .privacy-block h2 {
+        font-size: 18px;
+    }
+
+    .privacy-block p,
+    .privacy-block li {
+        font-size: 14px;
+    }
+}
+
+/* ===== ЭКРАНЫ 320 PX ===== */
+
+@media (max-width: 320px) {
+
+    .privacy-header h1 {
+        font-size: 24px;
+    }
+
+    .privacy-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .privacy-block {
+        padding: 14px;
+    }
+}
+
+/* ===== УМЕНЬШЕНИЕ АНИМАЦИЙ ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .back-arrow {
+        transition: none;
+    }
+}
