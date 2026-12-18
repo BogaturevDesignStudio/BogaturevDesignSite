@@ -9,27 +9,27 @@
 
     try {
         const config = Object.freeze({
-            endDate: new Date(2027, 0, 15).getTime(),
+    endDate: new Date(2027, 0, 15).getTime(),
 
-            desktopCount: 60,
-            mobileCount: 20,
+    desktopCount: 80,
+    mobileCount: 25,
 
-            desktopFPS: 30,
-            mobileFPS: 24,
+    desktopFPS: 30,
+    mobileFPS: 24,
 
-            minSize: 0.7,
-            maxSize: 2.5,
+    minSize: 0.8,
+    maxSize: 1.7,
 
-            minSpeed: 15,
-            maxSpeed: 45,
+    minSpeed: 18,
+    maxSpeed: 36,
 
-            minOpacity: 0.15,
-            maxOpacity: 0.65,
+    minOpacity: 0.15,
+    maxOpacity: 0.65,
 
-            mobileBreakpoint: 768,
+    mobileBreakpoint: 768,
 
-            zIndex: 9999
-        });
+    zIndex: 9997
+});
 
         const id = 'bd-seasonal-snow';
 
