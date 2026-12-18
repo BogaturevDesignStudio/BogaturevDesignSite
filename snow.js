@@ -8,20 +8,20 @@
     // ==========================================
 
     try {
-        const config = Object.freeze({
+       const config = Object.freeze({
     endDate: new Date(2027, 0, 15).getTime(),
 
-    desktopCount: 80,
+    desktopCount: 65,
     mobileCount: 25,
 
     desktopFPS: 30,
     mobileFPS: 24,
 
     minSize: 0.8,
-    maxSize: 1.7,
+    maxSize: 2.6,
 
     minSpeed: 18,
-    maxSpeed: 36,
+    maxSpeed: 30,
 
     minOpacity: 0.15,
     maxOpacity: 0.65,
